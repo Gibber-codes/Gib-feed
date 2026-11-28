@@ -90,6 +90,31 @@
  "cards": [
   {
    "type": "video",
+   "topic": "ai",
+   "title": "The ImageNet Turning Point",
+   "body": "New from Welch Labs",
+   "source": "Welch Labs",
+   "url": "https://www.youtube.com/watch?v=wbETpfmIz0A",
+   "vid": "wbETpfmIz0A",
+   "date": "2026-11-28T13:40:43+00:00",
+   "fetched": true,
+   "id": "f1795892369056_0",
+   "fresh": true
+  },
+  {
+   "type": "read",
+   "topic": "ai",
+   "title": "Code-driven AI illustrations are more useful than images from dedicated image models",
+   "body": "An interesting trend in frontier LLMs released in the second half of 2026 is that they tend to be much better at visual reasoning and creative \"design\" than their predecessors.",
+   "source": "Simon Willison",
+   "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+   "date": "2026-11-28T17:45:40+00:00",
+   "fetched": true,
+   "id": "f1795892369056_1",
+   "fresh": true
+  },
+  {
+   "type": "video",
    "topic": "physics",
    "title": "The Speed of Light Was NEVER Really About Light. Its About...",
    "body": "We call it the speed of light, but light has nothing to do with it.",
@@ -98,8 +123,7 @@
    "vid": "6ujQNgMAUSY",
    "date": "2026-11-27T22:00:03+00:00",
    "fetched": true,
-   "id": "f1795841240629_0",
-   "fresh": true
+   "id": "f1795841240629_0"
   },
   {
    "type": "read",
@@ -110,8 +134,7 @@
    "url": "https://simonwillison.net/2026/Nov/27/datasette-charts/",
    "date": "2026-11-27T23:57:17+00:00",
    "fetched": true,
-   "id": "f1795841240629_1",
-   "fresh": true
+   "id": "f1795841240629_1"
   },
   {
    "type": "read",
@@ -122,8 +145,7 @@
    "url": "https://simonwillison.net/2026/Nov/27/datasette-mcp/",
    "date": "2026-11-27T00:26:17+00:00",
    "fetched": true,
-   "id": "f1795841240629_2",
-   "fresh": true
+   "id": "f1795841240629_2"
   },
   {
    "type": "video",
