@@ -1,6 +1,6 @@
 {
  "name": "GibberFeed",
- "updated": "2026-11-28",
+ "updated": "2026-11-29",
  "sources": {
   "youtube": [
    {
@@ -90,6 +90,31 @@
  "cards": [
   {
    "type": "video",
+   "topic": "physics",
+   "title": "What is a Magnetic Field Actually Capable of?",
+   "body": "Magnetic fields shape everything from the smallest atoms to the largest structures in the universe, but what are they actually capable of?",
+   "source": "Sleep On Physics",
+   "url": "https://www.youtube.com/watch?v=dFlnN5SO3rE",
+   "vid": "dFlnN5SO3rE",
+   "date": "2026-11-28T22:00:27+00:00",
+   "fetched": true,
+   "id": "f1795924179959_0",
+   "fresh": true
+  },
+  {
+   "type": "read",
+   "topic": "ai",
+   "title": "datasette-charts-pie 0.1a0",
+   "body": "Release: datasette-charts-pie 0.1a0 I don't like pie charts or donut charts, so I left them out of datasette-charts - but then I needed to build a plugin to exercise the ability to add new chart types...",
+   "source": "Simon Willison",
+   "url": "https://simonwillison.net/2026/Nov/28/datasette-charts-pie/",
+   "date": "2026-11-28T06:28:23+00:00",
+   "fetched": true,
+   "id": "f1795924179959_1",
+   "fresh": true
+  },
+  {
+   "type": "video",
    "topic": "ai",
    "title": "The ImageNet Turning Point",
    "body": "New from Welch Labs",
@@ -98,8 +123,7 @@
    "vid": "wbETpfmIz0A",
    "date": "2026-11-28T13:40:43+00:00",
    "fetched": true,
-   "id": "f1795892369056_0",
-   "fresh": true
+   "id": "f1795892369056_0"
   },
   {
    "type": "read",
@@ -110,8 +134,7 @@
    "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
    "date": "2026-11-28T17:45:40+00:00",
    "fetched": true,
-   "id": "f1795892369056_1",
-   "fresh": true
+   "id": "f1795892369056_1"
   },
   {
    "type": "video",
