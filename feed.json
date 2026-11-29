@@ -90,6 +90,19 @@
  "cards": [
   {
    "type": "video",
+   "topic": "ai",
+   "title": "Full video now on YouTube!",
+   "body": "New from Welch Labs",
+   "source": "Welch Labs",
+   "url": "https://www.youtube.com/watch?v=ZmzPCJquPbc",
+   "vid": "ZmzPCJquPbc",
+   "date": "2026-11-29T18:35:34+00:00",
+   "fetched": true,
+   "id": "f1795980234551_0",
+   "fresh": true
+  },
+  {
+   "type": "video",
    "topic": "physics",
    "title": "What is a Magnetic Field Actually Capable of?",
    "body": "Magnetic fields shape everything from the smallest atoms to the largest structures in the universe, but what are they actually capable of?",
@@ -98,8 +111,7 @@
    "vid": "dFlnN5SO3rE",
    "date": "2026-11-28T22:00:27+00:00",
    "fetched": true,
-   "id": "f1795924179959_0",
-   "fresh": true
+   "id": "f1795924179959_0"
   },
   {
    "type": "read",
@@ -110,8 +122,7 @@
    "url": "https://simonwillison.net/2026/Nov/28/datasette-charts-pie/",
    "date": "2026-11-28T06:28:23+00:00",
    "fetched": true,
-   "id": "f1795924179959_1",
-   "fresh": true
+   "id": "f1795924179959_1"
   },
   {
    "type": "video",
