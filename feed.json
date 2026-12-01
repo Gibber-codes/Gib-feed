@@ -1,6 +1,6 @@
 {
  "name": "GibberFeed",
- "updated": "2026-11-30",
+ "updated": "2026-12-01",
  "sources": {
   "youtube": [
    {
@@ -91,6 +91,142 @@
   {
    "type": "video",
    "topic": "physics",
+   "title": "Why Can One Photon Trigger Thousands of Electrons?",
+   "body": "How can a single particle of light, carrying almost no energy, set off a pulse of millions of electrons?",
+   "source": "Sleep On Physics",
+   "url": "https://www.youtube.com/watch?v=AYIk6UGX08s",
+   "vid": "AYIk6UGX08s",
+   "date": "2026-11-30T22:00:21+00:00",
+   "fetched": true,
+   "id": "f1796083730675_0",
+   "fresh": true
+  },
+  {
+   "type": "video",
+   "topic": "ai",
+   "title": "The three fruits puzzle",
+   "body": "New from 3Blue1Brown",
+   "source": "3Blue1Brown",
+   "url": "https://www.youtube.com/watch?v=jDa0PE8k-5o",
+   "vid": "jDa0PE8k-5o",
+   "date": "2026-11-30T21:30:49+00:00",
+   "fetched": true,
+   "id": "f1796083730675_1",
+   "fresh": true
+  },
+  {
+   "type": "video",
+   "topic": "ai",
+   "title": "Language models predict the next token, but what should world models predict?",
+   "body": "New from Welch Labs",
+   "source": "Welch Labs",
+   "url": "https://www.youtube.com/watch?v=Gc5hsS4idP8",
+   "vid": "Gc5hsS4idP8",
+   "date": "2026-11-30T22:33:41+00:00",
+   "fetched": true,
+   "id": "f1796083730675_2",
+   "fresh": true
+  },
+  {
+   "type": "video",
+   "topic": "space",
+   "title": "What If Every Black Hole Is a New Universe?",
+   "body": "What if every black hole gives birth to a new universe, each with slightly different laws of physics?",
+   "source": "PBS Space Time",
+   "url": "https://www.youtube.com/watch?v=O5X5d0LY-ko",
+   "vid": "O5X5d0LY-ko",
+   "date": "2026-11-30T20:15:13+00:00",
+   "fetched": true,
+   "id": "f1796083730675_3",
+   "fresh": true
+  },
+  {
+   "type": "read",
+   "topic": "ai",
+   "title": "Week Progress",
+   "body": "Tool: Week Progress Another extremely specific tool: my Anthropic subscription limits reset every Wednesday at 11am, but Claude Code reports quotas in terms of percentages.",
+   "source": "Simon Willison",
+   "url": "https://simonwillison.net/2026/Nov/30/week-progress/",
+   "date": "2026-11-30T19:57:27+00:00",
+   "fetched": true,
+   "id": "f1796083730675_4",
+   "fresh": true
+  },
+  {
+   "type": "read",
+   "topic": "ai",
+   "title": "State of Open Source on Hugging Face: Fall 2026",
+   "body": "New post from Hugging Face",
+   "source": "Hugging Face",
+   "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
+   "date": "Mon, 30 Nov 2026 22:15:02 GMT",
+   "fetched": true,
+   "id": "f1796083730675_5",
+   "fresh": true
+  },
+  {
+   "type": "read",
+   "topic": "ai",
+   "title": "Introducing Olmicro: Small, efficient hybrid models built in the open",
+   "body": "New post from Hugging Face",
+   "source": "Hugging Face",
+   "url": "https://huggingface.co/blog/allenai/olmicro",
+   "date": "Mon, 30 Nov 2026 16:17:39 GMT",
+   "fetched": true,
+   "id": "f1796083730675_6",
+   "fresh": true
+  },
+  {
+   "type": "read",
+   "topic": "ai",
+   "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
+   "body": "New post from Hugging Face",
+   "source": "Hugging Face",
+   "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
+   "date": "Mon, 30 Nov 2026 15:10:01 GMT",
+   "fetched": true,
+   "id": "f1796083730675_7",
+   "fresh": true
+  },
+  {
+   "type": "read",
+   "topic": "ai",
+   "title": "AutoFA: Towards Targeted AI Improvement",
+   "body": "New post from Hugging Face",
+   "source": "Hugging Face",
+   "url": "https://huggingface.co/blog/nvidia/autofa",
+   "date": "Mon, 30 Nov 2026 13:56:10 GMT",
+   "fetched": true,
+   "id": "f1796083730675_8",
+   "fresh": true
+  },
+  {
+   "type": "read",
+   "topic": "ai",
+   "title": "Edge AI in wonderland",
+   "body": "New post from Hugging Face",
+   "source": "Hugging Face",
+   "url": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
+   "date": "Mon, 30 Nov 2026 11:16:32 GMT",
+   "fetched": true,
+   "id": "f1796083730675_9",
+   "fresh": true
+  },
+  {
+   "type": "read",
+   "topic": "science",
+   "title": "Does Behavior Emerge From Beyond the Physical World?",
+   "body": "The ‘Platonic space hypothesis,’ a provocative theory from a provocative biologist, aims to explain emergent behavior in novel life forms and agentic systems.",
+   "source": "Quanta Magazine",
+   "url": "https://www.quantamagazine.org/does-behavior-emerge-from-beyond-the-physical-world-20261130/",
+   "date": "Mon, 30 Nov 2026 15:14:15 +0000",
+   "fetched": true,
+   "id": "f1796083730675_10",
+   "fresh": true
+  },
+  {
+   "type": "video",
+   "topic": "physics",
    "title": "Why is the Coldest Temperature in the Universe Impossible to Reach?",
    "body": "Why is absolute zero impossible to reach?",
    "source": "Sleep On Physics",
@@ -98,8 +234,7 @@
    "vid": "Tiv1sf_UyhA",
    "date": "2026-11-29T22:00:27+00:00",
    "fetched": true,
-   "id": "f1796012408507_0",
-   "fresh": true
+   "id": "f1796012408507_0"
   },
   {
    "type": "read",
@@ -110,8 +245,7 @@
    "url": "https://simonwillison.net/2026/Nov/29/lennys-podcast/",
    "date": "2026-11-29T23:58:09+00:00",
    "fetched": true,
-   "id": "f1796012408507_1",
-   "fresh": true
+   "id": "f1796012408507_1"
   },
   {
    "type": "read",
@@ -122,8 +256,7 @@
    "url": "https://simonwillison.net/2026/Nov/29/sqlite-utils/",
    "date": "2026-11-29T22:28:22+00:00",
    "fetched": true,
-   "id": "f1796012408507_2",
-   "fresh": true
+   "id": "f1796012408507_2"
   },
   {
    "type": "read",
@@ -134,8 +267,7 @@
    "url": "https://simonwillison.net/2026/Nov/28/datasette-charts/",
    "date": "2026-11-28T02:50:55+00:00",
    "fetched": true,
-   "id": "f1796012408507_3",
-   "fresh": true
+   "id": "f1796012408507_3"
   },
   {
    "type": "video",
