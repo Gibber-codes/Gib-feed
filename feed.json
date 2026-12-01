@@ -98,8 +98,7 @@
    "vid": "AYIk6UGX08s",
    "date": "2026-11-30T22:00:21+00:00",
    "fetched": true,
-   "id": "f1796083730675_0",
-   "fresh": true
+   "id": "f1796083730675_0"
   },
   {
    "type": "video",
@@ -111,8 +110,7 @@
    "vid": "jDa0PE8k-5o",
    "date": "2026-11-30T21:30:49+00:00",
    "fetched": true,
-   "id": "f1796083730675_1",
-   "fresh": true
+   "id": "f1796083730675_1"
   },
   {
    "type": "video",
@@ -124,8 +122,7 @@
    "vid": "Gc5hsS4idP8",
    "date": "2026-11-30T22:33:41+00:00",
    "fetched": true,
-   "id": "f1796083730675_2",
-   "fresh": true
+   "id": "f1796083730675_2"
   },
   {
    "type": "video",
@@ -137,8 +134,7 @@
    "vid": "O5X5d0LY-ko",
    "date": "2026-11-30T20:15:13+00:00",
    "fetched": true,
-   "id": "f1796083730675_3",
-   "fresh": true
+   "id": "f1796083730675_3"
   },
   {
    "type": "read",
@@ -149,8 +145,7 @@
    "url": "https://simonwillison.net/2026/Nov/30/week-progress/",
    "date": "2026-11-30T19:57:27+00:00",
    "fetched": true,
-   "id": "f1796083730675_4",
-   "fresh": true
+   "id": "f1796083730675_4"
   },
   {
    "type": "read",
@@ -161,8 +156,7 @@
    "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
    "date": "Mon, 30 Nov 2026 22:15:02 GMT",
    "fetched": true,
-   "id": "f1796083730675_5",
-   "fresh": true
+   "id": "f1796083730675_5"
   },
   {
    "type": "read",
@@ -173,8 +167,7 @@
    "url": "https://huggingface.co/blog/allenai/olmicro",
    "date": "Mon, 30 Nov 2026 16:17:39 GMT",
    "fetched": true,
-   "id": "f1796083730675_6",
-   "fresh": true
+   "id": "f1796083730675_6"
   },
   {
    "type": "read",
@@ -185,8 +178,7 @@
    "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
    "date": "Mon, 30 Nov 2026 15:10:01 GMT",
    "fetched": true,
-   "id": "f1796083730675_7",
-   "fresh": true
+   "id": "f1796083730675_7"
   },
   {
    "type": "read",
@@ -197,8 +189,7 @@
    "url": "https://huggingface.co/blog/nvidia/autofa",
    "date": "Mon, 30 Nov 2026 13:56:10 GMT",
    "fetched": true,
-   "id": "f1796083730675_8",
-   "fresh": true
+   "id": "f1796083730675_8"
   },
   {
    "type": "read",
@@ -209,8 +200,7 @@
    "url": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
    "date": "Mon, 30 Nov 2026 11:16:32 GMT",
    "fetched": true,
-   "id": "f1796083730675_9",
-   "fresh": true
+   "id": "f1796083730675_9"
   },
   {
    "type": "read",
@@ -221,8 +211,7 @@
    "url": "https://www.quantamagazine.org/does-behavior-emerge-from-beyond-the-physical-world-20261130/",
    "date": "Mon, 30 Nov 2026 15:14:15 +0000",
    "fetched": true,
-   "id": "f1796083730675_10",
-   "fresh": true
+   "id": "f1796083730675_10"
   },
   {
    "type": "video",
