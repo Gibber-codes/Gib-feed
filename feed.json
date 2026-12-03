@@ -90,6 +90,57 @@
  "cards": [
   {
    "type": "video",
+   "topic": "ai",
+   "title": "This is Why Your Bank Security is Just Fine (for now!) - Computerphile",
+   "body": "Computerphile is supported by Jane Street.",
+   "source": "Computerphile",
+   "url": "https://www.youtube.com/watch?v=yqXJsX9E5tk",
+   "vid": "yqXJsX9E5tk",
+   "date": "2026-12-03T14:38:22+00:00",
+   "fetched": true,
+   "id": "f1796335842830_0",
+   "fresh": true
+  },
+  {
+   "type": "video",
+   "topic": "space",
+   "title": "Are There Undiscovered Elements?",
+   "body": "Are there undiscovered elements hiding beyond the edges of the periodic table?",
+   "source": "PBS Space Time",
+   "url": "https://www.youtube.com/watch?v=ZKFKSbmJk_I",
+   "vid": "ZKFKSbmJk_I",
+   "date": "2026-12-03T20:15:26+00:00",
+   "fetched": true,
+   "id": "f1796335842830_1",
+   "fresh": true
+  },
+  {
+   "type": "video",
+   "topic": "science",
+   "title": "This AI Company Is Ripping Us Off",
+   "body": "Is AI Slop going to destroy kurzgesagt?",
+   "source": "Kurzgesagt",
+   "url": "https://www.youtube.com/watch?v=_Jm620Z6wyo",
+   "vid": "_Jm620Z6wyo",
+   "date": "2026-12-03T15:00:01+00:00",
+   "fetched": true,
+   "id": "f1796335842830_2",
+   "fresh": true
+  },
+  {
+   "type": "read",
+   "topic": "ai",
+   "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+   "body": "New post from Hugging Face",
+   "source": "Hugging Face",
+   "url": "https://huggingface.co/blog/allenai/molmo3",
+   "date": "Thu, 03 Dec 2026 15:55:32 GMT",
+   "fetched": true,
+   "id": "f1796335842830_3",
+   "fresh": true
+  },
+  {
+   "type": "video",
    "topic": "physics",
    "title": "What Makes a Neutron Star Suddenly Spin Faster?",
    "body": "On December 12, 2016, a radio telescope in Tasmania caught something astronomers had waited nearly fifty years to see: the Vela pulsar, one of the most precise natural clocks in the galaxy, suddenly spinning faster.",
@@ -98,8 +149,7 @@
    "vid": "R1WSX7K3WVw",
    "date": "2026-12-02T22:00:24+00:00",
    "fetched": true,
-   "id": "f1796304873812_0",
-   "fresh": true
+   "id": "f1796304873812_0"
   },
   {
    "type": "video",
@@ -111,8 +161,7 @@
    "vid": "rQktQuQajV0",
    "date": "2026-12-03T09:52:34+00:00",
    "fetched": true,
-   "id": "f1796304873812_1",
-   "fresh": true
+   "id": "f1796304873812_1"
   },
   {
    "type": "video",
@@ -124,8 +173,7 @@
    "vid": "2xupbb_ULxg",
    "date": "2026-12-03T13:09:31+00:00",
    "fetched": true,
-   "id": "f1796304873812_2",
-   "fresh": true
+   "id": "f1796304873812_2"
   },
   {
    "type": "read",
@@ -136,8 +184,7 @@
    "url": "https://simonwillison.net/2026/Dec/3/matthew-prince/",
    "date": "2026-12-03T05:06:41+00:00",
    "fetched": true,
-   "id": "f1796304873812_3",
-   "fresh": true
+   "id": "f1796304873812_3"
   },
   {
    "type": "read",
@@ -148,8 +195,7 @@
    "url": "https://simonwillison.net/2026/Dec/2/datasette-charts/",
    "date": "2026-12-02T23:59:03+00:00",
    "fetched": true,
-   "id": "f1796304873812_4",
-   "fresh": true
+   "id": "f1796304873812_4"
   },
   {
    "type": "read",
@@ -160,8 +206,7 @@
    "url": "https://simonwillison.net/2026/Dec/2/datasette/",
    "date": "2026-12-02T20:09:05+00:00",
    "fetched": true,
-   "id": "f1796304873812_5",
-   "fresh": true
+   "id": "f1796304873812_5"
   },
   {
    "type": "read",
@@ -172,8 +217,7 @@
    "url": "https://huggingface.co/blog/qvac/visionpsy2-blog",
    "date": "Thu, 03 Dec 2026 05:01:31 GMT",
    "fetched": true,
-   "id": "f1796304873812_6",
-   "fresh": true
+   "id": "f1796304873812_6"
   },
   {
    "type": "read",
@@ -184,8 +228,7 @@
    "url": "https://huggingface.co/blog/voice-code-bench",
    "date": "Wed, 02 Dec 2026 00:00:00 GMT",
    "fetched": true,
-   "id": "f1796304873812_7",
-   "fresh": true
+   "id": "f1796304873812_7"
   },
   {
    "type": "video",
