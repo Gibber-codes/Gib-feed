@@ -1,6 +1,6 @@
 {
  "name": "GibberFeed",
- "updated": "2026-12-02",
+ "updated": "2026-12-03",
  "sources": {
   "youtube": [
    {
@@ -90,6 +90,105 @@
  "cards": [
   {
    "type": "video",
+   "topic": "physics",
+   "title": "What Makes a Neutron Star Suddenly Spin Faster?",
+   "body": "On December 12, 2016, a radio telescope in Tasmania caught something astronomers had waited nearly fifty years to see: the Vela pulsar, one of the most precise natural clocks in the galaxy, suddenly spinning faster.",
+   "source": "Sleep On Physics",
+   "url": "https://www.youtube.com/watch?v=R1WSX7K3WVw",
+   "vid": "R1WSX7K3WVw",
+   "date": "2026-12-02T22:00:24+00:00",
+   "fetched": true,
+   "id": "f1796304873812_0",
+   "fresh": true
+  },
+  {
+   "type": "video",
+   "topic": "ai",
+   "title": "Claude's Cryptography AI: Things Got Out of Control",
+   "body": "New from Two Minute Papers",
+   "source": "Two Minute Papers",
+   "url": "https://www.youtube.com/watch?v=rQktQuQajV0",
+   "vid": "rQktQuQajV0",
+   "date": "2026-12-03T09:52:34+00:00",
+   "fetched": true,
+   "id": "f1796304873812_1",
+   "fresh": true
+  },
+  {
+   "type": "video",
+   "topic": "ai",
+   "title": "Can We Trust an AI Proof of the Riemann Hypothesis? - Computerphile",
+   "body": "With AI math proofs and discoveries never out of the news, we discuss what it actually means for an AI to spit out thousands of lines of Lean code.",
+   "source": "Computerphile",
+   "url": "https://www.youtube.com/watch?v=2xupbb_ULxg",
+   "vid": "2xupbb_ULxg",
+   "date": "2026-12-03T13:09:31+00:00",
+   "fetched": true,
+   "id": "f1796304873812_2",
+   "fresh": true
+  },
+  {
+   "type": "read",
+   "topic": "ai",
+   "title": "Quoting Matthew Prince",
+   "body": "Yes, we were briefed on something.",
+   "source": "Simon Willison",
+   "url": "https://simonwillison.net/2026/Dec/3/matthew-prince/",
+   "date": "2026-12-03T05:06:41+00:00",
+   "fetched": true,
+   "id": "f1796304873812_3",
+   "fresh": true
+  },
+  {
+   "type": "read",
+   "topic": "ai",
+   "title": "Datasette Charts: Datasette Advent Day 2",
+   "body": "Datasette Charts: Datasette Advent Day 2 Datasette Charts is a brand new plugin for Datasette, which suggests charts automatically based on the shape of your data.",
+   "source": "Simon Willison",
+   "url": "https://simonwillison.net/2026/Dec/2/datasette-charts/",
+   "date": "2026-12-02T23:59:03+00:00",
+   "fetched": true,
+   "id": "f1796304873812_4",
+   "fresh": true
+  },
+  {
+   "type": "read",
+   "topic": "ai",
+   "title": "datasette 1.0a47",
+   "body": "Release: datasette 1.0a47 Several neat new features in today's Datasette alpha: Incoming many-to-one rows are now represented on the table page in the same way as many-to-many rows in Datasette 1.046 .",
+   "source": "Simon Willison",
+   "url": "https://simonwillison.net/2026/Dec/2/datasette/",
+   "date": "2026-12-02T20:09:05+00:00",
+   "fetched": true,
+   "id": "f1796304873812_5",
+   "fresh": true
+  },
+  {
+   "type": "read",
+   "topic": "ai",
+   "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
+   "body": "New post from Hugging Face",
+   "source": "Hugging Face",
+   "url": "https://huggingface.co/blog/qvac/visionpsy2-blog",
+   "date": "Thu, 03 Dec 2026 05:01:31 GMT",
+   "fetched": true,
+   "id": "f1796304873812_6",
+   "fresh": true
+  },
+  {
+   "type": "read",
+   "topic": "ai",
+   "title": "Voice Code Bench joins the Open ASR Leaderboard",
+   "body": "New post from Hugging Face",
+   "source": "Hugging Face",
+   "url": "https://huggingface.co/blog/voice-code-bench",
+   "date": "Wed, 02 Dec 2026 00:00:00 GMT",
+   "fetched": true,
+   "id": "f1796304873812_7",
+   "fresh": true
+  },
+  {
+   "type": "video",
    "topic": "ai",
    "title": "DeepMind Just Showed Us What AI Was Made For",
    "body": "New from Two Minute Papers",
@@ -98,8 +197,7 @@
    "vid": "qDpU-JsDfz4",
    "date": "2026-12-02T09:36:15+00:00",
    "fetched": true,
-   "id": "f1796235525733_0",
-   "fresh": true
+   "id": "f1796235525733_0"
   },
   {
    "type": "read",
@@ -110,8 +208,7 @@
    "url": "https://huggingface.co/blog/allenai/molmoweb2",
    "date": "Wed, 02 Dec 2026 15:59:23 GMT",
    "fetched": true,
-   "id": "f1796235525733_1",
-   "fresh": true
+   "id": "f1796235525733_1"
   },
   {
    "type": "read",
@@ -122,8 +219,7 @@
    "url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
    "date": "Wed, 02 Dec 2026 15:06:47 GMT",
    "fetched": true,
-   "id": "f1796235525733_2",
-   "fresh": true
+   "id": "f1796235525733_2"
   },
   {
    "type": "read",
@@ -134,8 +230,7 @@
    "url": "https://www.quantamagazine.org/with-a-counterexample-mathematicians-show-that-its-an-unfair-world-20261202/",
    "date": "Wed, 02 Dec 2026 14:55:39 +0000",
    "fetched": true,
-   "id": "f1796235525733_3",
-   "fresh": true
+   "id": "f1796235525733_3"
   },
   {
    "type": "video",
