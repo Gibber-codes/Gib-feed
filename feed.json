@@ -1,6 +1,6 @@
 {
  "name": "GibberFeed",
- "updated": "2026-12-03",
+ "updated": "2026-12-04",
  "sources": {
   "youtube": [
    {
@@ -89,6 +89,42 @@
  },
  "cards": [
   {
+   "type": "read",
+   "topic": "ai",
+   "title": "Creating tables and data entry in Datasette (Datasette Advent Day 3)",
+   "body": "Creating tables and data entry in Datasette (Datasette Advent Day 3) Today's video covers creating tables in Datasette, inserting and updating data, altering tables, and setting up foreign key and many-to-many…",
+   "source": "Simon Willison",
+   "url": "https://simonwillison.net/2026/Dec/3/creating-tables-and-data-entry/",
+   "date": "2026-12-03T23:59:21+00:00",
+   "fetched": true,
+   "id": "f1796384102047_0",
+   "fresh": true
+  },
+  {
+   "type": "read",
+   "topic": "ai",
+   "title": "datasette-graphql 3.1a0",
+   "body": "Release: datasette-graphql 3.1a0 The most notable features in this release for the Datasette GraphQL API endpoint plugin: GraphQL queries now run as the signed-in actor, so they work on instances and tables that require…",
+   "source": "Simon Willison",
+   "url": "https://simonwillison.net/2026/Dec/3/datasette-graphql/",
+   "date": "2026-12-03T19:04:57+00:00",
+   "fetched": true,
+   "id": "f1796384102047_1",
+   "fresh": true
+  },
+  {
+   "type": "read",
+   "topic": "ai",
+   "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+   "body": "New post from Hugging Face",
+   "source": "Hugging Face",
+   "url": "https://huggingface.co/blog/qwen4",
+   "date": "Fri, 04 Dec 2026 00:00:00 GMT",
+   "fetched": true,
+   "id": "f1796384102047_2",
+   "fresh": true
+  },
+  {
    "type": "video",
    "topic": "ai",
    "title": "This is Why Your Bank Security is Just Fine (for now!) - Computerphile",
@@ -98,8 +134,7 @@
    "vid": "yqXJsX9E5tk",
    "date": "2026-12-03T14:38:22+00:00",
    "fetched": true,
-   "id": "f1796335842830_0",
-   "fresh": true
+   "id": "f1796335842830_0"
   },
   {
    "type": "video",
@@ -111,8 +146,7 @@
    "vid": "ZKFKSbmJk_I",
    "date": "2026-12-03T20:15:26+00:00",
    "fetched": true,
-   "id": "f1796335842830_1",
-   "fresh": true
+   "id": "f1796335842830_1"
   },
   {
    "type": "video",
@@ -124,8 +158,7 @@
    "vid": "_Jm620Z6wyo",
    "date": "2026-12-03T15:00:01+00:00",
    "fetched": true,
-   "id": "f1796335842830_2",
-   "fresh": true
+   "id": "f1796335842830_2"
   },
   {
    "type": "read",
@@ -136,8 +169,7 @@
    "url": "https://huggingface.co/blog/allenai/molmo3",
    "date": "Thu, 03 Dec 2026 15:55:32 GMT",
    "fetched": true,
-   "id": "f1796335842830_3",
-   "fresh": true
+   "id": "f1796335842830_3"
   },
   {
    "type": "video",
