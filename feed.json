@@ -89,6 +89,94 @@
  },
  "cards": [
   {
+   "type": "video",
+   "topic": "ai",
+   "title": "Fei-Fei’s mom.",
+   "body": "Fei-Fei Li immigrated to the US from China in 1992, at the age of 15.",
+   "source": "Welch Labs",
+   "url": "https://www.youtube.com/watch?v=sJYxWag2ca8",
+   "vid": "sJYxWag2ca8",
+   "date": "2026-12-04T18:19:25+00:00",
+   "fetched": true,
+   "id": "f1796413602122_0",
+   "fresh": true
+  },
+  {
+   "type": "video",
+   "topic": "ai",
+   "title": "AI Math Proofs, The Factorization Analogy- Computerphile",
+   "body": "Computerphile is supported by Jane Street.",
+   "source": "Computerphile",
+   "url": "https://www.youtube.com/watch?v=lu3m3ROlnfE",
+   "vid": "lu3m3ROlnfE",
+   "date": "2026-12-04T15:00:05+00:00",
+   "fetched": true,
+   "id": "f1796413602122_1",
+   "fresh": true
+  },
+  {
+   "type": "video",
+   "topic": "ai",
+   "title": "The Math that Protects Your Data - Computerphile",
+   "body": "Computerphile is supported by Jane Street.",
+   "source": "Computerphile",
+   "url": "https://www.youtube.com/watch?v=2EJh6l_JXss",
+   "vid": "2EJh6l_JXss",
+   "date": "2026-12-04T13:00:12+00:00",
+   "fetched": true,
+   "id": "f1796413602122_2",
+   "fresh": true
+  },
+  {
+   "type": "video",
+   "topic": "science",
+   "title": "This Rock is Made of Asbestos…",
+   "body": "This gemstone looks safe…but it hides one of the most dangerous minerals on Earth.",
+   "source": "Veritasium",
+   "url": "https://www.youtube.com/watch?v=Cg6ROOBmBOk",
+   "vid": "Cg6ROOBmBOk",
+   "date": "2026-12-04T16:12:15+00:00",
+   "fetched": true,
+   "id": "f1796413602122_3",
+   "fresh": true
+  },
+  {
+   "type": "read",
+   "topic": "ai",
+   "title": "November sponsors-only newsletter",
+   "body": "This month: LLM inflection points at AIE Code Summit Engineering impact of LLMs on Lenny's Podcast My month of Claude Fable 5.2 External sandboxing for coding agents Claude helped solve the Riemann hypothesis Model…",
+   "source": "Simon Willison",
+   "url": "https://simonwillison.net/2026/Dec/4/november/",
+   "date": "2026-12-04T18:48:52+00:00",
+   "fetched": true,
+   "id": "f1796413602122_4",
+   "fresh": true
+  },
+  {
+   "type": "read",
+   "topic": "ai",
+   "title": "Ash: a leading Physical AI model built for the edge",
+   "body": "New post from Hugging Face",
+   "source": "Hugging Face",
+   "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+   "date": "Fri, 04 Dec 2026 15:30:06 GMT",
+   "fetched": true,
+   "id": "f1796413602122_5",
+   "fresh": true
+  },
+  {
+   "type": "read",
+   "topic": "science",
+   "title": "‘They Should Be Dead’: How Snow Insects Survive Freezing Temps",
+   "body": "Snow flies stay alive and active in temperatures that kills most other life.",
+   "source": "Quanta Magazine",
+   "url": "https://www.quantamagazine.org/they-should-be-dead-how-snow-insects-survive-freezing-temps-20261204/",
+   "date": "Fri, 04 Dec 2026 15:16:26 +0000",
+   "fetched": true,
+   "id": "f1796413602122_6",
+   "fresh": true
+  },
+  {
    "type": "read",
    "topic": "ai",
    "title": "Creating tables and data entry in Datasette (Datasette Advent Day 3)",
@@ -97,8 +185,7 @@
    "url": "https://simonwillison.net/2026/Dec/3/creating-tables-and-data-entry/",
    "date": "2026-12-03T23:59:21+00:00",
    "fetched": true,
-   "id": "f1796384102047_0",
-   "fresh": true
+   "id": "f1796384102047_0"
   },
   {
    "type": "read",
@@ -109,8 +196,7 @@
    "url": "https://simonwillison.net/2026/Dec/3/datasette-graphql/",
    "date": "2026-12-03T19:04:57+00:00",
    "fetched": true,
-   "id": "f1796384102047_1",
-   "fresh": true
+   "id": "f1796384102047_1"
   },
   {
    "type": "read",
@@ -121,8 +207,7 @@
    "url": "https://huggingface.co/blog/qwen4",
    "date": "Fri, 04 Dec 2026 00:00:00 GMT",
    "fetched": true,
-   "id": "f1796384102047_2",
-   "fresh": true
+   "id": "f1796384102047_2"
   },
   {
    "type": "video",
@@ -1860,61 +1945,6 @@
    "date": "Fri, 20 Nov 2026 00:00:00 GMT",
    "fetched": true,
    "id": "f1795652254976_84"
-  },
-  {
-   "type": "read",
-   "topic": "science",
-   "title": "Novel Experiments Expand the Hunt for ‘Ultralight’ Dark Matter",
-   "body": "Scientists are inventing new ways to search for the missing mass of the universe.",
-   "source": "Quanta Magazine",
-   "url": "https://www.quantamagazine.org/novel-experiments-expand-the-hunt-for-ultralight-dark-matter-20261125/",
-   "date": "Wed, 25 Nov 2026 14:00:49 +0000",
-   "fetched": true,
-   "id": "f1795652254976_85"
-  },
-  {
-   "type": "read",
-   "topic": "science",
-   "title": "The Incredible, Elegant DNA Repair System Makes Gene Editing Work",
-   "body": "Genetic information is sturdy, but its physical structure is sensitive.",
-   "source": "Quanta Magazine",
-   "url": "https://www.quantamagazine.org/the-incredible-elegant-dna-repair-system-makes-gene-editing-work-20261123/",
-   "date": "Mon, 23 Nov 2026 15:27:11 +0000",
-   "fetched": true,
-   "id": "f1795652254976_86"
-  },
-  {
-   "type": "read",
-   "topic": "science",
-   "title": "Network Researchers Nail Down Theory of ‘Perfect Resilience’",
-   "body": "When links in a communication network go down, messages can get routed in a loop.",
-   "source": "Quanta Magazine",
-   "url": "https://www.quantamagazine.org/network-researchers-nail-down-theory-of-perfect-resilience-20261120/",
-   "date": "Fri, 20 Nov 2026 14:50:41 +0000",
-   "fetched": true,
-   "id": "f1795652254976_87"
-  },
-  {
-   "type": "read",
-   "topic": "science",
-   "title": "How M.C. Escher’s Art Creates Bizarre Mathematical Worlds",
-   "body": "The artist had no formal math education, yet as a new exhibition shows, the insights revealed in his artwork became an enduring inspiration to mathematicians.",
-   "source": "Quanta Magazine",
-   "url": "https://www.quantamagazine.org/how-m-c-eschers-art-creates-bizarre-mathematical-worlds-20261118/",
-   "date": "Wed, 18 Nov 2026 15:51:40 +0000",
-   "fetched": true,
-   "id": "f1795652254976_88"
-  },
-  {
-   "type": "read",
-   "topic": "science",
-   "title": "What Makes Up the Cosmos? A 20-Year Survey Hints That Something Is Missing.",
-   "body": "An era-defining galaxy survey has released its final results.",
-   "source": "Quanta Magazine",
-   "url": "https://www.quantamagazine.org/what-makes-up-the-cosmos-a-20-year-survey-hints-that-something-is-missing-20261116/",
-   "date": "Mon, 16 Nov 2026 15:15:33 +0000",
-   "fetched": true,
-   "id": "f1795652254976_89"
   },
   {
    "type": "video",
