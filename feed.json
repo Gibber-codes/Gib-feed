@@ -1,6 +1,6 @@
 {
  "name": "GibberFeed",
- "updated": "2026-12-04",
+ "updated": "2026-12-05",
  "sources": {
   "youtube": [
    {
@@ -90,6 +90,67 @@
  "cards": [
   {
    "type": "video",
+   "topic": "physics",
+   "title": "Why Can Physics Predict Radioactive Decay but Not Which Atom Goes Next?",
+   "body": "Two atoms of the same isotope sit side by side.",
+   "source": "Sleep On Physics",
+   "url": "https://www.youtube.com/watch?v=HvHZrd6X31s",
+   "vid": "HvHZrd6X31s",
+   "date": "2026-12-04T22:00:10+00:00",
+   "fetched": true,
+   "id": "f1796445021333_0",
+   "fresh": true
+  },
+  {
+   "type": "read",
+   "topic": "ai",
+   "title": "Talk Python: Hello Python 3.15, now we can use 3.11",
+   "body": "Talk Python: Hello Python 3.15, now we can use 3.11 I'm the guest on the latest episode of the Talk Python podcast with Michael Kennedy.",
+   "source": "Simon Willison",
+   "url": "https://simonwillison.net/2026/Dec/4/talk-python/",
+   "date": "2026-12-04T23:54:46+00:00",
+   "fetched": true,
+   "id": "f1796445021333_1",
+   "fresh": true
+  },
+  {
+   "type": "read",
+   "topic": "ai",
+   "title": "Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4)",
+   "body": "Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4) Datasette Lite at at lite.datasette.io runs the server-side Datasette Python web application entirely in the browser, thanks to WebAssembly and…",
+   "source": "Simon Willison",
+   "url": "https://simonwillison.net/2026/Dec/4/datasette-lite/",
+   "date": "2026-12-04T23:34:10+00:00",
+   "fetched": true,
+   "id": "f1796445021333_2",
+   "fresh": true
+  },
+  {
+   "type": "read",
+   "topic": "science",
+   "title": "Novel Experiments Expand the Hunt for ‘Ultralight’ Dark Matter",
+   "body": "Scientists are inventing new ways to search for the missing mass of the universe.",
+   "source": "Quanta Magazine",
+   "url": "https://www.quantamagazine.org/novel-experiments-expand-the-hunt-for-ultralight-dark-matter-20261125/",
+   "date": "Wed, 25 Nov 2026 14:00:49 +0000",
+   "fetched": true,
+   "id": "f1796445021333_3",
+   "fresh": true
+  },
+  {
+   "type": "read",
+   "topic": "science",
+   "title": "The Incredible, Elegant DNA Repair System Makes Gene Editing Work",
+   "body": "Genetic information is sturdy, but its physical structure is sensitive.",
+   "source": "Quanta Magazine",
+   "url": "https://www.quantamagazine.org/the-incredible-elegant-dna-repair-system-makes-gene-editing-work-20261123/",
+   "date": "Mon, 23 Nov 2026 15:27:11 +0000",
+   "fetched": true,
+   "id": "f1796445021333_4",
+   "fresh": true
+  },
+  {
+   "type": "video",
    "topic": "ai",
    "title": "Fei-Fei’s mom.",
    "body": "Fei-Fei Li immigrated to the US from China in 1992, at the age of 15.",
@@ -98,8 +159,7 @@
    "vid": "sJYxWag2ca8",
    "date": "2026-12-04T18:19:25+00:00",
    "fetched": true,
-   "id": "f1796413602122_0",
-   "fresh": true
+   "id": "f1796413602122_0"
   },
   {
    "type": "video",
@@ -111,8 +171,7 @@
    "vid": "lu3m3ROlnfE",
    "date": "2026-12-04T15:00:05+00:00",
    "fetched": true,
-   "id": "f1796413602122_1",
-   "fresh": true
+   "id": "f1796413602122_1"
   },
   {
    "type": "video",
@@ -124,8 +183,7 @@
    "vid": "2EJh6l_JXss",
    "date": "2026-12-04T13:00:12+00:00",
    "fetched": true,
-   "id": "f1796413602122_2",
-   "fresh": true
+   "id": "f1796413602122_2"
   },
   {
    "type": "video",
@@ -137,8 +195,7 @@
    "vid": "Cg6ROOBmBOk",
    "date": "2026-12-04T16:12:15+00:00",
    "fetched": true,
-   "id": "f1796413602122_3",
-   "fresh": true
+   "id": "f1796413602122_3"
   },
   {
    "type": "read",
@@ -149,8 +206,7 @@
    "url": "https://simonwillison.net/2026/Dec/4/november/",
    "date": "2026-12-04T18:48:52+00:00",
    "fetched": true,
-   "id": "f1796413602122_4",
-   "fresh": true
+   "id": "f1796413602122_4"
   },
   {
    "type": "read",
@@ -161,8 +217,7 @@
    "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
    "date": "Fri, 04 Dec 2026 15:30:06 GMT",
    "fetched": true,
-   "id": "f1796413602122_5",
-   "fresh": true
+   "id": "f1796413602122_5"
   },
   {
    "type": "read",
@@ -173,8 +228,7 @@
    "url": "https://www.quantamagazine.org/they-should-be-dead-how-snow-insects-survive-freezing-temps-20261204/",
    "date": "Fri, 04 Dec 2026 15:16:26 +0000",
    "fetched": true,
-   "id": "f1796413602122_6",
-   "fresh": true
+   "id": "f1796413602122_6"
   },
   {
    "type": "read",
@@ -1890,61 +1944,6 @@
    "date": "Wed, 25 Nov 2026 18:52:55 GMT",
    "fetched": true,
    "id": "f1795652254976_79"
-  },
-  {
-   "type": "read",
-   "topic": "ai",
-   "title": "An Indic Voice Agent with CUGA",
-   "body": "New post from Hugging Face",
-   "source": "Hugging Face",
-   "url": "https://huggingface.co/blog/ibm-research/an-indic-voice-agent-with-cuga",
-   "date": "Wed, 25 Nov 2026 10:22:09 GMT",
-   "fetched": true,
-   "id": "f1795652254976_80"
-  },
-  {
-   "type": "read",
-   "topic": "ai",
-   "title": "Hill-climbing Inkling 2 Mini inference on one RTX PRO 6000",
-   "body": "New post from Hugging Face",
-   "source": "Hugging Face",
-   "url": "https://huggingface.co/blog/inkling-2-mini-inference-hillclimb",
-   "date": "Wed, 25 Nov 2026 00:00:00 GMT",
-   "fetched": true,
-   "id": "f1795652254976_81"
-  },
-  {
-   "type": "read",
-   "topic": "ai",
-   "title": "Microduck Obstacle Avoidance: A Sim2Real Workflow with Isaac Lab and Newton",
-   "body": "New post from Hugging Face",
-   "source": "Hugging Face",
-   "url": "https://huggingface.co/blog/nvidia/microduck-obstacle-avoidance",
-   "date": "Tue, 24 Nov 2026 16:34:13 GMT",
-   "fetched": true,
-   "id": "f1795652254976_82"
-  },
-  {
-   "type": "read",
-   "topic": "ai",
-   "title": "How to build and maintain an agentic evaluation",
-   "body": "New post from Hugging Face",
-   "source": "Hugging Face",
-   "url": "https://huggingface.co/blog/agentic-evals",
-   "date": "Mon, 23 Nov 2026 00:00:00 GMT",
-   "fetched": true,
-   "id": "f1795652254976_83"
-  },
-  {
-   "type": "read",
-   "topic": "ai",
-   "title": "Welcome Inkling 2 Mini, Cutting-edge Performance for your Local Setup",
-   "body": "New post from Hugging Face",
-   "source": "Hugging Face",
-   "url": "https://huggingface.co/blog/inkling2mini",
-   "date": "Fri, 20 Nov 2026 00:00:00 GMT",
-   "fetched": true,
-   "id": "f1795652254976_84"
   },
   {
    "type": "video",
