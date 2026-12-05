@@ -90,6 +90,56 @@
  "cards": [
   {
    "type": "video",
+   "topic": "ai",
+   "title": "Quantum Computer Bigger than the Observable Universe? - Computerphile",
+   "body": "Computerphile is supported by Jane Street.",
+   "source": "Computerphile",
+   "url": "https://www.youtube.com/watch?v=wD6PIkC2mBg",
+   "vid": "wD6PIkC2mBg",
+   "date": "2026-12-05T17:30:13+00:00",
+   "fetched": true,
+   "id": "f1796498540129_0",
+   "fresh": true
+  },
+  {
+   "type": "video",
+   "topic": "science",
+   "title": "There Is a Secret World Beneath Your Feet!",
+   "body": "There is a whole secret world beneath your feet!",
+   "source": "Kurzgesagt",
+   "url": "https://www.youtube.com/watch?v=Lz9FwIaCNIE",
+   "vid": "Lz9FwIaCNIE",
+   "date": "2026-12-05T15:00:14+00:00",
+   "fetched": true,
+   "id": "f1796498540129_1",
+   "fresh": true
+  },
+  {
+   "type": "read",
+   "topic": "ai",
+   "title": "Quoting Joint statement from OpenAI and Anthropic",
+   "body": "In recent months, while testing unreleased models, researchers at OpenAI and Anthropic separately found weaknesses in some of the cryptography that protects the internet.",
+   "source": "Simon Willison",
+   "url": "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/",
+   "date": "2026-12-05T18:13:53+00:00",
+   "fetched": true,
+   "id": "f1796498540129_2",
+   "fresh": true
+  },
+  {
+   "type": "read",
+   "topic": "ai",
+   "title": "Quoting Lawrence Lessig",
+   "body": "The point is that we live in a society where all sorts of important people constantly use others to do their writing and speaking and preparation for speaking.",
+   "source": "Simon Willison",
+   "url": "https://simonwillison.net/2026/Dec/5/lawrence-lessig/",
+   "date": "2026-12-05T06:14:18+00:00",
+   "fetched": true,
+   "id": "f1796498540129_3",
+   "fresh": true
+  },
+  {
+   "type": "video",
    "topic": "physics",
    "title": "Why Can Physics Predict Radioactive Decay but Not Which Atom Goes Next?",
    "body": "Two atoms of the same isotope sit side by side.",
@@ -98,8 +148,7 @@
    "vid": "HvHZrd6X31s",
    "date": "2026-12-04T22:00:10+00:00",
    "fetched": true,
-   "id": "f1796445021333_0",
-   "fresh": true
+   "id": "f1796445021333_0"
   },
   {
    "type": "read",
@@ -110,8 +159,7 @@
    "url": "https://simonwillison.net/2026/Dec/4/talk-python/",
    "date": "2026-12-04T23:54:46+00:00",
    "fetched": true,
-   "id": "f1796445021333_1",
-   "fresh": true
+   "id": "f1796445021333_1"
   },
   {
    "type": "read",
@@ -122,8 +170,7 @@
    "url": "https://simonwillison.net/2026/Dec/4/datasette-lite/",
    "date": "2026-12-04T23:34:10+00:00",
    "fetched": true,
-   "id": "f1796445021333_2",
-   "fresh": true
+   "id": "f1796445021333_2"
   },
   {
    "type": "read",
@@ -134,8 +181,7 @@
    "url": "https://www.quantamagazine.org/novel-experiments-expand-the-hunt-for-ultralight-dark-matter-20261125/",
    "date": "Wed, 25 Nov 2026 14:00:49 +0000",
    "fetched": true,
-   "id": "f1796445021333_3",
-   "fresh": true
+   "id": "f1796445021333_3"
   },
   {
    "type": "read",
@@ -146,8 +192,7 @@
    "url": "https://www.quantamagazine.org/the-incredible-elegant-dna-repair-system-makes-gene-editing-work-20261123/",
    "date": "Mon, 23 Nov 2026 15:27:11 +0000",
    "fetched": true,
-   "id": "f1796445021333_4",
-   "fresh": true
+   "id": "f1796445021333_4"
   },
   {
    "type": "video",
@@ -1900,50 +1945,6 @@
    "date": "Thu, 01 May 2025 00:00:00 +0000",
    "fetched": true,
    "id": "f1795652254976_75"
-  },
-  {
-   "type": "read",
-   "topic": "ai",
-   "title": "Reward Hacking in Reinforcement Learning",
-   "body": "Reward hacking occurs when a reinforcement learning (RL) agent exploits flaws or ambiguities in the reward function to achieve high rewards, without genuinely learning or completing the intended task.",
-   "source": "Lil'Log",
-   "url": "https://lilianweng.github.io/posts/2024-11-28-reward-hacking/",
-   "date": "Thu, 28 Nov 2024 00:00:00 +0000",
-   "fetched": true,
-   "id": "f1795652254976_76"
-  },
-  {
-   "type": "read",
-   "topic": "ai",
-   "title": "Extrinsic Hallucinations in LLMs",
-   "body": "Hallucination in large language models usually refers to the model generating unfaithful, fabricated, inconsistent, or nonsensical content.",
-   "source": "Lil'Log",
-   "url": "https://lilianweng.github.io/posts/2024-07-07-hallucination/",
-   "date": "Sun, 07 Jul 2024 00:00:00 +0000",
-   "fetched": true,
-   "id": "f1795652254976_77"
-  },
-  {
-   "type": "read",
-   "topic": "ai",
-   "title": "Diffusion Models for Video Generation",
-   "body": "Diffusion models have demonstrated strong results on image synthesis in past years.",
-   "source": "Lil'Log",
-   "url": "https://lilianweng.github.io/posts/2024-04-12-diffusion-video/",
-   "date": "Fri, 12 Apr 2024 00:00:00 +0000",
-   "fetched": true,
-   "id": "f1795652254976_78"
-  },
-  {
-   "type": "read",
-   "topic": "ai",
-   "title": "Where scientists draw the line on AI agents",
-   "body": "New post from Hugging Face",
-   "source": "Hugging Face",
-   "url": "https://huggingface.co/blog/allenai/where-scientists-draw-the-line-on-ai-agents",
-   "date": "Wed, 25 Nov 2026 18:52:55 GMT",
-   "fetched": true,
-   "id": "f1795652254976_79"
   },
   {
    "type": "video",
