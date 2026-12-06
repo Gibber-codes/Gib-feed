@@ -1,6 +1,6 @@
 {
  "name": "GibberFeed",
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "sources": {
   "youtube": [
    {
@@ -90,6 +90,79 @@
  "cards": [
   {
    "type": "video",
+   "topic": "physics",
+   "title": "How Can a Lightning Bolt Produce X-Rays?",
+   "body": "Lightning is supposed to be light, heat and thunder.",
+   "source": "Sleep On Physics",
+   "url": "https://www.youtube.com/watch?v=BfFvh2aTOKI",
+   "vid": "BfFvh2aTOKI",
+   "date": "2026-12-05T22:00:22+00:00",
+   "fetched": true,
+   "id": "f1796529792011_0",
+   "fresh": true
+  },
+  {
+   "type": "read",
+   "topic": "ai",
+   "title": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4)",
+   "body": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4) A video introduction to Datasette Agent , the AI assistant for Datasette that can help analyze and explore data held in a SQLite…",
+   "source": "Simon Willison",
+   "url": "https://simonwillison.net/2026/Dec/5/datasette-agent/",
+   "date": "2026-12-05T23:57:34+00:00",
+   "fetched": true,
+   "id": "f1796529792011_1",
+   "fresh": true
+  },
+  {
+   "type": "read",
+   "topic": "ai",
+   "title": "datasette-llm 0.2a0",
+   "body": "Release: datasette-llm 0.2a0 Installing Datasette Agent always pulls in the datasette-llm dependency, which itself pulls in LLM .",
+   "source": "Simon Willison",
+   "url": "https://simonwillison.net/2026/Dec/5/datasette-llm/",
+   "date": "2026-12-05T23:12:52+00:00",
+   "fetched": true,
+   "id": "f1796529792011_2",
+   "fresh": true
+  },
+  {
+   "type": "read",
+   "topic": "ai",
+   "title": "Reward Hacking in Reinforcement Learning",
+   "body": "Reward hacking occurs when a reinforcement learning (RL) agent exploits flaws or ambiguities in the reward function to achieve high rewards, without genuinely learning or completing the intended task.",
+   "source": "Lil'Log",
+   "url": "https://lilianweng.github.io/posts/2024-11-28-reward-hacking/",
+   "date": "Thu, 28 Nov 2024 00:00:00 +0000",
+   "fetched": true,
+   "id": "f1796529792011_3",
+   "fresh": true
+  },
+  {
+   "type": "read",
+   "topic": "ai",
+   "title": "Extrinsic Hallucinations in LLMs",
+   "body": "Hallucination in large language models usually refers to the model generating unfaithful, fabricated, inconsistent, or nonsensical content.",
+   "source": "Lil'Log",
+   "url": "https://lilianweng.github.io/posts/2024-07-07-hallucination/",
+   "date": "Sun, 07 Jul 2024 00:00:00 +0000",
+   "fetched": true,
+   "id": "f1796529792011_4",
+   "fresh": true
+  },
+  {
+   "type": "read",
+   "topic": "ai",
+   "title": "Diffusion Models for Video Generation",
+   "body": "Diffusion models have demonstrated strong results on image synthesis in past years.",
+   "source": "Lil'Log",
+   "url": "https://lilianweng.github.io/posts/2024-04-12-diffusion-video/",
+   "date": "Fri, 12 Apr 2024 00:00:00 +0000",
+   "fetched": true,
+   "id": "f1796529792011_5",
+   "fresh": true
+  },
+  {
+   "type": "video",
    "topic": "ai",
    "title": "Quantum Computer Bigger than the Observable Universe? - Computerphile",
    "body": "Computerphile is supported by Jane Street.",
@@ -98,8 +171,7 @@
    "vid": "wD6PIkC2mBg",
    "date": "2026-12-05T17:30:13+00:00",
    "fetched": true,
-   "id": "f1796498540129_0",
-   "fresh": true
+   "id": "f1796498540129_0"
   },
   {
    "type": "video",
@@ -111,8 +183,7 @@
    "vid": "Lz9FwIaCNIE",
    "date": "2026-12-05T15:00:14+00:00",
    "fetched": true,
-   "id": "f1796498540129_1",
-   "fresh": true
+   "id": "f1796498540129_1"
   },
   {
    "type": "read",
@@ -123,8 +194,7 @@
    "url": "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/",
    "date": "2026-12-05T18:13:53+00:00",
    "fetched": true,
-   "id": "f1796498540129_2",
-   "fresh": true
+   "id": "f1796498540129_2"
   },
   {
    "type": "read",
@@ -135,8 +205,7 @@
    "url": "https://simonwillison.net/2026/Dec/5/lawrence-lessig/",
    "date": "2026-12-05T06:14:18+00:00",
    "fetched": true,
-   "id": "f1796498540129_3",
-   "fresh": true
+   "id": "f1796498540129_3"
   },
   {
    "type": "video",
@@ -1879,72 +1948,6 @@
    "date": "2026-11-24T16:53:59+00:00",
    "fetched": true,
    "id": "f1795652254976_69"
-  },
-  {
-   "type": "read",
-   "topic": "ai",
-   "title": "datasette-charts 0.2a0",
-   "body": "Release: datasette-charts 0.2a0 I introduced this new charting plugin for Datasette yesterday .",
-   "source": "Simon Willison",
-   "url": "https://simonwillison.net/2026/Nov/24/datasette-charts/",
-   "date": "2026-11-24T04:24:29+00:00",
-   "fetched": true,
-   "id": "f1795652254976_70"
-  },
-  {
-   "type": "read",
-   "topic": "ai",
-   "title": "datasette-agent 0.7a1",
-   "body": "Release: datasette-agent 0.7a1 A small improvement to Datasette Agent : chat sessions could already open an iframe side panel that could then navigate to different pages.",
-   "source": "Simon Willison",
-   "url": "https://simonwillison.net/2026/Nov/24/datasette-agent/",
-   "date": "2026-11-24T03:45:57+00:00",
-   "fetched": true,
-   "id": "f1795652254976_71"
-  },
-  {
-   "type": "read",
-   "topic": "ai",
-   "title": "GLM-5.4: Toward Generalized Coding with Our First Loop Transformer",
-   "body": "GLM-5.4: Toward Generalized Coding with Our First Loop Transformer GLM 5.4 is now available from Chinese AI lab Z.ai.",
-   "source": "Simon Willison",
-   "url": "https://simonwillison.net/2026/Nov/23/glm-54/",
-   "date": "2026-11-23T23:40:49+00:00",
-   "fetched": true,
-   "id": "f1795652254976_72"
-  },
-  {
-   "type": "read",
-   "topic": "ai",
-   "title": "Harness Engineering for Self-Improvement",
-   "body": "The concept of recursive self-improvement (RSI) dates back to I.",
-   "source": "Lil'Log",
-   "url": "https://lilianweng.github.io/posts/2026-07-04-harness/",
-   "date": "Sat, 04 Jul 2026 00:00:00 +0000",
-   "fetched": true,
-   "id": "f1795652254976_73"
-  },
-  {
-   "type": "read",
-   "topic": "ai",
-   "title": "Scaling Laws, Carefully",
-   "body": "Scaling laws are one of the most critical empirical findings in deep learning.",
-   "source": "Lil'Log",
-   "url": "https://lilianweng.github.io/posts/2026-06-24-scaling-laws/",
-   "date": "Wed, 24 Jun 2026 00:00:00 +0000",
-   "fetched": true,
-   "id": "f1795652254976_74"
-  },
-  {
-   "type": "read",
-   "topic": "ai",
-   "title": "Why We Think",
-   "body": "Special thanks to John Schulman for a lot of super valuable feedback and direct edits on this post.",
-   "source": "Lil'Log",
-   "url": "https://lilianweng.github.io/posts/2025-05-01-thinking/",
-   "date": "Thu, 01 May 2025 00:00:00 +0000",
-   "fetched": true,
-   "id": "f1795652254976_75"
   },
   {
    "type": "video",
