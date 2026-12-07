@@ -1,6 +1,6 @@
 {
  "name": "GibberFeed",
- "updated": "2026-12-06",
+ "updated": "2026-12-07",
  "sources": {
   "youtube": [
    {
@@ -90,6 +90,43 @@
  "cards": [
   {
    "type": "video",
+   "topic": "physics",
+   "title": "How Can One Photon Become Two Entangled Photons?",
+   "body": "A single photon enters a crystal and comes out as two.",
+   "source": "Sleep On Physics",
+   "url": "https://www.youtube.com/watch?v=QK-At9XJ15A",
+   "vid": "QK-At9XJ15A",
+   "date": "2026-12-06T22:00:07+00:00",
+   "fetched": true,
+   "id": "f1796617285600_0",
+   "fresh": true
+  },
+  {
+   "type": "read",
+   "topic": "ai",
+   "title": "Generating Objects via Output",
+   "body": "Structured outputs with AI SDK.",
+   "source": "AI Hero",
+   "url": "https://www.aihero.dev/workshops/ai-sdk-v6-crash-course/generating-objects-via-output~dkm2k",
+   "date": "Tue, 09 Sep 2025 14:47:27 GMT",
+   "fetched": true,
+   "id": "f1796617285600_1",
+   "fresh": true
+  },
+  {
+   "type": "read",
+   "topic": "ai",
+   "title": "Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6)",
+   "body": "Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6) Datasette Apps are HTML+JavaScript applications that live inside Datasette, running in a sandbox that allows them…",
+   "source": "Simon Willison",
+   "url": "https://simonwillison.net/2026/Dec/6/datasette-apps/",
+   "date": "2026-12-06T21:40:29+00:00",
+   "fetched": true,
+   "id": "f1796617285600_2",
+   "fresh": true
+  },
+  {
+   "type": "video",
    "topic": "ai",
    "title": "The End of \"Set & Forget\" Security - Computerphile",
    "body": "Computerphile is supported by Jane Street.",
@@ -98,8 +135,7 @@
    "vid": "7ho6vc1HCuE",
    "date": "2026-12-06T13:00:30+00:00",
    "fetched": true,
-   "id": "f1796584945947_0",
-   "fresh": true
+   "id": "f1796584945947_0"
   },
   {
    "type": "read",
@@ -110,8 +146,7 @@
    "url": "https://lilianweng.github.io/posts/2026-07-04-harness/",
    "date": "Sat, 04 Jul 2026 00:00:00 +0000",
    "fetched": true,
-   "id": "f1796584945947_1",
-   "fresh": true
+   "id": "f1796584945947_1"
   },
   {
    "type": "read",
@@ -122,8 +157,7 @@
    "url": "https://lilianweng.github.io/posts/2026-06-24-scaling-laws/",
    "date": "Wed, 24 Jun 2026 00:00:00 +0000",
    "fetched": true,
-   "id": "f1796584945947_2",
-   "fresh": true
+   "id": "f1796584945947_2"
   },
   {
    "type": "read",
@@ -134,8 +168,7 @@
    "url": "https://lilianweng.github.io/posts/2025-05-01-thinking/",
    "date": "Thu, 01 May 2025 00:00:00 +0000",
    "fetched": true,
-   "id": "f1796584945947_3",
-   "fresh": true
+   "id": "f1796584945947_3"
   },
   {
    "type": "video",
@@ -1914,39 +1947,6 @@
    "date": "Sat, 16 May 2026 00:00:00 GMT",
    "fetched": true,
    "id": "f1795652254976_62"
-  },
-  {
-   "type": "read",
-   "topic": "ai",
-   "title": "Skills Newsletter",
-   "body": "A practical skill system for engineers who want to use AI without giving up their standards.",
-   "source": "AI Hero",
-   "url": "https://www.aihero.dev/skills/subscribe",
-   "date": "Sat, 16 May 2026 00:00:00 GMT",
-   "fetched": true,
-   "id": "f1795652254976_63"
-  },
-  {
-   "type": "read",
-   "topic": "ai",
-   "title": "AI Coding Crash Course",
-   "body": "Ship faster than ever before by taking control of your code, with software engineering fundamentals.",
-   "source": "AI Hero",
-   "url": "https://www.aihero.dev/workshops/ai-coding-crash-course",
-   "date": "Mon, 17 Aug 2026 21:46:41 GMT",
-   "fetched": true,
-   "id": "f1795652254976_64"
-  },
-  {
-   "type": "read",
-   "topic": "ai",
-   "title": "AI SDK v6 Crash Course",
-   "body": "Here's how *you* become an AI developer — fast",
-   "source": "AI Hero",
-   "url": "https://www.aihero.dev/workshops/ai-sdk-v6-crash-course",
-   "date": "Fri, 06 Nov 2026 04:07:32 GMT",
-   "fetched": true,
-   "id": "f1795652254976_65"
   },
   {
    "type": "video",
