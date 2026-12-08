@@ -90,6 +90,95 @@
  "cards": [
   {
    "type": "video",
+   "topic": "ai",
+   "title": "This Free AI Just Made AI Subscriptions Look Ridiculous",
+   "body": "New from Two Minute Papers",
+   "source": "Two Minute Papers",
+   "url": "https://www.youtube.com/watch?v=9cAkSBXcPUk",
+   "vid": "9cAkSBXcPUk",
+   "date": "2026-12-08T14:23:44+00:00",
+   "fetched": true,
+   "id": "f1796768857386_0",
+   "fresh": true
+  },
+  {
+   "type": "video",
+   "topic": "space",
+   "title": "Are There Infinite Versions of You?",
+   "body": "Are there infinite versions of you living in the quantum multiverse?",
+   "source": "PBS Space Time",
+   "url": "https://www.youtube.com/watch?v=JyVvDgiowtg",
+   "vid": "JyVvDgiowtg",
+   "date": "2026-12-08T20:45:10+00:00",
+   "fetched": true,
+   "id": "f1796768857386_1",
+   "fresh": true
+  },
+  {
+   "type": "video",
+   "topic": "science",
+   "title": "Are Rogue Waves Real?",
+   "body": "Do monster waves really exist?",
+   "source": "Veritasium",
+   "url": "https://www.youtube.com/watch?v=WbM7GP7QoEM",
+   "vid": "WbM7GP7QoEM",
+   "date": "2026-11-25T14:00:52+00:00",
+   "fetched": true,
+   "id": "f1796768857386_2",
+   "fresh": true
+  },
+  {
+   "type": "video",
+   "topic": "science",
+   "title": "Does adding helium reduce a balloon’s mass?",
+   "body": "These questions are from our upcoming table top game Elements of Truth.",
+   "source": "Veritasium",
+   "url": "https://www.youtube.com/watch?v=HZjRoKgDnow",
+   "vid": "HZjRoKgDnow",
+   "date": "2026-11-20T14:34:58+00:00",
+   "fetched": true,
+   "id": "f1796768857386_3",
+   "fresh": true
+  },
+  {
+   "type": "video",
+   "topic": "science",
+   "title": "What Happens If We Spin the Earth Twice as Fast?",
+   "body": "What would happen if the Earth suddenly started spinning twice as fast?",
+   "source": "Kurzgesagt",
+   "url": "https://www.youtube.com/watch?v=hCkyIuXEGGk",
+   "vid": "hCkyIuXEGGk",
+   "date": "2026-11-24T16:00:24+00:00",
+   "fetched": true,
+   "id": "f1796768857386_4",
+   "fresh": true
+  },
+  {
+   "type": "read",
+   "topic": "ai",
+   "title": "Quoting Anthropic",
+   "body": "Starting today, our Usage Policy will prohibit using Claude to develop novel or improved methods to break widely used cryptography, or to solve the mathematical problems its security relies on.",
+   "source": "Simon Willison",
+   "url": "https://simonwillison.net/2026/Dec/8/anthropic/",
+   "date": "2026-12-08T19:17:25+00:00",
+   "fetched": true,
+   "id": "f1796768857386_5",
+   "fresh": true
+  },
+  {
+   "type": "read",
+   "topic": "ai",
+   "title": "SPECTER3: Embeddings for scientific search and patent retrieval",
+   "body": "New post from Hugging Face",
+   "source": "Hugging Face",
+   "url": "https://huggingface.co/blog/allenai/specter3",
+   "date": "Tue, 08 Dec 2026 20:06:21 GMT",
+   "fetched": true,
+   "id": "f1796768857386_6",
+   "fresh": true
+  },
+  {
+   "type": "video",
    "topic": "physics",
    "title": "We Used To Have No Idea How Sight Worked",
    "body": "You'll also save 20% off an annual subscription.",
@@ -98,8 +187,7 @@
    "vid": "5qYRfCnIITk",
    "date": "2026-11-12T17:27:13+00:00",
    "fetched": true,
-   "id": "f1796717984155_0",
-   "fresh": true
+   "id": "f1796717984155_0"
   },
   {
    "type": "video",
@@ -111,8 +199,7 @@
    "vid": "QXXqSh5qAuA",
    "date": "2026-10-29T18:52:56+00:00",
    "fetched": true,
-   "id": "f1796717984155_1",
-   "fresh": true
+   "id": "f1796717984155_1"
   },
   {
    "type": "video",
@@ -124,8 +211,7 @@
    "vid": "YBKuWCA5pug",
    "date": "2026-10-24T16:00:02+00:00",
    "fetched": true,
-   "id": "f1796717984155_2",
-   "fresh": true
+   "id": "f1796717984155_2"
   },
   {
    "type": "video",
@@ -137,8 +223,7 @@
    "vid": "31kyER-8dak",
    "date": "2026-10-10T19:00:33+00:00",
    "fetched": true,
-   "id": "f1796717984155_3",
-   "fresh": true
+   "id": "f1796717984155_3"
   },
   {
    "type": "video",
@@ -150,8 +235,7 @@
    "vid": "4YvnVJRlQQs",
    "date": "2026-08-19T14:45:49+00:00",
    "fetched": true,
-   "id": "f1796717984155_4",
-   "fresh": true
+   "id": "f1796717984155_4"
   },
   {
    "type": "read",
@@ -162,8 +246,7 @@
    "url": "https://www.aihero.dev/newsletter",
    "date": "Sat, 16 May 2026 00:00:00 GMT",
    "fetched": true,
-   "id": "f1796717984155_5",
-   "fresh": true
+   "id": "f1796717984155_5"
   },
   {
    "type": "read",
@@ -174,8 +257,7 @@
    "url": "https://simonwillison.net/2026/Dec/7/llm/",
    "date": "2026-12-07T23:57:32+00:00",
    "fetched": true,
-   "id": "f1796717984155_6",
-   "fresh": true
+   "id": "f1796717984155_6"
   },
   {
    "type": "read",
@@ -186,8 +268,7 @@
    "url": "https://simonwillison.net/2026/Dec/7/datasette-llm-2/",
    "date": "2026-12-07T07:03:41+00:00",
    "fetched": true,
-   "id": "f1796717984155_7",
-   "fresh": true
+   "id": "f1796717984155_7"
   },
   {
    "type": "read",
@@ -198,8 +279,7 @@
    "url": "https://huggingface.co/blog/ssh-post-quantum",
    "date": "Tue, 08 Dec 2026 00:00:00 GMT",
    "fetched": true,
-   "id": "f1796717984155_8",
-   "fresh": true
+   "id": "f1796717984155_8"
   },
   {
    "type": "video",
@@ -1859,90 +1939,6 @@
    "date": "2026-09-01T19:21:24+00:00",
    "fetched": true,
    "id": "f1795652254976_35"
-  },
-  {
-   "type": "video",
-   "topic": "ai",
-   "title": "Introducing Claude Fable 5.1",
-   "body": "Claude Fable 5.1 is the latest upgrade to our most capable class of models.",
-   "source": "Anthropic",
-   "url": "https://www.youtube.com/watch?v=ROF2Nv_KjOM",
-   "vid": "ROF2Nv_KjOM",
-   "date": "2026-09-01T18:02:31+00:00",
-   "fetched": true,
-   "id": "f1795652254976_36"
-  },
-  {
-   "type": "video",
-   "topic": "ai",
-   "title": "Model Hardware Standard: AI operating physical equipment",
-   "body": "The Model Hardware Standard (MHS) is a new standard for AI agents to safely operate physical equipment in scientific research and advanced manufacturing.",
-   "source": "Anthropic",
-   "url": "https://www.youtube.com/watch?v=UxJZrCFzTHY",
-   "vid": "UxJZrCFzTHY",
-   "date": "2026-08-28T00:40:16+00:00",
-   "fetched": true,
-   "id": "f1795652254976_37"
-  },
-  {
-   "type": "video",
-   "topic": "space",
-   "title": "We Mapped the Invisible Universe. Something Doesn’t Add Up.",
-   "body": "Use the code: pbsspace for 22% off this black friday!",
-   "source": "PBS Space Time",
-   "url": "https://www.youtube.com/watch?v=sQUILVdbo4Y",
-   "vid": "sQUILVdbo4Y",
-   "date": "2026-11-24T21:30:16+00:00",
-   "fetched": true,
-   "id": "f1795652254976_38"
-  },
-  {
-   "type": "video",
-   "topic": "space",
-   "title": "The Universe Should NOT Exist!",
-   "body": "The universe shouldn't exist.",
-   "source": "PBS Space Time",
-   "url": "https://www.youtube.com/watch?v=1zvKzVyP8XA",
-   "vid": "1zvKzVyP8XA",
-   "date": "2026-11-19T20:15:33+00:00",
-   "fetched": true,
-   "id": "f1795652254976_39"
-  },
-  {
-   "type": "video",
-   "topic": "space",
-   "title": "AI Is Breaking Math. Will It Solve Physics Next?",
-   "body": "(Promotions do not apply to Limited Editions and Shards)",
-   "source": "PBS Space Time",
-   "url": "https://www.youtube.com/watch?v=wCRzZ0ccP_0",
-   "vid": "wCRzZ0ccP_0",
-   "date": "2026-11-17T20:15:18+00:00",
-   "fetched": true,
-   "id": "f1795652254976_40"
-  },
-  {
-   "type": "video",
-   "topic": "space",
-   "title": "What Happened Before The Big Bang?",
-   "body": "What happened before the Big Bang?",
-   "source": "PBS Space Time",
-   "url": "https://www.youtube.com/watch?v=AlQcCMRiOnE",
-   "vid": "AlQcCMRiOnE",
-   "date": "2026-11-12T20:15:25+00:00",
-   "fetched": true,
-   "id": "f1795652254976_41"
-  },
-  {
-   "type": "video",
-   "topic": "space",
-   "title": "How Black Holes EAT Entire Galaxies",
-   "body": "Black holes don't just swallow matter—they may be responsible for shutting down star formation across some of the largest galaxies in the universe.",
-   "source": "PBS Space Time",
-   "url": "https://www.youtube.com/watch?v=e1zyr9K03c0",
-   "vid": "e1zyr9K03c0",
-   "date": "2026-11-09T20:15:17+00:00",
-   "fetched": true,
-   "id": "f1795652254976_42"
   },
   {
    "type": "video",
