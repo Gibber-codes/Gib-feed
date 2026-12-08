@@ -1,6 +1,6 @@
 {
  "name": "GibberFeed",
- "updated": "2026-12-07",
+ "updated": "2026-12-08",
  "sources": {
   "youtube": [
    {
@@ -91,6 +91,142 @@
   {
    "type": "video",
    "topic": "physics",
+   "title": "Why Do Atomic Nuclei Have Magic Numbers?",
+   "body": "These are the magic numbers of nuclear physics, and they reveal a hidden order deep inside every atom.",
+   "source": "Sleep On Physics",
+   "url": "https://www.youtube.com/watch?v=G4COzZMAlxI",
+   "vid": "G4COzZMAlxI",
+   "date": "2026-12-07T22:00:27+00:00",
+   "fetched": true,
+   "id": "f1796690120275_0",
+   "fresh": true
+  },
+  {
+   "type": "video",
+   "topic": "ai",
+   "title": "Why don’t models get stuck?",
+   "body": "New from Welch Labs",
+   "source": "Welch Labs",
+   "url": "https://www.youtube.com/watch?v=K0-9BvOUj1I",
+   "vid": "K0-9BvOUj1I",
+   "date": "2026-12-07T22:02:34+00:00",
+   "fetched": true,
+   "id": "f1796690120275_1",
+   "fresh": true
+  },
+  {
+   "type": "video",
+   "topic": "science",
+   "title": "Stealth is so much weirder than I thought...",
+   "body": "Can you hide 20 tonnes of flying metal from radar?",
+   "source": "Veritasium",
+   "url": "https://www.youtube.com/watch?v=A_5xGnBny0k",
+   "vid": "A_5xGnBny0k",
+   "date": "2026-12-07T16:43:48+00:00",
+   "fetched": true,
+   "id": "f1796690120275_2",
+   "fresh": true
+  },
+  {
+   "type": "video",
+   "topic": "science",
+   "title": "Could You Have Two Hearts?",
+   "body": "Could you have two hearts?",
+   "source": "Kurzgesagt",
+   "url": "https://www.youtube.com/watch?v=_ak28Nr7JAU",
+   "vid": "_ak28Nr7JAU",
+   "date": "2026-12-07T15:00:03+00:00",
+   "fetched": true,
+   "id": "f1796690120275_3",
+   "fresh": true
+  },
+  {
+   "type": "read",
+   "topic": "ai",
+   "title": "Skills Newsletter",
+   "body": "A practical skill system for engineers who want to use AI without giving up their standards.",
+   "source": "AI Hero",
+   "url": "https://www.aihero.dev/skills/subscribe",
+   "date": "Sat, 16 May 2026 00:00:00 GMT",
+   "fetched": true,
+   "id": "f1796690120275_4",
+   "fresh": true
+  },
+  {
+   "type": "read",
+   "topic": "ai",
+   "title": "AI Coding Crash Course",
+   "body": "Ship faster than ever before by taking control of your code, with software engineering fundamentals.",
+   "source": "AI Hero",
+   "url": "https://www.aihero.dev/workshops/ai-coding-crash-course",
+   "date": "Mon, 17 Aug 2026 21:46:41 GMT",
+   "fetched": true,
+   "id": "f1796690120275_5",
+   "fresh": true
+  },
+  {
+   "type": "read",
+   "topic": "ai",
+   "title": "AI SDK v6 Crash Course",
+   "body": "Here's how *you* become an AI developer — fast",
+   "source": "AI Hero",
+   "url": "https://www.aihero.dev/workshops/ai-sdk-v6-crash-course",
+   "date": "Fri, 06 Nov 2026 04:07:32 GMT",
+   "fetched": true,
+   "id": "f1796690120275_6",
+   "fresh": true
+  },
+  {
+   "type": "read",
+   "topic": "ai",
+   "title": "A web app for running live transcription through Cohere Transcribe 2",
+   "body": "Cohere released their new Transcribe 2 family of speech-to-text models this morning - two models, one full-sized and one \"nano\" variant, both under the Apache 2.0 license.",
+   "source": "Simon Willison",
+   "url": "https://simonwillison.net/2026/Dec/7/transcribe-2/",
+   "date": "2026-12-07T21:46:56+00:00",
+   "fetched": true,
+   "id": "f1796690120275_7",
+   "fresh": true
+  },
+  {
+   "type": "read",
+   "topic": "ai",
+   "title": "LLM UI Smells & How to Avoid Them",
+   "body": "LLM UI Smells & How to Avoid Them Everyone is familiar with the tells of LLM-generated text - \"worth naming\", \"No X, no Y\", \"that's why X mattered\", etc .",
+   "source": "Simon Willison",
+   "url": "https://simonwillison.net/2026/Dec/7/llm-ui-smells/",
+   "date": "2026-12-07T05:33:18+00:00",
+   "fetched": true,
+   "id": "f1796690120275_8",
+   "fresh": true
+  },
+  {
+   "type": "read",
+   "topic": "ai",
+   "title": "Harness Adapters for All, Now!",
+   "body": "New post from Hugging Face",
+   "source": "Hugging Face",
+   "url": "https://huggingface.co/blog/harness-adapters-for-all",
+   "date": "Mon, 07 Dec 2026 00:00:00 GMT",
+   "fetched": true,
+   "id": "f1796690120275_9",
+   "fresh": true
+  },
+  {
+   "type": "read",
+   "topic": "science",
+   "title": "What Can We Learn From the Absurdity of Boltzmann Brains?",
+   "body": "Statistical mechanics suggests that we could be disembodied brains at the end of the universe.",
+   "source": "Quanta Magazine",
+   "url": "https://www.quantamagazine.org/what-can-we-learn-from-the-absurdity-of-boltzmann-brains-20261207/",
+   "date": "Mon, 07 Dec 2026 15:30:54 +0000",
+   "fetched": true,
+   "id": "f1796690120275_10",
+   "fresh": true
+  },
+  {
+   "type": "video",
+   "topic": "physics",
    "title": "How Can One Photon Become Two Entangled Photons?",
    "body": "A single photon enters a crystal and comes out as two.",
    "source": "Sleep On Physics",
@@ -98,8 +234,7 @@
    "vid": "QK-At9XJ15A",
    "date": "2026-12-06T22:00:07+00:00",
    "fetched": true,
-   "id": "f1796617285600_0",
-   "fresh": true
+   "id": "f1796617285600_0"
   },
   {
    "type": "read",
@@ -110,8 +245,7 @@
    "url": "https://www.aihero.dev/workshops/ai-sdk-v6-crash-course/generating-objects-via-output~dkm2k",
    "date": "Tue, 09 Sep 2025 14:47:27 GMT",
    "fetched": true,
-   "id": "f1796617285600_1",
-   "fresh": true
+   "id": "f1796617285600_1"
   },
   {
    "type": "read",
@@ -122,8 +256,7 @@
    "url": "https://simonwillison.net/2026/Dec/6/datasette-apps/",
    "date": "2026-12-06T21:40:29+00:00",
    "fetched": true,
-   "id": "f1796617285600_2",
-   "fresh": true
+   "id": "f1796617285600_2"
   },
   {
    "type": "video",
@@ -1816,137 +1949,6 @@
    "date": "2026-11-19T15:00:34+00:00",
    "fetched": true,
    "id": "f1795652254976_51"
-  },
-  {
-   "type": "video",
-   "topic": "science",
-   "title": "Cool Down Your Room... With a FRIDGE?",
-   "body": "Opening a fridge lets a cold breeze out, so could you use it to cool down your room?",
-   "source": "Kurzgesagt",
-   "url": "https://www.youtube.com/watch?v=NKeZ_HRk_O8",
-   "vid": "NKeZ_HRk_O8",
-   "date": "2026-11-14T15:00:11+00:00",
-   "fetched": true,
-   "id": "f1795652254976_52"
-  },
-  {
-   "type": "video",
-   "topic": "science",
-   "title": "What Is Food Fortification?",
-   "body": "Can you eat enough and still starve?",
-   "source": "Kurzgesagt",
-   "url": "https://www.youtube.com/watch?v=Y1vEGsnNYek",
-   "vid": "Y1vEGsnNYek",
-   "date": "2026-11-12T16:00:37+00:00",
-   "fetched": true,
-   "id": "f1795652254976_53"
-  },
-  {
-   "type": "video",
-   "topic": "science",
-   "title": "Dying Is Complicated",
-   "body": "Sources & further reading:",
-   "source": "Kurzgesagt",
-   "url": "https://www.youtube.com/watch?v=fEjvSbI_PT4",
-   "vid": "fEjvSbI_PT4",
-   "date": "2026-11-10T15:00:01+00:00",
-   "fetched": true,
-   "id": "f1795652254976_54"
-  },
-  {
-   "type": "video",
-   "topic": "science",
-   "title": "How Does Ketamine Work?",
-   "body": "Ketamine is often used in medicine as one of medicine's safest painkillers, but without safeguards, it can be very dangerous.",
-   "source": "Kurzgesagt",
-   "url": "https://www.youtube.com/watch?v=KBfIo9sZbC4",
-   "vid": "KBfIo9sZbC4",
-   "date": "2026-10-29T15:30:29+00:00",
-   "fetched": true,
-   "id": "f1795652254976_55"
-  },
-  {
-   "type": "video",
-   "topic": "physics",
-   "title": "We Used To Have No Idea How Sight Worked",
-   "body": "You'll also save 20% off an annual subscription.",
-   "source": "minutephysics",
-   "url": "https://www.youtube.com/watch?v=5qYRfCnIITk",
-   "vid": "5qYRfCnIITk",
-   "date": "2026-11-12T17:27:13+00:00",
-   "fetched": true,
-   "id": "f1795652254976_56"
-  },
-  {
-   "type": "video",
-   "topic": "physics",
-   "title": "What if We Can't Detect Dark Matter?",
-   "body": "50x50: Science Across America is a national series uncovering exceptional science in all 50 states.",
-   "source": "minutephysics",
-   "url": "https://www.youtube.com/watch?v=QXXqSh5qAuA",
-   "vid": "QXXqSh5qAuA",
-   "date": "2026-10-29T18:52:56+00:00",
-   "fetched": true,
-   "id": "f1795652254976_57"
-  },
-  {
-   "type": "video",
-   "topic": "physics",
-   "title": "Why do hot objects glow?",
-   "body": "A process called \"blackbody radiation\" makes all objects glow with light of a color depending on their temperature.",
-   "source": "minutephysics",
-   "url": "https://www.youtube.com/watch?v=YBKuWCA5pug",
-   "vid": "YBKuWCA5pug",
-   "date": "2026-10-24T16:00:02+00:00",
-   "fetched": true,
-   "id": "f1795652254976_58"
-  },
-  {
-   "type": "video",
-   "topic": "physics",
-   "title": "What if you try to sandwich a cube between two portals?",
-   "body": "What if you try to sandwich a cube between two portals?",
-   "source": "minutephysics",
-   "url": "https://www.youtube.com/watch?v=31kyER-8dak",
-   "vid": "31kyER-8dak",
-   "date": "2026-10-10T19:00:33+00:00",
-   "fetched": true,
-   "id": "f1795652254976_59"
-  },
-  {
-   "type": "video",
-   "topic": "physics",
-   "title": "The Wavy Window Paradox",
-   "body": "We look through windows every single day, yet the fact we can see a clear image through them is actually kind of amazing - this video explains why.",
-   "source": "minutephysics",
-   "url": "https://www.youtube.com/watch?v=4YvnVJRlQQs",
-   "vid": "4YvnVJRlQQs",
-   "date": "2026-08-19T14:45:49+00:00",
-   "fetched": true,
-   "id": "f1795652254976_60"
-  },
-  {
-   "type": "video",
-   "topic": "physics",
-   "title": "How long is a day on the sun?",
-   "body": "How long is a day on the sun?",
-   "source": "minutephysics",
-   "url": "https://www.youtube.com/watch?v=bU9xvXyWrdk",
-   "vid": "bU9xvXyWrdk",
-   "date": "2026-08-11T17:00:01+00:00",
-   "fetched": true,
-   "id": "f1795652254976_61"
-  },
-  {
-   "type": "read",
-   "topic": "ai",
-   "title": "AI Hero Newsletter by Matt Pocock",
-   "body": "Subscribe to be the first to learn about AI Hero releases, updates, and special discounts for AI Heroes.",
-   "source": "AI Hero",
-   "url": "https://www.aihero.dev/newsletter",
-   "date": "Sat, 16 May 2026 00:00:00 GMT",
-   "fetched": true,
-   "id": "f1795652254976_62"
   },
   {
    "type": "video",
