@@ -91,6 +91,119 @@
   {
    "type": "video",
    "topic": "physics",
+   "title": "We Used To Have No Idea How Sight Worked",
+   "body": "You'll also save 20% off an annual subscription.",
+   "source": "minutephysics",
+   "url": "https://www.youtube.com/watch?v=5qYRfCnIITk",
+   "vid": "5qYRfCnIITk",
+   "date": "2026-11-12T17:27:13+00:00",
+   "fetched": true,
+   "id": "f1796717984155_0",
+   "fresh": true
+  },
+  {
+   "type": "video",
+   "topic": "physics",
+   "title": "What if We Can't Detect Dark Matter?",
+   "body": "50x50: Science Across America is a national series uncovering exceptional science in all 50 states.",
+   "source": "minutephysics",
+   "url": "https://www.youtube.com/watch?v=QXXqSh5qAuA",
+   "vid": "QXXqSh5qAuA",
+   "date": "2026-10-29T18:52:56+00:00",
+   "fetched": true,
+   "id": "f1796717984155_1",
+   "fresh": true
+  },
+  {
+   "type": "video",
+   "topic": "physics",
+   "title": "Why do hot objects glow?",
+   "body": "A process called \"blackbody radiation\" makes all objects glow with light of a color depending on their temperature.",
+   "source": "minutephysics",
+   "url": "https://www.youtube.com/watch?v=YBKuWCA5pug",
+   "vid": "YBKuWCA5pug",
+   "date": "2026-10-24T16:00:02+00:00",
+   "fetched": true,
+   "id": "f1796717984155_2",
+   "fresh": true
+  },
+  {
+   "type": "video",
+   "topic": "physics",
+   "title": "What if you try to sandwich a cube between two portals?",
+   "body": "What if you try to sandwich a cube between two portals?",
+   "source": "minutephysics",
+   "url": "https://www.youtube.com/watch?v=31kyER-8dak",
+   "vid": "31kyER-8dak",
+   "date": "2026-10-10T19:00:33+00:00",
+   "fetched": true,
+   "id": "f1796717984155_3",
+   "fresh": true
+  },
+  {
+   "type": "video",
+   "topic": "physics",
+   "title": "The Wavy Window Paradox",
+   "body": "We look through windows every single day, yet the fact we can see a clear image through them is actually kind of amazing - this video explains why.",
+   "source": "minutephysics",
+   "url": "https://www.youtube.com/watch?v=4YvnVJRlQQs",
+   "vid": "4YvnVJRlQQs",
+   "date": "2026-08-19T14:45:49+00:00",
+   "fetched": true,
+   "id": "f1796717984155_4",
+   "fresh": true
+  },
+  {
+   "type": "read",
+   "topic": "ai",
+   "title": "AI Hero Newsletter by Matt Pocock",
+   "body": "Subscribe to be the first to learn about AI Hero releases, updates, and special discounts for AI Heroes.",
+   "source": "AI Hero",
+   "url": "https://www.aihero.dev/newsletter",
+   "date": "Sat, 16 May 2026 00:00:00 GMT",
+   "fetched": true,
+   "id": "f1796717984155_5",
+   "fresh": true
+  },
+  {
+   "type": "read",
+   "topic": "ai",
+   "title": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)",
+   "body": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7) I've expanded the scope of my advent calendar series to include other projects in the wider Datasette ecosystem,…",
+   "source": "Simon Willison",
+   "url": "https://simonwillison.net/2026/Dec/7/llm/",
+   "date": "2026-12-07T23:57:32+00:00",
+   "fetched": true,
+   "id": "f1796717984155_6",
+   "fresh": true
+  },
+  {
+   "type": "read",
+   "topic": "ai",
+   "title": "datasette-llm 0.3a0",
+   "body": "Release: datasette-llm 0.3a0 Users with the new manage-llm-models permission can choose the default model for each purpose, and which models are allowed or blocked, at /-/llm .",
+   "source": "Simon Willison",
+   "url": "https://simonwillison.net/2026/Dec/7/datasette-llm-2/",
+   "date": "2026-12-07T07:03:41+00:00",
+   "fetched": true,
+   "id": "f1796717984155_7",
+   "fresh": true
+  },
+  {
+   "type": "read",
+   "topic": "ai",
+   "title": "Post-quantum SSH on the Hub",
+   "body": "New post from Hugging Face",
+   "source": "Hugging Face",
+   "url": "https://huggingface.co/blog/ssh-post-quantum",
+   "date": "Tue, 08 Dec 2026 00:00:00 GMT",
+   "fetched": true,
+   "id": "f1796717984155_8",
+   "fresh": true
+  },
+  {
+   "type": "video",
+   "topic": "physics",
    "title": "Why Do Atomic Nuclei Have Magic Numbers?",
    "body": "These are the magic numbers of nuclear physics, and they reveal a hidden order deep inside every atom.",
    "source": "Sleep On Physics",
@@ -98,8 +211,7 @@
    "vid": "G4COzZMAlxI",
    "date": "2026-12-07T22:00:27+00:00",
    "fetched": true,
-   "id": "f1796690120275_0",
-   "fresh": true
+   "id": "f1796690120275_0"
   },
   {
    "type": "video",
@@ -111,8 +223,7 @@
    "vid": "K0-9BvOUj1I",
    "date": "2026-12-07T22:02:34+00:00",
    "fetched": true,
-   "id": "f1796690120275_1",
-   "fresh": true
+   "id": "f1796690120275_1"
   },
   {
    "type": "video",
@@ -124,8 +235,7 @@
    "vid": "A_5xGnBny0k",
    "date": "2026-12-07T16:43:48+00:00",
    "fetched": true,
-   "id": "f1796690120275_2",
-   "fresh": true
+   "id": "f1796690120275_2"
   },
   {
    "type": "video",
@@ -137,8 +247,7 @@
    "vid": "_ak28Nr7JAU",
    "date": "2026-12-07T15:00:03+00:00",
    "fetched": true,
-   "id": "f1796690120275_3",
-   "fresh": true
+   "id": "f1796690120275_3"
   },
   {
    "type": "read",
@@ -149,8 +258,7 @@
    "url": "https://www.aihero.dev/skills/subscribe",
    "date": "Sat, 16 May 2026 00:00:00 GMT",
    "fetched": true,
-   "id": "f1796690120275_4",
-   "fresh": true
+   "id": "f1796690120275_4"
   },
   {
    "type": "read",
@@ -161,8 +269,7 @@
    "url": "https://www.aihero.dev/workshops/ai-coding-crash-course",
    "date": "Mon, 17 Aug 2026 21:46:41 GMT",
    "fetched": true,
-   "id": "f1796690120275_5",
-   "fresh": true
+   "id": "f1796690120275_5"
   },
   {
    "type": "read",
@@ -173,8 +280,7 @@
    "url": "https://www.aihero.dev/workshops/ai-sdk-v6-crash-course",
    "date": "Fri, 06 Nov 2026 04:07:32 GMT",
    "fetched": true,
-   "id": "f1796690120275_6",
-   "fresh": true
+   "id": "f1796690120275_6"
   },
   {
    "type": "read",
@@ -185,8 +291,7 @@
    "url": "https://simonwillison.net/2026/Dec/7/transcribe-2/",
    "date": "2026-12-07T21:46:56+00:00",
    "fetched": true,
-   "id": "f1796690120275_7",
-   "fresh": true
+   "id": "f1796690120275_7"
   },
   {
    "type": "read",
@@ -197,8 +302,7 @@
    "url": "https://simonwillison.net/2026/Dec/7/llm-ui-smells/",
    "date": "2026-12-07T05:33:18+00:00",
    "fetched": true,
-   "id": "f1796690120275_8",
-   "fresh": true
+   "id": "f1796690120275_8"
   },
   {
    "type": "read",
@@ -209,8 +313,7 @@
    "url": "https://huggingface.co/blog/harness-adapters-for-all",
    "date": "Mon, 07 Dec 2026 00:00:00 GMT",
    "fetched": true,
-   "id": "f1796690120275_9",
-   "fresh": true
+   "id": "f1796690120275_9"
   },
   {
    "type": "read",
@@ -221,8 +324,7 @@
    "url": "https://www.quantamagazine.org/what-can-we-learn-from-the-absurdity-of-boltzmann-brains-20261207/",
    "date": "Mon, 07 Dec 2026 15:30:54 +0000",
    "fetched": true,
-   "id": "f1796690120275_10",
-   "fresh": true
+   "id": "f1796690120275_10"
   },
   {
    "type": "video",
@@ -1841,114 +1943,6 @@
    "date": "2026-11-09T20:15:17+00:00",
    "fetched": true,
    "id": "f1795652254976_42"
-  },
-  {
-   "type": "video",
-   "topic": "space",
-   "title": "So You Want To Understand Black Holes...",
-   "body": "Black holes are not just the strangest objects in the universe, they're the sharpest test we have of how reality actually works.",
-   "source": "PBS Space Time",
-   "url": "https://www.youtube.com/watch?v=RG5WhPmwGgk",
-   "vid": "RG5WhPmwGgk",
-   "date": "2026-11-05T21:15:12+00:00",
-   "fetched": true,
-   "id": "f1795652254976_43"
-  },
-  {
-   "type": "video",
-   "topic": "science",
-   "title": "Scientists Said This Wave Was Impossible",
-   "body": "Do monster waves really exist?",
-   "source": "Veritasium",
-   "url": "https://www.youtube.com/watch?v=WbM7GP7QoEM",
-   "vid": "WbM7GP7QoEM",
-   "date": "2026-11-25T14:00:52+00:00",
-   "fetched": true,
-   "id": "f1795652254976_44"
-  },
-  {
-   "type": "video",
-   "topic": "science",
-   "title": "Does adding helium reduce a balloon’s mass?",
-   "body": "These questions are from our upcoming table top game Elements of Truth.",
-   "source": "Veritasium",
-   "url": "https://www.youtube.com/watch?v=HZjRoKgDnow",
-   "vid": "HZjRoKgDnow",
-   "date": "2026-11-20T14:34:58+00:00",
-   "fetched": true,
-   "id": "f1795652254976_45"
-  },
-  {
-   "type": "video",
-   "topic": "science",
-   "title": "Randomness is a lie. Let me explain",
-   "body": "Last year, we launched Elements of Truth on Kickstarter.",
-   "source": "Veritasium",
-   "url": "https://www.youtube.com/watch?v=uXuQF_PPg5U",
-   "vid": "uXuQF_PPg5U",
-   "date": "2026-11-18T20:29:44+00:00",
-   "fetched": true,
-   "id": "f1795652254976_46"
-  },
-  {
-   "type": "video",
-   "topic": "science",
-   "title": "This is not a thread...",
-   "body": "This isn't a thread, it's a stream of molten tin.",
-   "source": "Veritasium",
-   "url": "https://www.youtube.com/watch?v=LDloLvb3yno",
-   "vid": "LDloLvb3yno",
-   "date": "2026-11-17T14:14:54+00:00",
-   "fetched": true,
-   "id": "f1795652254976_47"
-  },
-  {
-   "type": "video",
-   "topic": "science",
-   "title": "Making Gunpowder From Scratch",
-   "body": "The earliest gunpowder recipe contains just 3 natural ingredients...",
-   "source": "Veritasium",
-   "url": "https://www.youtube.com/watch?v=V8rT6UI3Crg",
-   "vid": "V8rT6UI3Crg",
-   "date": "2026-11-13T14:00:08+00:00",
-   "fetched": true,
-   "id": "f1795652254976_48"
-  },
-  {
-   "type": "video",
-   "topic": "science",
-   "title": "Why you can't trust a test that's 99% accurate",
-   "body": "What does it mean to get a positive result on a medical test?",
-   "source": "Veritasium",
-   "url": "https://www.youtube.com/watch?v=2QSkkhbl3v4",
-   "vid": "2QSkkhbl3v4",
-   "date": "2026-11-11T14:00:12+00:00",
-   "fetched": true,
-   "id": "f1795652254976_49"
-  },
-  {
-   "type": "video",
-   "topic": "science",
-   "title": "What Happens If We Spin the Earth Twice as Fast?",
-   "body": "What would happen if the Earth suddenly started spinning twice as fast?",
-   "source": "Kurzgesagt",
-   "url": "https://www.youtube.com/watch?v=hCkyIuXEGGk",
-   "vid": "hCkyIuXEGGk",
-   "date": "2026-11-24T16:00:24+00:00",
-   "fetched": true,
-   "id": "f1795652254976_50"
-  },
-  {
-   "type": "video",
-   "topic": "science",
-   "title": "How Many People Can You Feed with a Dollar?",
-   "body": "One in three people can’t afford a healthy meal.",
-   "source": "Kurzgesagt",
-   "url": "https://www.youtube.com/watch?v=39Hc0MZtE4w",
-   "vid": "39Hc0MZtE4w",
-   "date": "2026-11-19T15:00:34+00:00",
-   "fetched": true,
-   "id": "f1795652254976_51"
   },
   {
    "type": "video",
