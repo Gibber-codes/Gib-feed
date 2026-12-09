@@ -1,6 +1,6 @@
 {
  "name": "GibberFeed",
- "updated": "2026-12-08",
+ "updated": "2026-12-09",
  "sources": {
   "youtube": [
    {
@@ -91,6 +91,92 @@
   {
    "type": "video",
    "topic": "ai",
+   "title": "Introducing Claude Fable 5.1",
+   "body": "Claude Fable 5.1 is the latest upgrade to our most capable class of models.",
+   "source": "Anthropic",
+   "url": "https://www.youtube.com/watch?v=ROF2Nv_KjOM",
+   "vid": "ROF2Nv_KjOM",
+   "date": "2026-09-01T18:02:31+00:00",
+   "fetched": true,
+   "id": "f1796802339012_0",
+   "fresh": true
+  },
+  {
+   "type": "video",
+   "topic": "ai",
+   "title": "Model Hardware Standard: AI operating physical equipment",
+   "body": "The Model Hardware Standard (MHS) is a new standard for AI agents to safely operate physical equipment in scientific research and advanced manufacturing.",
+   "source": "Anthropic",
+   "url": "https://www.youtube.com/watch?v=UxJZrCFzTHY",
+   "vid": "UxJZrCFzTHY",
+   "date": "2026-08-28T00:40:16+00:00",
+   "fetched": true,
+   "id": "f1796802339012_1",
+   "fresh": true
+  },
+  {
+   "type": "read",
+   "topic": "ai",
+   "title": "datasette 1.0a48",
+   "body": "Release: datasette 1.0a48 Another substantial feature release for the Datasette alpha series: A new table filter form, which now includes autocomplete search against foreign keys and common values.",
+   "source": "Simon Willison",
+   "url": "https://simonwillison.net/2026/Dec/9/datasette/",
+   "date": "2026-12-09T05:52:48+00:00",
+   "fetched": true,
+   "id": "f1796802339012_2",
+   "fresh": true
+  },
+  {
+   "type": "read",
+   "topic": "ai",
+   "title": "dbshare.town publishes SQLite databases via AT Protocol and Bluesky",
+   "body": "dbshare.town by Alex Garcia is a neat new platform for sharing SQLite databases on top of Bluesky's AT Protocol distributed social network.",
+   "source": "Simon Willison",
+   "url": "https://simonwillison.net/2026/Dec/9/dbshare-town/",
+   "date": "2026-12-09T04:01:29+00:00",
+   "fetched": true,
+   "id": "f1796802339012_3",
+   "fresh": true
+  },
+  {
+   "type": "read",
+   "topic": "ai",
+   "title": "The Datasette JSON API (Datasette Advent Day 8)",
+   "body": "The Datasette JSON API (Datasette Advent Day 8) A video introduction to the Datasette 1.0 alpha JSON API , for both reading and modifying data.",
+   "source": "Simon Willison",
+   "url": "https://simonwillison.net/2026/Dec/8/the-datasette-json-api/",
+   "date": "2026-12-08T23:58:28+00:00",
+   "fetched": true,
+   "id": "f1796802339012_4",
+   "fresh": true
+  },
+  {
+   "type": "read",
+   "topic": "ai",
+   "title": "Earshot: speech to text that stays on your device",
+   "body": "Earshot: speech to text that stays on your device I wrote about Cohere Transcript 2 Nano yesterday, and how I was able to get it working for real time transcription on my Mac.",
+   "source": "Simon Willison",
+   "url": "https://simonwillison.net/2026/Dec/8/earshot/",
+   "date": "2026-12-08T22:38:00+00:00",
+   "fetched": true,
+   "id": "f1796802339012_5",
+   "fresh": true
+  },
+  {
+   "type": "read",
+   "topic": "ai",
+   "title": "datasette 0.65.7",
+   "body": "Release: datasette 0.65.7 Fixed an exception caused by a POST to a non-write canned query.",
+   "source": "Simon Willison",
+   "url": "https://simonwillison.net/2026/Dec/8/datasette/",
+   "date": "2026-12-08T03:34:43+00:00",
+   "fetched": true,
+   "id": "f1796802339012_6",
+   "fresh": true
+  },
+  {
+   "type": "video",
+   "topic": "ai",
    "title": "This Free AI Just Made AI Subscriptions Look Ridiculous",
    "body": "New from Two Minute Papers",
    "source": "Two Minute Papers",
@@ -98,8 +184,7 @@
    "vid": "9cAkSBXcPUk",
    "date": "2026-12-08T14:23:44+00:00",
    "fetched": true,
-   "id": "f1796768857386_0",
-   "fresh": true
+   "id": "f1796768857386_0"
   },
   {
    "type": "video",
@@ -111,8 +196,7 @@
    "vid": "JyVvDgiowtg",
    "date": "2026-12-08T20:45:10+00:00",
    "fetched": true,
-   "id": "f1796768857386_1",
-   "fresh": true
+   "id": "f1796768857386_1"
   },
   {
    "type": "video",
@@ -124,8 +208,7 @@
    "vid": "WbM7GP7QoEM",
    "date": "2026-11-25T14:00:52+00:00",
    "fetched": true,
-   "id": "f1796768857386_2",
-   "fresh": true
+   "id": "f1796768857386_2"
   },
   {
    "type": "video",
@@ -137,8 +220,7 @@
    "vid": "HZjRoKgDnow",
    "date": "2026-11-20T14:34:58+00:00",
    "fetched": true,
-   "id": "f1796768857386_3",
-   "fresh": true
+   "id": "f1796768857386_3"
   },
   {
    "type": "video",
@@ -150,8 +232,7 @@
    "vid": "hCkyIuXEGGk",
    "date": "2026-11-24T16:00:24+00:00",
    "fetched": true,
-   "id": "f1796768857386_4",
-   "fresh": true
+   "id": "f1796768857386_4"
   },
   {
    "type": "read",
@@ -162,8 +243,7 @@
    "url": "https://simonwillison.net/2026/Dec/8/anthropic/",
    "date": "2026-12-08T19:17:25+00:00",
    "fetched": true,
-   "id": "f1796768857386_5",
-   "fresh": true
+   "id": "f1796768857386_5"
   },
   {
    "type": "read",
@@ -174,8 +254,7 @@
    "url": "https://huggingface.co/blog/allenai/specter3",
    "date": "Tue, 08 Dec 2026 20:06:21 GMT",
    "fetched": true,
-   "id": "f1796768857386_6",
-   "fresh": true
+   "id": "f1796768857386_6"
   },
   {
    "type": "video",
@@ -1855,90 +1934,6 @@
    "date": "2026-11-05T14:00:16+00:00",
    "fetched": true,
    "id": "f1795652254976_28"
-  },
-  {
-   "type": "video",
-   "topic": "ai",
-   "title": "The Private Key Mistake! (TLS Key set to \"4\") - Computerphile",
-   "body": "You actually have to work quite hard to set a private key to the number 4!",
-   "source": "Computerphile",
-   "url": "https://www.youtube.com/watch?v=NDgS__J1U-M",
-   "vid": "NDgS__J1U-M",
-   "date": "2026-10-30T15:47:25+00:00",
-   "fetched": true,
-   "id": "f1795652254976_29"
-  },
-  {
-   "type": "video",
-   "topic": "ai",
-   "title": "?PHP Problem? - Computerphile",
-   "body": "Two PHP Exploits hit the news last week.",
-   "source": "Computerphile",
-   "url": "https://www.youtube.com/watch?v=cI8IquVEyVY",
-   "vid": "cI8IquVEyVY",
-   "date": "2026-10-28T16:23:55+00:00",
-   "fetched": true,
-   "id": "f1795652254976_30"
-  },
-  {
-   "type": "video",
-   "topic": "ai",
-   "title": "How Image Watermarking Works - Computerphile",
-   "body": "Image watermarks are a way to embed information into a picture, Dr Mike Pound takes us through Adobe's Trust Mark to explain the idea & covers some of the pros and cons.",
-   "source": "Computerphile",
-   "url": "https://www.youtube.com/watch?v=h6j_ixGnpiY",
-   "vid": "h6j_ixGnpiY",
-   "date": "2026-10-22T13:00:06+00:00",
-   "fetched": true,
-   "id": "f1795652254976_31"
-  },
-  {
-   "type": "video",
-   "topic": "ai",
-   "title": "The making of Anthropic",
-   "body": "Anthropic’s co-founders on why they started the company, what they’ve learned, and the work still ahead.",
-   "source": "Anthropic",
-   "url": "https://www.youtube.com/watch?v=sof3vW4mHTs",
-   "vid": "sof3vW4mHTs",
-   "date": "2026-11-19T21:03:23+00:00",
-   "fetched": true,
-   "id": "f1795652254976_32"
-  },
-  {
-   "type": "video",
-   "topic": "ai",
-   "title": "What we make of this moment, will make this moment.",
-   "body": "What we* make of this moment, will make this moment.",
-   "source": "Anthropic",
-   "url": "https://www.youtube.com/watch?v=JDsFHmq9hlA",
-   "vid": "JDsFHmq9hlA",
-   "date": "2026-11-19T15:02:49+00:00",
-   "fetched": true,
-   "id": "f1795652254976_33"
-  },
-  {
-   "type": "video",
-   "topic": "ai",
-   "title": "Inside Anthropic's molecular biology lab",
-   "body": "Some of the biggest discoveries in biology started with someone noticing something strange in one of the many molecular machines found in nature.",
-   "source": "Anthropic",
-   "url": "https://www.youtube.com/watch?v=DdCEmlAydcw",
-   "vid": "DdCEmlAydcw",
-   "date": "2026-09-23T18:01:32+00:00",
-   "fetched": true,
-   "id": "f1795652254976_34"
-  },
-  {
-   "type": "video",
-   "topic": "ai",
-   "title": "Meet Claude Fable 5.1",
-   "body": "Claude Fable 5.1 is the latest upgrade to our most capable class of models.",
-   "source": "Anthropic",
-   "url": "https://www.youtube.com/watch?v=uVS88gnaxcg",
-   "vid": "uVS88gnaxcg",
-   "date": "2026-09-01T19:21:24+00:00",
-   "fetched": true,
-   "id": "f1795652254976_35"
   },
   {
    "type": "video",
