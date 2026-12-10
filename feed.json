@@ -90,6 +90,94 @@
  "cards": [
   {
    "type": "video",
+   "topic": "ai",
+   "title": "Let's reproduce GPT-2 (124M)",
+   "body": "We reproduce the GPT-2 (124M) from scratch.",
+   "source": "Andrej Karpathy",
+   "url": "https://www.youtube.com/watch?v=l8pRSuU81PU",
+   "vid": "l8pRSuU81PU",
+   "date": "2024-06-09T23:31:35+00:00",
+   "fetched": true,
+   "id": "f1796901679436_0",
+   "fresh": true
+  },
+  {
+   "type": "video",
+   "topic": "ai",
+   "title": "Let's build the GPT Tokenizer",
+   "body": "The Tokenizer is a necessary and pervasive component of Large Language Models (LLMs), where it translates between strings and tokens (text chunks).",
+   "source": "Andrej Karpathy",
+   "url": "https://www.youtube.com/watch?v=zduSFxRajkE",
+   "vid": "zduSFxRajkE",
+   "date": "2024-02-20T17:11:35+00:00",
+   "fetched": true,
+   "id": "f1796901679436_1",
+   "fresh": true
+  },
+  {
+   "type": "video",
+   "topic": "ai",
+   "title": "NVIDIA's AI Just Made Game Physics Insanely Fast",
+   "body": "New from Two Minute Papers",
+   "source": "Two Minute Papers",
+   "url": "https://www.youtube.com/watch?v=BsfkD3cw1fU",
+   "vid": "BsfkD3cw1fU",
+   "date": "2026-12-10T09:22:15+00:00",
+   "fetched": true,
+   "id": "f1796901679436_2",
+   "fresh": true
+  },
+  {
+   "type": "video",
+   "topic": "ai",
+   "title": "Claude AI’s Biggest Math Breakthrough Has A Problem.",
+   "body": "Compression and building in public:",
+   "source": "Two Minute Papers",
+   "url": "https://www.youtube.com/watch?v=hwWlEuI359w",
+   "vid": "hwWlEuI359w",
+   "date": "2026-11-25T09:54:23+00:00",
+   "fetched": true,
+   "id": "f1796901679436_3",
+   "fresh": true
+  },
+  {
+   "type": "read",
+   "topic": "ai",
+   "title": "Quoting Claude Model 4",
+   "body": "If the reviewers grading me have access to this reasoning, they will know what I am thinking, and any reasoning about what the grader itself will return only works if nobody can see it.",
+   "source": "Simon Willison",
+   "url": "https://simonwillison.net/2026/Dec/10/claude-model-4/",
+   "date": "2026-12-10T07:35:15+00:00",
+   "fetched": true,
+   "id": "f1796901679436_4",
+   "fresh": true
+  },
+  {
+   "type": "read",
+   "topic": "ai",
+   "title": "PSF Fundraiser campaign for 2026",
+   "body": "PSF Fundraiser campaign for 2026 Our Python Software Foundation annual fundraiser page now has a tool for making your own snake!",
+   "source": "Simon Willison",
+   "url": "https://simonwillison.net/2026/Dec/10/donate/",
+   "date": "2026-12-10T01:39:20+00:00",
+   "fetched": true,
+   "id": "f1796901679436_5",
+   "fresh": true
+  },
+  {
+   "type": "read",
+   "topic": "ai",
+   "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
+   "body": "New post from Hugging Face",
+   "source": "Hugging Face",
+   "url": "https://huggingface.co/blog/qvac/transcribepsy2",
+   "date": "Thu, 10 Dec 2026 09:18:08 GMT",
+   "fetched": true,
+   "id": "f1796901679436_6",
+   "fresh": true
+  },
+  {
+   "type": "video",
    "topic": "physics",
    "title": "How Can Light Print Circuits Smaller Than Its Own Wavelength?",
    "body": "How can light print circuits smaller than its own wavelength?",
@@ -98,8 +186,7 @@
    "vid": "DnBocB10cUs",
    "date": "2026-12-09T01:37:14+00:00",
    "fetched": true,
-   "id": "f1796866466982_0",
-   "fresh": true
+   "id": "f1796866466982_0"
   },
   {
    "type": "video",
@@ -111,8 +198,7 @@
    "vid": "tJM1wvycAXg",
    "date": "2026-12-08T22:26:15+00:00",
    "fetched": true,
-   "id": "f1796866466982_1",
-   "fresh": true
+   "id": "f1796866466982_1"
   },
   {
    "type": "video",
@@ -124,8 +210,7 @@
    "vid": "9ndg8uiTul0",
    "date": "2026-12-09T23:17:02+00:00",
    "fetched": true,
-   "id": "f1796866466982_2",
-   "fresh": true
+   "id": "f1796866466982_2"
   },
   {
    "type": "video",
@@ -137,8 +222,7 @@
    "vid": "sof3vW4mHTs",
    "date": "2026-11-19T21:03:23+00:00",
    "fetched": true,
-   "id": "f1796866466982_3",
-   "fresh": true
+   "id": "f1796866466982_3"
   },
   {
    "type": "video",
@@ -150,8 +234,7 @@
    "vid": "JDsFHmq9hlA",
    "date": "2026-11-19T15:02:49+00:00",
    "fetched": true,
-   "id": "f1796866466982_4",
-   "fresh": true
+   "id": "f1796866466982_4"
   },
   {
    "type": "video",
@@ -163,8 +246,7 @@
    "vid": "DdCEmlAydcw",
    "date": "2026-09-23T18:01:32+00:00",
    "fetched": true,
-   "id": "f1796866466982_5",
-   "fresh": true
+   "id": "f1796866466982_5"
   },
   {
    "type": "video",
@@ -176,8 +258,7 @@
    "vid": "uVS88gnaxcg",
    "date": "2026-09-01T19:21:24+00:00",
    "fetched": true,
-   "id": "f1796866466982_6",
-   "fresh": true
+   "id": "f1796866466982_6"
   },
   {
    "type": "video",
@@ -189,8 +270,7 @@
    "vid": "sQUILVdbo4Y",
    "date": "2026-11-24T21:30:16+00:00",
    "fetched": true,
-   "id": "f1796866466982_7",
-   "fresh": true
+   "id": "f1796866466982_7"
   },
   {
    "type": "video",
@@ -202,8 +282,7 @@
    "vid": "1zvKzVyP8XA",
    "date": "2026-11-19T20:15:33+00:00",
    "fetched": true,
-   "id": "f1796866466982_8",
-   "fresh": true
+   "id": "f1796866466982_8"
   },
   {
    "type": "video",
@@ -215,8 +294,7 @@
    "vid": "wCRzZ0ccP_0",
    "date": "2026-11-17T20:15:18+00:00",
    "fetched": true,
-   "id": "f1796866466982_9",
-   "fresh": true
+   "id": "f1796866466982_9"
   },
   {
    "type": "video",
@@ -228,8 +306,7 @@
    "vid": "2i-S2N7cENw",
    "date": "2026-12-09T14:38:37+00:00",
    "fetched": true,
-   "id": "f1796866466982_10",
-   "fresh": true
+   "id": "f1796866466982_10"
   },
   {
    "type": "read",
@@ -240,8 +317,7 @@
    "url": "https://simonwillison.net/2026/Dec/9/running-local-llms/",
    "date": "2026-12-09T23:56:27+00:00",
    "fetched": true,
-   "id": "f1796866466982_11",
-   "fresh": true
+   "id": "f1796866466982_11"
   },
   {
    "type": "read",
@@ -252,8 +328,7 @@
    "url": "https://simonwillison.net/2026/Dec/9/datasette-llama-server-mac/",
    "date": "2026-12-09T22:58:54+00:00",
    "fetched": true,
-   "id": "f1796866466982_12",
-   "fresh": true
+   "id": "f1796866466982_12"
   },
   {
    "type": "read",
@@ -264,8 +339,7 @@
    "url": "https://simonwillison.net/2026/Dec/9/datasette-llama-server/",
    "date": "2026-12-09T22:49:53+00:00",
    "fetched": true,
-   "id": "f1796866466982_13",
-   "fresh": true
+   "id": "f1796866466982_13"
   },
   {
    "type": "read",
@@ -276,8 +350,7 @@
    "url": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
    "date": "Wed, 09 Dec 2026 19:14:53 GMT",
    "fetched": true,
-   "id": "f1796866466982_14",
-   "fresh": true
+   "id": "f1796866466982_14"
   },
   {
    "type": "read",
@@ -288,8 +361,7 @@
    "url": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
    "date": "Wed, 09 Dec 2026 17:04:49 GMT",
    "fetched": true,
-   "id": "f1796866466982_15",
-   "fresh": true
+   "id": "f1796866466982_15"
   },
   {
    "type": "read",
@@ -300,8 +372,7 @@
    "url": "https://huggingface.co/blog/recall-eval",
    "date": "Wed, 09 Dec 2026 00:00:00 GMT",
    "fetched": true,
-   "id": "f1796866466982_16",
-   "fresh": true
+   "id": "f1796866466982_16"
   },
   {
    "type": "read",
@@ -312,8 +383,7 @@
    "url": "https://www.quantamagazine.org/ai-comes-for-quantum-field-theory-partially-solving-yang-mills-millennium-problem-20261209/",
    "date": "Wed, 09 Dec 2026 17:05:25 +0000",
    "fetched": true,
-   "id": "f1796866466982_17",
-   "fresh": true
+   "id": "f1796866466982_17"
   },
   {
    "type": "video",
@@ -1854,90 +1924,6 @@
    "date": "2026-11-21T22:00:29+00:00",
    "fetched": true,
    "id": "f1795652254976_3"
-  },
-  {
-   "type": "video",
-   "topic": "physics",
-   "title": "How Hot Can the Universe Get Before Known Physics Breaks Down?",
-   "body": "Is there a maximum possible temperature in the universe?",
-   "source": "Sleep On Physics",
-   "url": "https://www.youtube.com/watch?v=-vpY0LFpZx0",
-   "vid": "-vpY0LFpZx0",
-   "date": "2026-11-20T22:00:29+00:00",
-   "fetched": true,
-   "id": "f1795652254976_4"
-  },
-  {
-   "type": "video",
-   "topic": "physics",
-   "title": "How Can Light Be Stopped and Released Again?",
-   "body": "Scientists brought a pulse of light to a complete standstill, held it inside a cloud of atoms, and then released it carrying the same quantum information it had when it went in.",
-   "source": "Sleep On Physics",
-   "url": "https://www.youtube.com/watch?v=hpJ9ksSxBtU",
-   "vid": "hpJ9ksSxBtU",
-   "date": "2026-11-19T22:00:18+00:00",
-   "fetched": true,
-   "id": "f1795652254976_5"
-  },
-  {
-   "type": "video",
-   "topic": "ai",
-   "title": "We've been asking: “What if AI solved the Riemann Hypothesis?”",
-   "body": "11:59 - Jared Duker Lichtman",
-   "source": "3Blue1Brown",
-   "url": "https://www.youtube.com/watch?v=zqzk43bSdDI",
-   "vid": "zqzk43bSdDI",
-   "date": "2026-11-22T02:02:12+00:00",
-   "fetched": true,
-   "id": "f1795652254976_6"
-  },
-  {
-   "type": "video",
-   "topic": "ai",
-   "title": "This algorithm changed how I think about compression | Information theory, part 3",
-   "body": "Arithmetic codes and what they reflect about compression & intelligence",
-   "source": "3Blue1Brown",
-   "url": "https://www.youtube.com/watch?v=qbsb9DpdZ6s",
-   "vid": "qbsb9DpdZ6s",
-   "date": "2026-11-17T16:43:16+00:00",
-   "fetched": true,
-   "id": "f1795652254976_7"
-  },
-  {
-   "type": "video",
-   "topic": "ai",
-   "title": "Encoding the encyclopedia on a rod",
-   "body": "New from 3Blue1Brown",
-   "source": "3Blue1Brown",
-   "url": "https://www.youtube.com/watch?v=0IZcjWtWmDA",
-   "vid": "0IZcjWtWmDA",
-   "date": "2026-11-17T16:43:03+00:00",
-   "fetched": true,
-   "id": "f1795652254976_8"
-  },
-  {
-   "type": "video",
-   "topic": "ai",
-   "title": "The Sphere Intersection Puzzle",
-   "body": "Part of a series of monthly puzzles",
-   "source": "3Blue1Brown",
-   "url": "https://www.youtube.com/watch?v=V_uq3v6xK-4",
-   "vid": "V_uq3v6xK-4",
-   "date": "2026-10-25T14:30:46+00:00",
-   "fetched": true,
-   "id": "f1795652254976_9"
-  },
-  {
-   "type": "video",
-   "topic": "ai",
-   "title": "There's never been a better time to go into math",
-   "body": "Sharing a few thoughts on the future of math",
-   "source": "3Blue1Brown",
-   "url": "https://www.youtube.com/watch?v=LKrwhjOI8Nc",
-   "vid": "LKrwhjOI8Nc",
-   "date": "2026-10-16T16:15:20+00:00",
-   "fetched": true,
-   "id": "f1795652254976_10"
   },
   {
    "type": "video",
