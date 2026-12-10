@@ -1,6 +1,6 @@
 {
  "name": "GibberFeed",
- "updated": "2026-12-09",
+ "updated": "2026-12-10",
  "sources": {
   "youtube": [
    {
@@ -90,6 +90,233 @@
  "cards": [
   {
    "type": "video",
+   "topic": "physics",
+   "title": "How Can Light Print Circuits Smaller Than Its Own Wavelength?",
+   "body": "How can light print circuits smaller than its own wavelength?",
+   "source": "Sleep On Physics",
+   "url": "https://www.youtube.com/watch?v=DnBocB10cUs",
+   "vid": "DnBocB10cUs",
+   "date": "2026-12-09T01:37:14+00:00",
+   "fetched": true,
+   "id": "f1796866466982_0",
+   "fresh": true
+  },
+  {
+   "type": "video",
+   "topic": "ai",
+   "title": "The music of 3blue1brown",
+   "body": "Celebrating a 10 year collaboration",
+   "source": "3Blue1Brown",
+   "url": "https://www.youtube.com/watch?v=tJM1wvycAXg",
+   "vid": "tJM1wvycAXg",
+   "date": "2026-12-08T22:26:15+00:00",
+   "fetched": true,
+   "id": "f1796866466982_1",
+   "fresh": true
+  },
+  {
+   "type": "video",
+   "topic": "ai",
+   "title": "This algorithm tried to kill me.",
+   "body": "New from Welch Labs",
+   "source": "Welch Labs",
+   "url": "https://www.youtube.com/watch?v=9ndg8uiTul0",
+   "vid": "9ndg8uiTul0",
+   "date": "2026-12-09T23:17:02+00:00",
+   "fetched": true,
+   "id": "f1796866466982_2",
+   "fresh": true
+  },
+  {
+   "type": "video",
+   "topic": "ai",
+   "title": "The making of Anthropic",
+   "body": "Anthropic’s co-founders on why they started the company, what they’ve learned, and the work still ahead.",
+   "source": "Anthropic",
+   "url": "https://www.youtube.com/watch?v=sof3vW4mHTs",
+   "vid": "sof3vW4mHTs",
+   "date": "2026-11-19T21:03:23+00:00",
+   "fetched": true,
+   "id": "f1796866466982_3",
+   "fresh": true
+  },
+  {
+   "type": "video",
+   "topic": "ai",
+   "title": "What we make of this moment, will make this moment.",
+   "body": "What we* make of this moment, will make this moment.",
+   "source": "Anthropic",
+   "url": "https://www.youtube.com/watch?v=JDsFHmq9hlA",
+   "vid": "JDsFHmq9hlA",
+   "date": "2026-11-19T15:02:49+00:00",
+   "fetched": true,
+   "id": "f1796866466982_4",
+   "fresh": true
+  },
+  {
+   "type": "video",
+   "topic": "ai",
+   "title": "Inside Anthropic's molecular biology lab",
+   "body": "Some of the biggest discoveries in biology started with someone noticing something strange in one of the many molecular machines found in nature.",
+   "source": "Anthropic",
+   "url": "https://www.youtube.com/watch?v=DdCEmlAydcw",
+   "vid": "DdCEmlAydcw",
+   "date": "2026-09-23T18:01:32+00:00",
+   "fetched": true,
+   "id": "f1796866466982_5",
+   "fresh": true
+  },
+  {
+   "type": "video",
+   "topic": "ai",
+   "title": "Meet Claude Fable 5.1",
+   "body": "Claude Fable 5.1 is the latest upgrade to our most capable class of models.",
+   "source": "Anthropic",
+   "url": "https://www.youtube.com/watch?v=uVS88gnaxcg",
+   "vid": "uVS88gnaxcg",
+   "date": "2026-09-01T19:21:24+00:00",
+   "fetched": true,
+   "id": "f1796866466982_6",
+   "fresh": true
+  },
+  {
+   "type": "video",
+   "topic": "space",
+   "title": "The Universe Is Expanding Faster and Faster. But Something Doesn't Add Up.",
+   "body": "Use the code: pbsspace for 22% off this black friday!",
+   "source": "PBS Space Time",
+   "url": "https://www.youtube.com/watch?v=sQUILVdbo4Y",
+   "vid": "sQUILVdbo4Y",
+   "date": "2026-11-24T21:30:16+00:00",
+   "fetched": true,
+   "id": "f1796866466982_7",
+   "fresh": true
+  },
+  {
+   "type": "video",
+   "topic": "space",
+   "title": "The Universe Should NOT Exist!",
+   "body": "The universe shouldn't exist.",
+   "source": "PBS Space Time",
+   "url": "https://www.youtube.com/watch?v=1zvKzVyP8XA",
+   "vid": "1zvKzVyP8XA",
+   "date": "2026-11-19T20:15:33+00:00",
+   "fetched": true,
+   "id": "f1796866466982_8",
+   "fresh": true
+  },
+  {
+   "type": "video",
+   "topic": "space",
+   "title": "AI Is Breaking Math. Will It Solve Physics Next?",
+   "body": "(Promotions do not apply to Limited Editions and Shards)",
+   "source": "PBS Space Time",
+   "url": "https://www.youtube.com/watch?v=wCRzZ0ccP_0",
+   "vid": "wCRzZ0ccP_0",
+   "date": "2026-11-17T20:15:18+00:00",
+   "fetched": true,
+   "id": "f1796866466982_9",
+   "fresh": true
+  },
+  {
+   "type": "video",
+   "topic": "science",
+   "title": "What produces most of the oxygen on Earth?",
+   "body": "One organism on Earth produces 20% percent of the total oxygen.",
+   "source": "Veritasium",
+   "url": "https://www.youtube.com/watch?v=2i-S2N7cENw",
+   "vid": "2i-S2N7cENw",
+   "date": "2026-12-09T14:38:37+00:00",
+   "fetched": true,
+   "id": "f1796866466982_10",
+   "fresh": true
+  },
+  {
+   "type": "read",
+   "topic": "ai",
+   "title": "Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9)",
+   "body": "Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9) datasette-llama-server is a brand new plugin for Datasette that uses a llama-server subprocess (from llama.cpp ) to serve…",
+   "source": "Simon Willison",
+   "url": "https://simonwillison.net/2026/Dec/9/running-local-llms/",
+   "date": "2026-12-09T23:56:27+00:00",
+   "fetched": true,
+   "id": "f1796866466982_11",
+   "fresh": true
+  },
+  {
+   "type": "read",
+   "topic": "ai",
+   "title": "datasette-llama-server-mac 1.1.1a0",
+   "body": "Release: datasette-llama-server-mac 1.1.1a0 A cheeky little plugin that bundles the latest complied macOS binary of llama-server from llama.cpp - I built this so I could include this uvx one-liner in my demo video and…",
+   "source": "Simon Willison",
+   "url": "https://simonwillison.net/2026/Dec/9/datasette-llama-server-mac/",
+   "date": "2026-12-09T22:58:54+00:00",
+   "fetched": true,
+   "id": "f1796866466982_12",
+   "fresh": true
+  },
+  {
+   "type": "read",
+   "topic": "ai",
+   "title": "datasette-llama-server 0.1a0",
+   "body": "Release: datasette-llama-server 0.1a0 The llama-server binary from the llama.cpp project is a gem - it can serve any GGUF model from Hugging Face with an OpenAI-compatible API (both chat completion and responses…",
+   "source": "Simon Willison",
+   "url": "https://simonwillison.net/2026/Dec/9/datasette-llama-server/",
+   "date": "2026-12-09T22:49:53+00:00",
+   "fetched": true,
+   "id": "f1796866466982_13",
+   "fresh": true
+  },
+  {
+   "type": "read",
+   "topic": "ai",
+   "title": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
+   "body": "New post from Hugging Face",
+   "source": "Hugging Face",
+   "url": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
+   "date": "Wed, 09 Dec 2026 19:14:53 GMT",
+   "fetched": true,
+   "id": "f1796866466982_14",
+   "fresh": true
+  },
+  {
+   "type": "read",
+   "topic": "ai",
+   "title": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
+   "body": "New post from Hugging Face",
+   "source": "Hugging Face",
+   "url": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
+   "date": "Wed, 09 Dec 2026 17:04:49 GMT",
+   "fetched": true,
+   "id": "f1796866466982_15",
+   "fresh": true
+  },
+  {
+   "type": "read",
+   "topic": "ai",
+   "title": "Can Your Agent's Memory Find the Answer? Introducing recall-eval",
+   "body": "New post from Hugging Face",
+   "source": "Hugging Face",
+   "url": "https://huggingface.co/blog/recall-eval",
+   "date": "Wed, 09 Dec 2026 00:00:00 GMT",
+   "fetched": true,
+   "id": "f1796866466982_16",
+   "fresh": true
+  },
+  {
+   "type": "read",
+   "topic": "science",
+   "title": "AI Comes for Quantum Field Theory, Partially Solving Yang-Mills Millennium Problem",
+   "body": "A pair of dramatic breakthroughs have revived a dormant area of mathematical physics.",
+   "source": "Quanta Magazine",
+   "url": "https://www.quantamagazine.org/ai-comes-for-quantum-field-theory-partially-solving-yang-mills-millennium-problem-20261209/",
+   "date": "Wed, 09 Dec 2026 17:05:25 +0000",
+   "fetched": true,
+   "id": "f1796866466982_17",
+   "fresh": true
+  },
+  {
+   "type": "video",
    "topic": "ai",
    "title": "Introducing Claude Fable 5.1",
    "body": "Claude Fable 5.1 is the latest upgrade to our most capable class of models.",
@@ -98,8 +325,7 @@
    "vid": "ROF2Nv_KjOM",
    "date": "2026-09-01T18:02:31+00:00",
    "fetched": true,
-   "id": "f1796802339012_0",
-   "fresh": true
+   "id": "f1796802339012_0"
   },
   {
    "type": "video",
@@ -111,8 +337,7 @@
    "vid": "UxJZrCFzTHY",
    "date": "2026-08-28T00:40:16+00:00",
    "fetched": true,
-   "id": "f1796802339012_1",
-   "fresh": true
+   "id": "f1796802339012_1"
   },
   {
    "type": "read",
@@ -123,8 +348,7 @@
    "url": "https://simonwillison.net/2026/Dec/9/datasette/",
    "date": "2026-12-09T05:52:48+00:00",
    "fetched": true,
-   "id": "f1796802339012_2",
-   "fresh": true
+   "id": "f1796802339012_2"
   },
   {
    "type": "read",
@@ -135,8 +359,7 @@
    "url": "https://simonwillison.net/2026/Dec/9/dbshare-town/",
    "date": "2026-12-09T04:01:29+00:00",
    "fetched": true,
-   "id": "f1796802339012_3",
-   "fresh": true
+   "id": "f1796802339012_3"
   },
   {
    "type": "read",
@@ -147,8 +370,7 @@
    "url": "https://simonwillison.net/2026/Dec/8/the-datasette-json-api/",
    "date": "2026-12-08T23:58:28+00:00",
    "fetched": true,
-   "id": "f1796802339012_4",
-   "fresh": true
+   "id": "f1796802339012_4"
   },
   {
    "type": "read",
@@ -159,8 +381,7 @@
    "url": "https://simonwillison.net/2026/Dec/8/earshot/",
    "date": "2026-12-08T22:38:00+00:00",
    "fetched": true,
-   "id": "f1796802339012_5",
-   "fresh": true
+   "id": "f1796802339012_5"
   },
   {
    "type": "read",
@@ -171,8 +392,7 @@
    "url": "https://simonwillison.net/2026/Dec/8/datasette/",
    "date": "2026-12-08T03:34:43+00:00",
    "fetched": true,
-   "id": "f1796802339012_6",
-   "fresh": true
+   "id": "f1796802339012_6"
   },
   {
    "type": "video",
@@ -1718,222 +1938,6 @@
    "date": "2026-10-16T16:15:20+00:00",
    "fetched": true,
    "id": "f1795652254976_10"
-  },
-  {
-   "type": "video",
-   "topic": "ai",
-   "title": "The Phone Number puzzle",
-   "body": "New from 3Blue1Brown",
-   "source": "3Blue1Brown",
-   "url": "https://www.youtube.com/watch?v=ausLKMojXaY",
-   "vid": "ausLKMojXaY",
-   "date": "2026-09-25T13:35:02+00:00",
-   "fetched": true,
-   "id": "f1795652254976_11"
-  },
-  {
-   "type": "video",
-   "topic": "ai",
-   "title": "Let's reproduce GPT-2 (124M)",
-   "body": "We reproduce the GPT-2 (124M) from scratch.",
-   "source": "Andrej Karpathy",
-   "url": "https://www.youtube.com/watch?v=l8pRSuU81PU",
-   "vid": "l8pRSuU81PU",
-   "date": "2024-06-09T23:31:35+00:00",
-   "fetched": true,
-   "id": "f1795652254976_12"
-  },
-  {
-   "type": "video",
-   "topic": "ai",
-   "title": "Let's build the GPT Tokenizer",
-   "body": "The Tokenizer is a necessary and pervasive component of Large Language Models (LLMs), where it translates between strings and tokens (text chunks).",
-   "source": "Andrej Karpathy",
-   "url": "https://www.youtube.com/watch?v=zduSFxRajkE",
-   "vid": "zduSFxRajkE",
-   "date": "2024-02-20T17:11:35+00:00",
-   "fetched": true,
-   "id": "f1795652254976_13"
-  },
-  {
-   "type": "video",
-   "topic": "ai",
-   "title": "Can Fei-Fei Li Reinvent AI (Again)?",
-   "body": "3:48 - The Robotics Data Problem",
-   "source": "Welch Labs",
-   "url": "https://www.youtube.com/watch?v=hORDMRY_bZ0",
-   "vid": "hORDMRY_bZ0",
-   "date": "2026-11-20T22:11:52+00:00",
-   "fetched": true,
-   "id": "f1795652254976_14"
-  },
-  {
-   "type": "video",
-   "topic": "ai",
-   "title": "My favorite email of 2026!",
-   "body": "New from Welch Labs",
-   "source": "Welch Labs",
-   "url": "https://www.youtube.com/watch?v=eB8RdcPD3ug",
-   "vid": "eB8RdcPD3ug",
-   "date": "2026-11-06T22:37:23+00:00",
-   "fetched": true,
-   "id": "f1795652254976_15"
-  },
-  {
-   "type": "video",
-   "topic": "ai",
-   "title": "30 years that shook AI.",
-   "body": "New from Welch Labs",
-   "source": "Welch Labs",
-   "url": "https://www.youtube.com/watch?v=g1eqYBr5qNM",
-   "vid": "g1eqYBr5qNM",
-   "date": "2026-11-04T18:37:43+00:00",
-   "fetched": true,
-   "id": "f1795652254976_16"
-  },
-  {
-   "type": "video",
-   "topic": "ai",
-   "title": "Vision Transformers Need Registers.",
-   "body": "New from Welch Labs",
-   "source": "Welch Labs",
-   "url": "https://www.youtube.com/watch?v=t8dnZDuMTRs",
-   "vid": "t8dnZDuMTRs",
-   "date": "2026-10-30T19:59:48+00:00",
-   "fetched": true,
-   "id": "f1795652254976_17"
-  },
-  {
-   "type": "video",
-   "topic": "ai",
-   "title": "Kaiming He presenting the most cited paper of the century.",
-   "body": "New from Welch Labs",
-   "source": "Welch Labs",
-   "url": "https://www.youtube.com/watch?v=IQisOqWNmNs",
-   "vid": "IQisOqWNmNs",
-   "date": "2026-10-27T12:32:36+00:00",
-   "fetched": true,
-   "id": "f1795652254976_18"
-  },
-  {
-   "type": "video",
-   "topic": "ai",
-   "title": "The most cited paper of the century.",
-   "body": "New from Welch Labs",
-   "source": "Welch Labs",
-   "url": "https://www.youtube.com/watch?v=pYQR82vPn5c",
-   "vid": "pYQR82vPn5c",
-   "date": "2026-10-25T12:12:21+00:00",
-   "fetched": true,
-   "id": "f1795652254976_19"
-  },
-  {
-   "type": "video",
-   "topic": "ai",
-   "title": "Claude AI’s Biggest Math Breakthrough Has A Problem.",
-   "body": "Compression and building in public:",
-   "source": "Two Minute Papers",
-   "url": "https://www.youtube.com/watch?v=hwWlEuI359w",
-   "vid": "hwWlEuI359w",
-   "date": "2026-11-25T09:54:23+00:00",
-   "fetched": true,
-   "id": "f1795652254976_20"
-  },
-  {
-   "type": "video",
-   "topic": "ai",
-   "title": "Claude AI Solved The Secret Of Black Holes",
-   "body": "New from Two Minute Papers",
-   "source": "Two Minute Papers",
-   "url": "https://www.youtube.com/watch?v=1jPdehG3Hms",
-   "vid": "1jPdehG3Hms",
-   "date": "2026-11-23T07:37:52+00:00",
-   "fetched": true,
-   "id": "f1795652254976_21"
-  },
-  {
-   "type": "video",
-   "topic": "ai",
-   "title": "DeepMind Just Released The Best Thing AI Ever Did",
-   "body": "New from Two Minute Papers",
-   "source": "Two Minute Papers",
-   "url": "https://www.youtube.com/watch?v=Cy7Wz6Z4TWU",
-   "vid": "Cy7Wz6Z4TWU",
-   "date": "2026-11-19T09:26:19+00:00",
-   "fetched": true,
-   "id": "f1795652254976_22"
-  },
-  {
-   "type": "video",
-   "topic": "ai",
-   "title": "OpenAI's New Breakthrough Is... Utter Chaos",
-   "body": "New from Two Minute Papers",
-   "source": "Two Minute Papers",
-   "url": "https://www.youtube.com/watch?v=gl2U4fGTr6g",
-   "vid": "gl2U4fGTr6g",
-   "date": "2026-11-17T12:46:24+00:00",
-   "fetched": true,
-   "id": "f1795652254976_23"
-  },
-  {
-   "type": "video",
-   "topic": "ai",
-   "title": "AI Can Do Everything…Except This",
-   "body": "After finishing this song, it took me 3 months to gather the courage to stand in front of the camera to record it.",
-   "source": "Two Minute Papers",
-   "url": "https://www.youtube.com/watch?v=x7iwI6WfWS0",
-   "vid": "x7iwI6WfWS0",
-   "date": "2026-11-14T08:40:55+00:00",
-   "fetched": true,
-   "id": "f1795652254976_24"
-  },
-  {
-   "type": "video",
-   "topic": "ai",
-   "title": "DeepMind’s AI Just Did The Impossible",
-   "body": "New from Two Minute Papers",
-   "source": "Two Minute Papers",
-   "url": "https://www.youtube.com/watch?v=gPNiuyYirfw",
-   "vid": "gPNiuyYirfw",
-   "date": "2026-11-12T13:41:41+00:00",
-   "fetched": true,
-   "id": "f1795652254976_25"
-  },
-  {
-   "type": "video",
-   "topic": "ai",
-   "title": "Java4Shell Exploit - Computerphile",
-   "body": "Another week, another exploit has Dr Steve Bagley urging people to \"Patch, Patch, Patch!\"",
-   "source": "Computerphile",
-   "url": "https://www.youtube.com/watch?v=4nFA4zntF7I",
-   "vid": "4nFA4zntF7I",
-   "date": "2026-11-24T19:07:58+00:00",
-   "fetched": true,
-   "id": "f1795652254976_26"
-  },
-  {
-   "type": "video",
-   "topic": "ai",
-   "title": "Atomic Operations - Computerphile",
-   "body": "Operations that complete without interruption, known as 'atomic' operations are extremely useful and allow us to go about our business unimpeded.",
-   "source": "Computerphile",
-   "url": "https://www.youtube.com/watch?v=BHOw09O3ZsI",
-   "vid": "BHOw09O3ZsI",
-   "date": "2026-11-12T14:59:29+00:00",
-   "fetched": true,
-   "id": "f1795652254976_27"
-  },
-  {
-   "type": "video",
-   "topic": "ai",
-   "title": "Mutex Explained - Computerphile",
-   "body": "One of the most useful primitives in programming, but what is a mutual exclusion and how does it work?",
-   "source": "Computerphile",
-   "url": "https://www.youtube.com/watch?v=BmBw827GgFA",
-   "vid": "BmBw827GgFA",
-   "date": "2026-11-05T14:00:16+00:00",
-   "fetched": true,
-   "id": "f1795652254976_28"
   },
   {
    "type": "video",
