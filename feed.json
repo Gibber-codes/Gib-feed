@@ -90,6 +90,43 @@
  "cards": [
   {
    "type": "video",
+   "topic": "science",
+   "title": "Something in Your Kitchen Could Save Millions of Lives!",
+   "body": "Your home is full of various food items, but some of them are genuine heroes, saving thousands of lives.",
+   "source": "Kurzgesagt",
+   "url": "https://www.youtube.com/watch?v=3X0UcSRQOY4",
+   "vid": "3X0UcSRQOY4",
+   "date": "2026-11-26T15:00:16+00:00",
+   "fetched": true,
+   "id": "f1796990948473_0",
+   "fresh": true
+  },
+  {
+   "type": "read",
+   "topic": "ai",
+   "title": "Unpatched critical vulnerabilities in orjson",
+   "body": "Unpatched critical vulnerabilities in orjson Trail of Bits found critical vulnerabilities in the orjson Python/C JSON parsing library, and were unable to get the maintainer to release a patched version.",
+   "source": "Simon Willison",
+   "url": "https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson/",
+   "date": "2026-12-11T08:30:19+00:00",
+   "fetched": true,
+   "id": "f1796990948473_1",
+   "fresh": true
+  },
+  {
+   "type": "read",
+   "topic": "ai",
+   "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+   "body": "New post from Hugging Face",
+   "source": "Hugging Face",
+   "url": "https://huggingface.co/blog/hf-s3ream",
+   "date": "Fri, 11 Dec 2026 00:00:00 GMT",
+   "fetched": true,
+   "id": "f1796990948473_2",
+   "fresh": true
+  },
+  {
+   "type": "video",
    "topic": "ai",
    "title": "Unfathomable intricacy arising from simple expressions",
    "body": "A few musings prompted by staring at my coffee mug while working on a new video.",
@@ -98,8 +135,7 @@
    "vid": "PjoqI7yKpec",
    "date": "2026-12-10T19:22:53+00:00",
    "fetched": true,
-   "id": "f1796963390714_0",
-   "fresh": true
+   "id": "f1796963390714_0"
   },
   {
    "type": "video",
@@ -111,8 +147,7 @@
    "vid": "zqzk43bSdDI",
    "date": "2026-11-22T02:02:12+00:00",
    "fetched": true,
-   "id": "f1796963390714_1",
-   "fresh": true
+   "id": "f1796963390714_1"
   },
   {
    "type": "video",
@@ -124,8 +159,7 @@
    "vid": "qbsb9DpdZ6s",
    "date": "2026-11-17T16:43:16+00:00",
    "fetched": true,
-   "id": "f1796963390714_2",
-   "fresh": true
+   "id": "f1796963390714_2"
   },
   {
    "type": "video",
@@ -137,8 +171,7 @@
    "vid": "0IZcjWtWmDA",
    "date": "2026-11-17T16:43:03+00:00",
    "fetched": true,
-   "id": "f1796963390714_3",
-   "fresh": true
+   "id": "f1796963390714_3"
   },
   {
    "type": "video",
@@ -150,8 +183,7 @@
    "vid": "Id6T3Bv5BKc",
    "date": "2026-12-10T19:59:25+00:00",
    "fetched": true,
-   "id": "f1796963390714_4",
-   "fresh": true
+   "id": "f1796963390714_4"
   },
   {
    "type": "video",
@@ -163,8 +195,7 @@
    "vid": "mkxTZFecvJU",
    "date": "2026-12-10T21:15:34+00:00",
    "fetched": true,
-   "id": "f1796963390714_5",
-   "fresh": true
+   "id": "f1796963390714_5"
   },
   {
    "type": "read",
@@ -175,8 +206,7 @@
    "url": "https://simonwillison.net/2026/Dec/10/sqlite-utils-migrations/",
    "date": "2026-12-10T23:29:13+00:00",
    "fetched": true,
-   "id": "f1796963390714_6",
-   "fresh": true
+   "id": "f1796963390714_6"
   },
   {
    "type": "read",
@@ -187,8 +217,7 @@
    "url": "https://simonwillison.net/2026/Dec/10/sqlite-utils/",
    "date": "2026-12-10T23:17:18+00:00",
    "fetched": true,
-   "id": "f1796963390714_7",
-   "fresh": true
+   "id": "f1796963390714_7"
   },
   {
    "type": "read",
@@ -199,8 +228,7 @@
    "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
    "date": "Thu, 10 Dec 2026 19:15:09 GMT",
    "fetched": true,
-   "id": "f1796963390714_8",
-   "fresh": true
+   "id": "f1796963390714_8"
   },
   {
    "type": "read",
@@ -211,8 +239,7 @@
    "url": "https://huggingface.co/blog/allenai/google-cloud-neurips",
    "date": "Thu, 10 Dec 2026 15:05:52 GMT",
    "fetched": true,
-   "id": "f1796963390714_9",
-   "fresh": true
+   "id": "f1796963390714_9"
   },
   {
    "type": "read",
@@ -223,8 +250,7 @@
    "url": "https://huggingface.co/blog/phonon-15-languages",
    "date": "Thu, 10 Dec 2026 00:00:00 GMT",
    "fetched": true,
-   "id": "f1796963390714_10",
-   "fresh": true
+   "id": "f1796963390714_10"
   },
   {
    "type": "read",
@@ -235,8 +261,7 @@
    "url": "https://huggingface.co/blog/color-speech",
    "date": "Thu, 10 Dec 2026 00:00:00 GMT",
    "fetched": true,
-   "id": "f1796963390714_11",
-   "fresh": true
+   "id": "f1796963390714_11"
   },
   {
    "type": "read",
@@ -247,8 +272,7 @@
    "url": "https://huggingface.co/blog/evaleval-eu-ai-office",
    "date": "Thu, 10 Dec 2026 00:00:00 GMT",
    "fetched": true,
-   "id": "f1796963390714_12",
-   "fresh": true
+   "id": "f1796963390714_12"
   },
   {
    "type": "video",
@@ -1896,41 +1920,6 @@
    "date": "2026-11-27T19:49:15+00:00",
    "fetched": true,
    "id": "f1795809717181_0"
-  },
-  {
-   "type": "video",
-   "topic": "ai",
-   "title": "DeepMind’s New AI Just Changed The AI Race",
-   "body": "New from Two Minute Papers",
-   "source": "Two Minute Papers",
-   "url": "https://www.youtube.com/watch?v=u6UYsl-KEoc",
-   "vid": "u6UYsl-KEoc",
-   "date": "2026-11-27T08:42:30+00:00",
-   "fetched": true,
-   "id": "f1795809717181_1"
-  },
-  {
-   "type": "read",
-   "topic": "ai",
-   "title": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5",
-   "body": "New post from Hugging Face",
-   "source": "Hugging Face",
-   "url": "https://huggingface.co/blog/video-trainium3",
-   "date": "Fri, 27 Nov 2026 00:00:00 GMT",
-   "fetched": true,
-   "id": "f1795809717181_2"
-  },
-  {
-   "type": "video",
-   "topic": "science",
-   "title": "Can a roll of tape really make X-rays?",
-   "body": "#Veritasium #XRays #StickyTape #Physics",
-   "source": "Veritasium",
-   "url": "https://www.youtube.com/watch?v=t81DrYDi3As",
-   "vid": "t81DrYDi3As",
-   "date": "2026-11-26T15:20:14+00:00",
-   "fetched": true,
-   "id": "f1795756199211_0"
   },
   {
    "type": "video",
