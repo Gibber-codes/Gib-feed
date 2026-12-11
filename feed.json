@@ -1,6 +1,6 @@
 {
  "name": "GibberFeed",
- "updated": "2026-12-10",
+ "updated": "2026-12-11",
  "sources": {
   "youtube": [
    {
@@ -91,6 +91,168 @@
   {
    "type": "video",
    "topic": "ai",
+   "title": "Unfathomable intricacy arising from simple expressions",
+   "body": "A few musings prompted by staring at my coffee mug while working on a new video.",
+   "source": "3Blue1Brown",
+   "url": "https://www.youtube.com/watch?v=PjoqI7yKpec",
+   "vid": "PjoqI7yKpec",
+   "date": "2026-12-10T19:22:53+00:00",
+   "fetched": true,
+   "id": "f1796963390714_0",
+   "fresh": true
+  },
+  {
+   "type": "video",
+   "topic": "ai",
+   "title": "We've been asking: “What if AI solved the Riemann Hypothesis?”",
+   "body": "11:59 - Jared Duker Lichtman",
+   "source": "3Blue1Brown",
+   "url": "https://www.youtube.com/watch?v=zqzk43bSdDI",
+   "vid": "zqzk43bSdDI",
+   "date": "2026-11-22T02:02:12+00:00",
+   "fetched": true,
+   "id": "f1796963390714_1",
+   "fresh": true
+  },
+  {
+   "type": "video",
+   "topic": "ai",
+   "title": "This algorithm changed how I think about compression | Compression is Intelligence, part 3",
+   "body": "Arithmetic codes and what they reflect about compression & intelligence",
+   "source": "3Blue1Brown",
+   "url": "https://www.youtube.com/watch?v=qbsb9DpdZ6s",
+   "vid": "qbsb9DpdZ6s",
+   "date": "2026-11-17T16:43:16+00:00",
+   "fetched": true,
+   "id": "f1796963390714_2",
+   "fresh": true
+  },
+  {
+   "type": "video",
+   "topic": "ai",
+   "title": "Encoding the encyclopedia on a rod",
+   "body": "New from 3Blue1Brown",
+   "source": "3Blue1Brown",
+   "url": "https://www.youtube.com/watch?v=0IZcjWtWmDA",
+   "vid": "0IZcjWtWmDA",
+   "date": "2026-11-17T16:43:03+00:00",
+   "fetched": true,
+   "id": "f1796963390714_3",
+   "fresh": true
+  },
+  {
+   "type": "video",
+   "topic": "ai",
+   "title": "Microsoft's ASP.net vulnerability: NemesIIS - Computerphile",
+   "body": "Is your server actually secure?",
+   "source": "Computerphile",
+   "url": "https://www.youtube.com/watch?v=Id6T3Bv5BKc",
+   "vid": "Id6T3Bv5BKc",
+   "date": "2026-12-10T19:59:25+00:00",
+   "fetched": true,
+   "id": "f1796963390714_4",
+   "fresh": true
+  },
+  {
+   "type": "video",
+   "topic": "space",
+   "title": "This Atom Is About To Change Our Understanding of Physics",
+   "body": "Physicists have built the world’s first nuclear clocks, unlocking a new way to measure time with the potential for unprecedented accuracy and sensitivity.",
+   "source": "PBS Space Time",
+   "url": "https://www.youtube.com/watch?v=mkxTZFecvJU",
+   "vid": "mkxTZFecvJU",
+   "date": "2026-12-10T21:15:34+00:00",
+   "fetched": true,
+   "id": "f1796963390714_5",
+   "fresh": true
+  },
+  {
+   "type": "read",
+   "topic": "ai",
+   "title": "sqlite-utils migrations, for repeatably applying schema changes to a SQLite database (Advent Day 10)",
+   "body": "sqlite-utils migrations, for repeatably applying schema changes to a SQLite database (Advent Day 10) I added database migrations to sqlite-utils in version 4 in July, then today I extended them to add CLI commands for…",
+   "source": "Simon Willison",
+   "url": "https://simonwillison.net/2026/Dec/10/sqlite-utils-migrations/",
+   "date": "2026-12-10T23:29:13+00:00",
+   "fetched": true,
+   "id": "f1796963390714_6",
+   "fresh": true
+  },
+  {
+   "type": "read",
+   "topic": "ai",
+   "title": "sqlite-utils 4.3",
+   "body": "Release: sqlite-utils 4.3 As is increasingly the case this month, recording an advent calendar video about migrations in sqlite-utils inspired me to add a new feature: you can now create and update migration files using…",
+   "source": "Simon Willison",
+   "url": "https://simonwillison.net/2026/Dec/10/sqlite-utils/",
+   "date": "2026-12-10T23:17:18+00:00",
+   "fetched": true,
+   "id": "f1796963390714_7",
+   "fresh": true
+  },
+  {
+   "type": "read",
+   "topic": "ai",
+   "title": "The Open Data Behind Nemotron Models",
+   "body": "New post from Hugging Face",
+   "source": "Hugging Face",
+   "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+   "date": "Thu, 10 Dec 2026 19:15:09 GMT",
+   "fetched": true,
+   "id": "f1796963390714_8",
+   "fresh": true
+  },
+  {
+   "type": "read",
+   "topic": "ai",
+   "title": "Training the next Olmo with Google Cloud TPUs",
+   "body": "New post from Hugging Face",
+   "source": "Hugging Face",
+   "url": "https://huggingface.co/blog/allenai/google-cloud-neurips",
+   "date": "Thu, 10 Dec 2026 15:05:52 GMT",
+   "fetched": true,
+   "id": "f1796963390714_9",
+   "fresh": true
+  },
+  {
+   "type": "read",
+   "topic": "ai",
+   "title": "Phonon TTS now speaks 15 languages",
+   "body": "New post from Hugging Face",
+   "source": "Hugging Face",
+   "url": "https://huggingface.co/blog/phonon-15-languages",
+   "date": "Thu, 10 Dec 2026 00:00:00 GMT",
+   "fetched": true,
+   "id": "f1796963390714_10",
+   "fresh": true
+  },
+  {
+   "type": "read",
+   "topic": "ai",
+   "title": "Accelerating Color’s beta development with open models",
+   "body": "New post from Hugging Face",
+   "source": "Hugging Face",
+   "url": "https://huggingface.co/blog/color-speech",
+   "date": "Thu, 10 Dec 2026 00:00:00 GMT",
+   "fetched": true,
+   "id": "f1796963390714_11",
+   "fresh": true
+  },
+  {
+   "type": "read",
+   "topic": "ai",
+   "title": "Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations",
+   "body": "New post from Hugging Face",
+   "source": "Hugging Face",
+   "url": "https://huggingface.co/blog/evaleval-eu-ai-office",
+   "date": "Thu, 10 Dec 2026 00:00:00 GMT",
+   "fetched": true,
+   "id": "f1796963390714_12",
+   "fresh": true
+  },
+  {
+   "type": "video",
+   "topic": "ai",
    "title": "Let's reproduce GPT-2 (124M)",
    "body": "We reproduce the GPT-2 (124M) from scratch.",
    "source": "Andrej Karpathy",
@@ -98,8 +260,7 @@
    "vid": "l8pRSuU81PU",
    "date": "2024-06-09T23:31:35+00:00",
    "fetched": true,
-   "id": "f1796901679436_0",
-   "fresh": true
+   "id": "f1796901679436_0"
   },
   {
    "type": "video",
@@ -111,8 +272,7 @@
    "vid": "zduSFxRajkE",
    "date": "2024-02-20T17:11:35+00:00",
    "fetched": true,
-   "id": "f1796901679436_1",
-   "fresh": true
+   "id": "f1796901679436_1"
   },
   {
    "type": "video",
@@ -124,8 +284,7 @@
    "vid": "BsfkD3cw1fU",
    "date": "2026-12-10T09:22:15+00:00",
    "fetched": true,
-   "id": "f1796901679436_2",
-   "fresh": true
+   "id": "f1796901679436_2"
   },
   {
    "type": "video",
@@ -137,8 +296,7 @@
    "vid": "hwWlEuI359w",
    "date": "2026-11-25T09:54:23+00:00",
    "fetched": true,
-   "id": "f1796901679436_3",
-   "fresh": true
+   "id": "f1796901679436_3"
   },
   {
    "type": "read",
@@ -149,8 +307,7 @@
    "url": "https://simonwillison.net/2026/Dec/10/claude-model-4/",
    "date": "2026-12-10T07:35:15+00:00",
    "fetched": true,
-   "id": "f1796901679436_4",
-   "fresh": true
+   "id": "f1796901679436_4"
   },
   {
    "type": "read",
@@ -161,8 +318,7 @@
    "url": "https://simonwillison.net/2026/Dec/10/donate/",
    "date": "2026-12-10T01:39:20+00:00",
    "fetched": true,
-   "id": "f1796901679436_5",
-   "fresh": true
+   "id": "f1796901679436_5"
   },
   {
    "type": "read",
@@ -173,8 +329,7 @@
    "url": "https://huggingface.co/blog/qvac/transcribepsy2",
    "date": "Thu, 10 Dec 2026 09:18:08 GMT",
    "fetched": true,
-   "id": "f1796901679436_6",
-   "fresh": true
+   "id": "f1796901679436_6"
   },
   {
    "type": "video",
@@ -1776,154 +1931,6 @@
    "date": "2026-11-26T15:20:14+00:00",
    "fetched": true,
    "id": "f1795756199211_0"
-  },
-  {
-   "type": "video",
-   "topic": "science",
-   "title": "Something in Your Kitchen Could Save Millions of Lives!",
-   "body": "Your home is full of various food items, but some of them are genuine heroes, saving thousands of lives.",
-   "source": "Kurzgesagt",
-   "url": "https://www.youtube.com/watch?v=3X0UcSRQOY4",
-   "vid": "3X0UcSRQOY4",
-   "date": "2026-11-26T15:00:16+00:00",
-   "fetched": true,
-   "id": "f1795756199211_1"
-  },
-  {
-   "type": "read",
-   "topic": "ai",
-   "title": "Quoting Jack Despain Zhou",
-   "body": "Among the many already existing effects of AI has been a great de-individualization.",
-   "source": "Simon Willison",
-   "url": "https://simonwillison.net/2026/Nov/26/jack-despain-zhou/",
-   "date": "2026-11-26T15:09:31+00:00",
-   "fetched": true,
-   "id": "f1795756199211_2"
-  },
-  {
-   "type": "read",
-   "topic": "ai",
-   "title": "The New York Times warns photographers not to update Photoshop over AI features",
-   "body": "My comment on The New York Times warns photographers not to update Photoshop over AI features — Hacker News.",
-   "source": "Simon Willison",
-   "url": "https://simonwillison.net/2026/Nov/26/hn-50651685/",
-   "date": "2026-11-26T05:08:46+00:00",
-   "fetched": true,
-   "id": "f1795756199211_3"
-  },
-  {
-   "type": "read",
-   "topic": "ai",
-   "title": "sqlite3_rsync: Database Remote-Copy Tool For SQLite",
-   "body": "sqlite3_rsync: Database Remote-Copy Tool For SQLite This additional SQLite tool has been around for a while now - it was added as \"experimental\" in SQLite 3.47.0 in October 2024 and enhanced in SQLite 3.50.0 in May 2025…",
-   "source": "Simon Willison",
-   "url": "https://simonwillison.net/2026/Nov/26/sqlite3-rsync/",
-   "date": "2026-11-26T06:08:25+00:00",
-   "fetched": true,
-   "id": "f1795705426370_0"
-  },
-  {
-   "type": "read",
-   "topic": "ai",
-   "title": "datasette-charts 0.3a0",
-   "body": "Release: datasette-charts 0.3a0 I added chart annotations to datasette-charts !",
-   "source": "Simon Willison",
-   "url": "https://simonwillison.net/2026/Nov/25/datasette-charts/",
-   "date": "2026-11-25T18:16:50+00:00",
-   "fetched": true,
-   "id": "f1795705426370_1"
-  },
-  {
-   "type": "read",
-   "topic": "ai",
-   "title": "datasette-charts 0.2a1",
-   "body": "Release: datasette-charts 0.2a1 Minor UI improvements: Collapsing the suggested charts section now leaves the chart visible.",
-   "source": "Simon Willison",
-   "url": "https://simonwillison.net/2026/Nov/24/datasette-charts-2/",
-   "date": "2026-11-24T06:07:19+00:00",
-   "fetched": true,
-   "id": "f1795705426370_2"
-  },
-  {
-   "type": "read",
-   "topic": "ai",
-   "title": "Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon",
-   "body": "New post from Hugging Face",
-   "source": "Hugging Face",
-   "url": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench",
-   "date": "Thu, 26 Nov 2026 11:37:17 GMT",
-   "fetched": true,
-   "id": "f1795705426370_3"
-  },
-  {
-   "type": "read",
-   "topic": "ai",
-   "title": "Building on Nemotron 3.5 Parse: Open Data, Fine-Tuning, and Faster Inference",
-   "body": "New post from Hugging Face",
-   "source": "Hugging Face",
-   "url": "https://huggingface.co/blog/nvidia/building-on-nemotron-35-parse-open-data-fine-tunin",
-   "date": "Thu, 26 Nov 2026 05:05:36 GMT",
-   "fetched": true,
-   "id": "f1795705426370_4"
-  },
-  {
-   "type": "read",
-   "topic": "ai",
-   "title": "Swarms, Flocks, Gangs: How to build, train, and evaluate multi-agent systems",
-   "body": "New post from Hugging Face",
-   "source": "Hugging Face",
-   "url": "https://huggingface.co/blog/training-swarms",
-   "date": "Thu, 26 Nov 2026 00:00:00 GMT",
-   "fetched": true,
-   "id": "f1795705426370_5"
-  },
-  {
-   "type": "video",
-   "topic": "physics",
-   "title": "Why Does the Universe Have Three Versions of the Electron?",
-   "body": "The electron is one of the most familiar particles in physics.",
-   "source": "Sleep On Physics",
-   "url": "https://www.youtube.com/watch?v=NgD0ZWHqapw",
-   "vid": "NgD0ZWHqapw",
-   "date": "2026-11-25T22:00:19+00:00",
-   "fetched": true,
-   "id": "f1795652254976_0"
-  },
-  {
-   "type": "video",
-   "topic": "physics",
-   "title": "How Can Gravity Carry Energy Through Empty Space?",
-   "body": "Two dead stars spiral toward each other in the vacuum of space, losing energy every second.",
-   "source": "Sleep On Physics",
-   "url": "https://www.youtube.com/watch?v=35j96yfsXr4",
-   "vid": "35j96yfsXr4",
-   "date": "2026-11-23T22:00:34+00:00",
-   "fetched": true,
-   "id": "f1795652254976_1"
-  },
-  {
-   "type": "video",
-   "topic": "physics",
-   "title": "How Much Can Matter Be Compressed Before Its Atoms Stop Surviving?",
-   "body": "What happens when you squeeze matter so hard that atoms themselves stop existing?",
-   "source": "Sleep On Physics",
-   "url": "https://www.youtube.com/watch?v=pdxnpN5Ym8E",
-   "vid": "pdxnpN5Ym8E",
-   "date": "2026-11-22T22:00:28+00:00",
-   "fetched": true,
-   "id": "f1795652254976_2"
-  },
-  {
-   "type": "video",
-   "topic": "physics",
-   "title": "Why Does the Universe Have Four Fundamental Forces Instead of One?",
-   "body": "You were taught there are four fundamental forces of nature: gravity, electromagnetism, the strong nuclear force and the weak nuclear force.",
-   "source": "Sleep On Physics",
-   "url": "https://www.youtube.com/watch?v=GaAnOgO5uDI",
-   "vid": "GaAnOgO5uDI",
-   "date": "2026-11-21T22:00:29+00:00",
-   "fetched": true,
-   "id": "f1795652254976_3"
   },
   {
    "type": "video",
