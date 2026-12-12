@@ -90,6 +90,19 @@
  "cards": [
   {
    "type": "video",
+   "topic": "ai",
+   "title": "Full video now on YouTube!",
+   "body": "New from Welch Labs",
+   "source": "Welch Labs",
+   "url": "https://www.youtube.com/watch?v=ZmzPCJquPbc",
+   "vid": "ZmzPCJquPbc",
+   "date": "2026-11-29T18:35:34+00:00",
+   "fetched": true,
+   "id": "f1797078135684_0",
+   "fresh": true
+  },
+  {
+   "type": "video",
    "topic": "physics",
    "title": "How Can a Dead Star Freeze While It's Still Millions of Degrees Hot?",
    "body": "How can a dead star freeze while it is still millions of degrees hot?",
@@ -98,8 +111,7 @@
    "vid": "XVA909qhQXA",
    "date": "2026-12-11T22:00:38+00:00",
    "fetched": true,
-   "id": "f1797049179644_0",
-   "fresh": true
+   "id": "f1797049179644_0"
   },
   {
    "type": "video",
@@ -111,8 +123,7 @@
    "vid": "FRxrnyYaNuc",
    "date": "2026-12-11T14:39:45+00:00",
    "fetched": true,
-   "id": "f1797049179644_1",
-   "fresh": true
+   "id": "f1797049179644_1"
   },
   {
    "type": "video",
@@ -124,8 +135,7 @@
    "vid": "u6UYsl-KEoc",
    "date": "2026-11-27T08:42:30+00:00",
    "fetched": true,
-   "id": "f1797049179644_2",
-   "fresh": true
+   "id": "f1797049179644_2"
   },
   {
    "type": "video",
@@ -137,8 +147,7 @@
    "vid": "-mv11Y4VGIU",
    "date": "2026-12-11T13:00:14+00:00",
    "fetched": true,
-   "id": "f1797049179644_3",
-   "fresh": true
+   "id": "f1797049179644_3"
   },
   {
    "type": "video",
@@ -150,8 +159,7 @@
    "vid": "eog15BLdmh4",
    "date": "2026-12-11T14:44:44+00:00",
    "fetched": true,
-   "id": "f1797049179644_4",
-   "fresh": true
+   "id": "f1797049179644_4"
   },
   {
    "type": "video",
@@ -163,8 +171,7 @@
    "vid": "RgXOg5SzkWM",
    "date": "2026-12-11T14:43:36+00:00",
    "fetched": true,
-   "id": "f1797049179644_5",
-   "fresh": true
+   "id": "f1797049179644_5"
   },
   {
    "type": "video",
@@ -176,8 +183,7 @@
    "vid": "qLA1x2ytak8",
    "date": "2026-12-11T14:41:51+00:00",
    "fetched": true,
-   "id": "f1797049179644_6",
-   "fresh": true
+   "id": "f1797049179644_6"
   },
   {
    "type": "video",
@@ -189,8 +195,7 @@
    "vid": "t81DrYDi3As",
    "date": "2026-11-26T15:20:14+00:00",
    "fetched": true,
-   "id": "f1797049179644_7",
-   "fresh": true
+   "id": "f1797049179644_7"
   },
   {
    "type": "read",
@@ -201,8 +206,7 @@
    "url": "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/",
    "date": "2026-12-11T23:52:35+00:00",
    "fetched": true,
-   "id": "f1797049179644_8",
-   "fresh": true
+   "id": "f1797049179644_8"
   },
   {
    "type": "read",
@@ -213,8 +217,7 @@
    "url": "https://simonwillison.net/2026/Dec/11/gpt-63-astra/",
    "date": "2026-12-11T22:30:41+00:00",
    "fetched": true,
-   "id": "f1797049179644_9",
-   "fresh": true
+   "id": "f1797049179644_9"
   },
   {
    "type": "read",
@@ -225,8 +228,7 @@
    "url": "https://simonwillison.net/2026/Dec/11/datasette-graphql/",
    "date": "2026-12-11T21:16:05+00:00",
    "fetched": true,
-   "id": "f1797049179644_10",
-   "fresh": true
+   "id": "f1797049179644_10"
   },
   {
    "type": "read",
@@ -237,8 +239,7 @@
    "url": "https://huggingface.co/blog/training-swarms-part-2",
    "date": "Fri, 11 Dec 2026 00:00:00 GMT",
    "fetched": true,
-   "id": "f1797049179644_11",
-   "fresh": true
+   "id": "f1797049179644_11"
   },
   {
    "type": "read",
@@ -249,8 +250,7 @@
    "url": "https://www.quantamagazine.org/the-ai-avalanche-continues-to-sweep-over-math-20261211/",
    "date": "Fri, 11 Dec 2026 16:15:03 +0000",
    "fetched": true,
-   "id": "f1797049179644_12",
-   "fresh": true
+   "id": "f1797049179644_12"
   },
   {
    "type": "video",
@@ -1921,17 +1921,6 @@
    "date": "Mon, 30 Nov 2026 11:16:32 GMT",
    "fetched": true,
    "id": "f1796083730675_9"
-  },
-  {
-   "type": "read",
-   "topic": "science",
-   "title": "Does Behavior Emerge From Beyond the Physical World?",
-   "body": "The ‘Platonic space hypothesis,’ a provocative theory from a provocative biologist, aims to explain emergent behavior in novel life forms and agentic systems.",
-   "source": "Quanta Magazine",
-   "url": "https://www.quantamagazine.org/does-behavior-emerge-from-beyond-the-physical-world-20261130/",
-   "date": "Mon, 30 Nov 2026 15:14:15 +0000",
-   "fetched": true,
-   "id": "f1796083730675_10"
   },
   {
    "type": "video",
