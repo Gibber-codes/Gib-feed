@@ -1,6 +1,6 @@
 {
  "name": "GibberFeed",
- "updated": "2026-12-11",
+ "updated": "2026-12-12",
  "sources": {
   "youtube": [
    {
@@ -90,6 +90,170 @@
  "cards": [
   {
    "type": "video",
+   "topic": "physics",
+   "title": "How Can a Dead Star Freeze While It's Still Millions of Degrees Hot?",
+   "body": "How can a dead star freeze while it is still millions of degrees hot?",
+   "source": "Sleep On Physics",
+   "url": "https://www.youtube.com/watch?v=XVA909qhQXA",
+   "vid": "XVA909qhQXA",
+   "date": "2026-12-11T22:00:38+00:00",
+   "fetched": true,
+   "id": "f1797049179644_0",
+   "fresh": true
+  },
+  {
+   "type": "video",
+   "topic": "ai",
+   "title": "16 ants on a circle",
+   "body": "New from 3Blue1Brown",
+   "source": "3Blue1Brown",
+   "url": "https://www.youtube.com/watch?v=FRxrnyYaNuc",
+   "vid": "FRxrnyYaNuc",
+   "date": "2026-12-11T14:39:45+00:00",
+   "fetched": true,
+   "id": "f1797049179644_1",
+   "fresh": true
+  },
+  {
+   "type": "video",
+   "topic": "ai",
+   "title": "DeepMind’s New AI Just Changed The AI Race",
+   "body": "Separable Subsurface Scattering paper:",
+   "source": "Two Minute Papers",
+   "url": "https://www.youtube.com/watch?v=u6UYsl-KEoc",
+   "vid": "u6UYsl-KEoc",
+   "date": "2026-11-27T08:42:30+00:00",
+   "fetched": true,
+   "id": "f1797049179644_2",
+   "fresh": true
+  },
+  {
+   "type": "video",
+   "topic": "ai",
+   "title": "How to sneak 'Illegal' characters into Windows - Computerphile",
+   "body": "See why memory safety isn't enough in the full video.",
+   "source": "Computerphile",
+   "url": "https://www.youtube.com/watch?v=-mv11Y4VGIU",
+   "vid": "-mv11Y4VGIU",
+   "date": "2026-12-11T13:00:14+00:00",
+   "fetched": true,
+   "id": "f1797049179644_3",
+   "fresh": true
+  },
+  {
+   "type": "video",
+   "topic": "ai",
+   "title": "What could AI help us discover?",
+   "body": "Could AI compress a century of scientific progress into a decade?",
+   "source": "Anthropic",
+   "url": "https://www.youtube.com/watch?v=eog15BLdmh4",
+   "vid": "eog15BLdmh4",
+   "date": "2026-12-11T14:44:44+00:00",
+   "fetched": true,
+   "id": "f1797049179644_4",
+   "fresh": true
+  },
+  {
+   "type": "video",
+   "topic": "ai",
+   "title": "Welcome to Anthropic",
+   "body": "One of the first things every new employee hears is that “Anthropic is not a normal company” in an onboarding talk from our co-founder, Jack Clark.",
+   "source": "Anthropic",
+   "url": "https://www.youtube.com/watch?v=RgXOg5SzkWM",
+   "vid": "RgXOg5SzkWM",
+   "date": "2026-12-11T14:43:36+00:00",
+   "fetched": true,
+   "id": "f1797049179644_5",
+   "fresh": true
+  },
+  {
+   "type": "video",
+   "topic": "ai",
+   "title": "Inside Anthropic: Our new podcast",
+   "body": "How can AI make our lives better?",
+   "source": "Anthropic",
+   "url": "https://www.youtube.com/watch?v=qLA1x2ytak8",
+   "vid": "qLA1x2ytak8",
+   "date": "2026-12-11T14:41:51+00:00",
+   "fetched": true,
+   "id": "f1797049179644_6",
+   "fresh": true
+  },
+  {
+   "type": "video",
+   "topic": "science",
+   "title": "Can a roll of tape really make X-rays?",
+   "body": "#Veritasium #XRays #StickyTape #Physics",
+   "source": "Veritasium",
+   "url": "https://www.youtube.com/watch?v=t81DrYDi3As",
+   "vid": "t81DrYDi3As",
+   "date": "2026-11-26T15:20:14+00:00",
+   "fetched": true,
+   "id": "f1797049179644_7",
+   "fresh": true
+  },
+  {
+   "type": "read",
+   "topic": "ai",
+   "title": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)",
+   "body": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11) The datasette-graphql plugin adds a GraphQL endpoint to Datasette, so you can run GraphQL queries against your data in…",
+   "source": "Simon Willison",
+   "url": "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/",
+   "date": "2026-12-11T23:52:35+00:00",
+   "fetched": true,
+   "id": "f1797049179644_8",
+   "fresh": true
+  },
+  {
+   "type": "read",
+   "topic": "ai",
+   "title": "GPT-6.3 Astra",
+   "body": "GPT-6.3 Astra Presumably OpenAI's last flagship model of 2026?",
+   "source": "Simon Willison",
+   "url": "https://simonwillison.net/2026/Dec/11/gpt-63-astra/",
+   "date": "2026-12-11T22:30:41+00:00",
+   "fetched": true,
+   "id": "f1797049179644_9",
+   "fresh": true
+  },
+  {
+   "type": "read",
+   "topic": "ai",
+   "title": "datasette-graphql 3.2a0",
+   "body": "Release: datasette-graphql 3.2a0 Optional integration with Datasette Agent .",
+   "source": "Simon Willison",
+   "url": "https://simonwillison.net/2026/Dec/11/datasette-graphql/",
+   "date": "2026-12-11T21:16:05+00:00",
+   "fetched": true,
+   "id": "f1797049179644_10",
+   "fresh": true
+  },
+  {
+   "type": "read",
+   "topic": "ai",
+   "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
+   "body": "New post from Hugging Face",
+   "source": "Hugging Face",
+   "url": "https://huggingface.co/blog/training-swarms-part-2",
+   "date": "Fri, 11 Dec 2026 00:00:00 GMT",
+   "fetched": true,
+   "id": "f1797049179644_11",
+   "fresh": true
+  },
+  {
+   "type": "read",
+   "topic": "science",
+   "title": "The AI Avalanche Continues to Sweep Over Math",
+   "body": "Since the start of December, AI models have resolved major open questions in analysis, topology, algebraic geometry, and number theory.",
+   "source": "Quanta Magazine",
+   "url": "https://www.quantamagazine.org/the-ai-avalanche-continues-to-sweep-over-math-20261211/",
+   "date": "Fri, 11 Dec 2026 16:15:03 +0000",
+   "fetched": true,
+   "id": "f1797049179644_12",
+   "fresh": true
+  },
+  {
+   "type": "video",
    "topic": "science",
    "title": "Something in Your Kitchen Could Save Millions of Lives!",
    "body": "Your home is full of various food items, but some of them are genuine heroes, saving thousands of lives.",
@@ -98,8 +262,7 @@
    "vid": "3X0UcSRQOY4",
    "date": "2026-11-26T15:00:16+00:00",
    "fetched": true,
-   "id": "f1796990948473_0",
-   "fresh": true
+   "id": "f1796990948473_0"
   },
   {
    "type": "read",
@@ -110,8 +273,7 @@
    "url": "https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson/",
    "date": "2026-12-11T08:30:19+00:00",
    "fetched": true,
-   "id": "f1796990948473_1",
-   "fresh": true
+   "id": "f1796990948473_1"
   },
   {
    "type": "read",
@@ -122,8 +284,7 @@
    "url": "https://huggingface.co/blog/hf-s3ream",
    "date": "Fri, 11 Dec 2026 00:00:00 GMT",
    "fetched": true,
-   "id": "f1796990948473_2",
-   "fresh": true
+   "id": "f1796990948473_2"
   },
   {
    "type": "video",
@@ -1771,155 +1932,6 @@
    "date": "Mon, 30 Nov 2026 15:14:15 +0000",
    "fetched": true,
    "id": "f1796083730675_10"
-  },
-  {
-   "type": "video",
-   "topic": "physics",
-   "title": "Why is the Coldest Temperature in the Universe Impossible to Reach?",
-   "body": "Why is absolute zero impossible to reach?",
-   "source": "Sleep On Physics",
-   "url": "https://www.youtube.com/watch?v=Tiv1sf_UyhA",
-   "vid": "Tiv1sf_UyhA",
-   "date": "2026-11-29T22:00:27+00:00",
-   "fetched": true,
-   "id": "f1796012408507_0"
-  },
-  {
-   "type": "read",
-   "topic": "ai",
-   "title": "Lenny's Podcast: Coding is solved—now what do we do? - Simon Willison",
-   "body": "Lenny's Podcast: Coding is solved—now what do we do?",
-   "source": "Simon Willison",
-   "url": "https://simonwillison.net/2026/Nov/29/lennys-podcast/",
-   "date": "2026-11-29T23:58:09+00:00",
-   "fetched": true,
-   "id": "f1796012408507_1"
-  },
-  {
-   "type": "read",
-   "topic": "ai",
-   "title": "sqlite-utils 4.2.2",
-   "body": "Tags: sqlite-utils , sqlite",
-   "source": "Simon Willison",
-   "url": "https://simonwillison.net/2026/Nov/29/sqlite-utils/",
-   "date": "2026-11-29T22:28:22+00:00",
-   "fetched": true,
-   "id": "f1796012408507_2"
-  },
-  {
-   "type": "read",
-   "topic": "ai",
-   "title": "datasette-charts 0.5a0",
-   "body": "Release: datasette-charts 0.5a0 After some extensive prototyping, I added three new chart types to Datasette Charts: Calendar heatmaps , where density of dates over a year is represented as a heatmap calendar.",
-   "source": "Simon Willison",
-   "url": "https://simonwillison.net/2026/Nov/28/datasette-charts/",
-   "date": "2026-11-28T02:50:55+00:00",
-   "fetched": true,
-   "id": "f1796012408507_3"
-  },
-  {
-   "type": "video",
-   "topic": "ai",
-   "title": "Full video now on YouTube!",
-   "body": "New from Welch Labs",
-   "source": "Welch Labs",
-   "url": "https://www.youtube.com/watch?v=ZmzPCJquPbc",
-   "vid": "ZmzPCJquPbc",
-   "date": "2026-11-29T18:35:34+00:00",
-   "fetched": true,
-   "id": "f1795980234551_0"
-  },
-  {
-   "type": "video",
-   "topic": "physics",
-   "title": "What is a Magnetic Field Actually Capable of?",
-   "body": "Magnetic fields shape everything from the smallest atoms to the largest structures in the universe, but what are they actually capable of?",
-   "source": "Sleep On Physics",
-   "url": "https://www.youtube.com/watch?v=dFlnN5SO3rE",
-   "vid": "dFlnN5SO3rE",
-   "date": "2026-11-28T22:00:27+00:00",
-   "fetched": true,
-   "id": "f1795924179959_0"
-  },
-  {
-   "type": "read",
-   "topic": "ai",
-   "title": "datasette-charts-pie 0.1a0",
-   "body": "Release: datasette-charts-pie 0.1a0 I don't like pie charts or donut charts, so I left them out of datasette-charts - but then I needed to build a plugin to exercise the ability to add new chart types...",
-   "source": "Simon Willison",
-   "url": "https://simonwillison.net/2026/Nov/28/datasette-charts-pie/",
-   "date": "2026-11-28T06:28:23+00:00",
-   "fetched": true,
-   "id": "f1795924179959_1"
-  },
-  {
-   "type": "video",
-   "topic": "ai",
-   "title": "The ImageNet Turning Point",
-   "body": "New from Welch Labs",
-   "source": "Welch Labs",
-   "url": "https://www.youtube.com/watch?v=wbETpfmIz0A",
-   "vid": "wbETpfmIz0A",
-   "date": "2026-11-28T13:40:43+00:00",
-   "fetched": true,
-   "id": "f1795892369056_0"
-  },
-  {
-   "type": "read",
-   "topic": "ai",
-   "title": "Code-driven AI illustrations are more useful than images from dedicated image models",
-   "body": "An interesting trend in frontier LLMs released in the second half of 2026 is that they tend to be much better at visual reasoning and creative \"design\" than their predecessors.",
-   "source": "Simon Willison",
-   "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
-   "date": "2026-11-28T17:45:40+00:00",
-   "fetched": true,
-   "id": "f1795892369056_1"
-  },
-  {
-   "type": "video",
-   "topic": "physics",
-   "title": "The Speed of Light Was NEVER Really About Light. Its About...",
-   "body": "We call it the speed of light, but light has nothing to do with it.",
-   "source": "Sleep On Physics",
-   "url": "https://www.youtube.com/watch?v=6ujQNgMAUSY",
-   "vid": "6ujQNgMAUSY",
-   "date": "2026-11-27T22:00:03+00:00",
-   "fetched": true,
-   "id": "f1795841240629_0"
-  },
-  {
-   "type": "read",
-   "topic": "ai",
-   "title": "datasette-charts 0.4a0",
-   "body": "Release: datasette-charts 0.4a0 The new datasette-charts plugin has its own plugin hook to allow other plugins to define new chart types, but I hadn't actually used it for anything yet.",
-   "source": "Simon Willison",
-   "url": "https://simonwillison.net/2026/Nov/27/datasette-charts/",
-   "date": "2026-11-27T23:57:17+00:00",
-   "fetched": true,
-   "id": "f1795841240629_1"
-  },
-  {
-   "type": "read",
-   "topic": "ai",
-   "title": "datasette-mcp 0.4",
-   "body": "Release: datasette-mcp 0.4 Fixed for compatibility with Datasette 1.0a44 .",
-   "source": "Simon Willison",
-   "url": "https://simonwillison.net/2026/Nov/27/datasette-mcp/",
-   "date": "2026-11-27T00:26:17+00:00",
-   "fetched": true,
-   "id": "f1795841240629_2"
-  },
-  {
-   "type": "video",
-   "topic": "ai",
-   "title": "Full video now on YouTube!",
-   "body": "New from Welch Labs",
-   "source": "Welch Labs",
-   "url": "https://www.youtube.com/watch?v=nxDyEro0pFQ",
-   "vid": "nxDyEro0pFQ",
-   "date": "2026-11-27T19:49:15+00:00",
-   "fetched": true,
-   "id": "f1795809717181_0"
   },
   {
    "type": "video",
