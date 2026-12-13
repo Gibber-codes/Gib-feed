@@ -1,6 +1,6 @@
 {
  "name": "GibberFeed",
- "updated": "2026-12-12",
+ "updated": "2026-12-13",
  "sources": {
   "youtube": [
    {
@@ -90,6 +90,56 @@
  "cards": [
   {
    "type": "video",
+   "topic": "physics",
+   "title": "How Can Empty Space Feel Hot Just Because You Accelerate?",
+   "body": "Can empty space feel hot just because you accelerate?",
+   "source": "Sleep On Physics",
+   "url": "https://www.youtube.com/watch?v=ri09QmcUr6g",
+   "vid": "ri09QmcUr6g",
+   "date": "2026-12-12T22:00:20+00:00",
+   "fetched": true,
+   "id": "f1797130843492_0",
+   "fresh": true
+  },
+  {
+   "type": "video",
+   "topic": "ai",
+   "title": "SQL Injection... but for the WHOLE Server? - Computerphile",
+   "body": "See how this RCE works in the full video.",
+   "source": "Computerphile",
+   "url": "https://www.youtube.com/watch?v=4PvhuZ7l758",
+   "vid": "4PvhuZ7l758",
+   "date": "2026-12-12T14:00:20+00:00",
+   "fetched": true,
+   "id": "f1797130843492_1",
+   "fresh": true
+  },
+  {
+   "type": "read",
+   "topic": "ai",
+   "title": "Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)",
+   "body": "Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12) This video introduces the brand new datasette-auth-atproto plugin for Datasette, which adds the ability to \"Sign in with…",
+   "source": "Simon Willison",
+   "url": "https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/",
+   "date": "2026-12-12T23:54:53+00:00",
+   "fetched": true,
+   "id": "f1797130843492_2",
+   "fresh": true
+  },
+  {
+   "type": "read",
+   "topic": "ai",
+   "title": "datasette-auth-atproto 0.1",
+   "body": "Release: datasette-auth-atproto 0.1 A new authentication plugin for Datasette, and the subject of today's advent video .",
+   "source": "Simon Willison",
+   "url": "https://simonwillison.net/2026/Dec/12/datasette-auth-atproto/",
+   "date": "2026-12-12T23:35:39+00:00",
+   "fetched": true,
+   "id": "f1797130843492_3",
+   "fresh": true
+  },
+  {
+   "type": "video",
    "topic": "ai",
    "title": "Full video now on YouTube!",
    "body": "New from Welch Labs",
@@ -98,8 +148,7 @@
    "vid": "ZmzPCJquPbc",
    "date": "2026-11-29T18:35:34+00:00",
    "fetched": true,
-   "id": "f1797078135684_0",
-   "fresh": true
+   "id": "f1797078135684_0"
   },
   {
    "type": "video",
@@ -1877,50 +1926,6 @@
    "date": "Mon, 30 Nov 2026 22:15:02 GMT",
    "fetched": true,
    "id": "f1796083730675_5"
-  },
-  {
-   "type": "read",
-   "topic": "ai",
-   "title": "Introducing Olmicro: Small, efficient hybrid models built in the open",
-   "body": "New post from Hugging Face",
-   "source": "Hugging Face",
-   "url": "https://huggingface.co/blog/allenai/olmicro",
-   "date": "Mon, 30 Nov 2026 16:17:39 GMT",
-   "fetched": true,
-   "id": "f1796083730675_6"
-  },
-  {
-   "type": "read",
-   "topic": "ai",
-   "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
-   "body": "New post from Hugging Face",
-   "source": "Hugging Face",
-   "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
-   "date": "Mon, 30 Nov 2026 15:10:01 GMT",
-   "fetched": true,
-   "id": "f1796083730675_7"
-  },
-  {
-   "type": "read",
-   "topic": "ai",
-   "title": "AutoFA: Towards Targeted AI Improvement",
-   "body": "New post from Hugging Face",
-   "source": "Hugging Face",
-   "url": "https://huggingface.co/blog/nvidia/autofa",
-   "date": "Mon, 30 Nov 2026 13:56:10 GMT",
-   "fetched": true,
-   "id": "f1796083730675_8"
-  },
-  {
-   "type": "read",
-   "topic": "ai",
-   "title": "Edge AI in wonderland",
-   "body": "New post from Hugging Face",
-   "source": "Hugging Face",
-   "url": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
-   "date": "Mon, 30 Nov 2026 11:16:32 GMT",
-   "fetched": true,
-   "id": "f1796083730675_9"
   },
   {
    "type": "video",
