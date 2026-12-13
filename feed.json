@@ -98,8 +98,7 @@
    "vid": "ri09QmcUr6g",
    "date": "2026-12-12T22:00:20+00:00",
    "fetched": true,
-   "id": "f1797130843492_0",
-   "fresh": true
+   "id": "f1797130843492_0"
   },
   {
    "type": "video",
@@ -111,8 +110,7 @@
    "vid": "4PvhuZ7l758",
    "date": "2026-12-12T14:00:20+00:00",
    "fetched": true,
-   "id": "f1797130843492_1",
-   "fresh": true
+   "id": "f1797130843492_1"
   },
   {
    "type": "read",
@@ -123,8 +121,7 @@
    "url": "https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/",
    "date": "2026-12-12T23:54:53+00:00",
    "fetched": true,
-   "id": "f1797130843492_2",
-   "fresh": true
+   "id": "f1797130843492_2"
   },
   {
    "type": "read",
@@ -135,8 +132,7 @@
    "url": "https://simonwillison.net/2026/Dec/12/datasette-auth-atproto/",
    "date": "2026-12-12T23:35:39+00:00",
    "fetched": true,
-   "id": "f1797130843492_3",
-   "fresh": true
+   "id": "f1797130843492_3"
   },
   {
    "type": "video",
