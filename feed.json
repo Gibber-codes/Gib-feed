@@ -90,6 +90,94 @@
  "cards": [
   {
    "type": "video",
+   "topic": "ai",
+   "title": "OpenAI’s GPT 6.3 Astra Is Getting Harder To Control",
+   "body": "GPT 6.3 Astra System Card:",
+   "source": "Two Minute Papers",
+   "url": "https://www.youtube.com/watch?v=OvlxQGTuwow",
+   "vid": "OvlxQGTuwow",
+   "date": "2026-12-15T12:39:27+00:00",
+   "fetched": true,
+   "id": "f1797353619184_0",
+   "fresh": true
+  },
+  {
+   "type": "video",
+   "topic": "science",
+   "title": "Why does everything important run on Linux?",
+   "body": "Why is a publically available operating system controlling some of the most important machines on the planet?",
+   "source": "Veritasium",
+   "url": "https://www.youtube.com/watch?v=QazQbr7aFWo",
+   "vid": "QazQbr7aFWo",
+   "date": "2026-12-15T14:00:07+00:00",
+   "fetched": true,
+   "id": "f1797353619184_1",
+   "fresh": true
+  },
+  {
+   "type": "video",
+   "topic": "science",
+   "title": "The Virus That Can’t Be Defeated",
+   "body": "Sources & further reading:",
+   "source": "Kurzgesagt",
+   "url": "https://www.youtube.com/watch?v=h_eoe--f5Jk",
+   "vid": "h_eoe--f5Jk",
+   "date": "2026-12-15T15:00:07+00:00",
+   "fetched": true,
+   "id": "f1797353619184_2",
+   "fresh": true
+  },
+  {
+   "type": "video",
+   "topic": "physics",
+   "title": "String Harmonics are WEIRD",
+   "body": "In a previous video we saw that guitar strings move in a triangular motion, not a wavy motion - so with this in mind, how does playing a harmonic work?",
+   "source": "minutephysics",
+   "url": "https://www.youtube.com/watch?v=UBs88us0kyY",
+   "vid": "UBs88us0kyY",
+   "date": "2026-12-01T17:00:04+00:00",
+   "fetched": true,
+   "id": "f1797353619184_3",
+   "fresh": true
+  },
+  {
+   "type": "read",
+   "topic": "ai",
+   "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
+   "body": "New post from Hugging Face",
+   "source": "Hugging Face",
+   "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+   "date": "Tue, 15 Dec 2026 15:47:52 GMT",
+   "fetched": true,
+   "id": "f1797353619184_4",
+   "fresh": true
+  },
+  {
+   "type": "read",
+   "topic": "ai",
+   "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
+   "body": "New post from Hugging Face",
+   "source": "Hugging Face",
+   "url": "https://huggingface.co/blog/ibm-research/rad-tfm",
+   "date": "Tue, 15 Dec 2026 15:13:08 GMT",
+   "fetched": true,
+   "id": "f1797353619184_5",
+   "fresh": true
+  },
+  {
+   "type": "read",
+   "topic": "ai",
+   "title": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB",
+   "body": "New post from Hugging Face",
+   "source": "Hugging Face",
+   "url": "https://huggingface.co/blog/phonon-small",
+   "date": "Tue, 15 Dec 2026 00:00:00 GMT",
+   "fetched": true,
+   "id": "f1797353619184_6",
+   "fresh": true
+  },
+  {
+   "type": "video",
    "topic": "physics",
    "title": "Why Can't a Free Electron Absorb a Photon in Empty Space?",
    "body": "Why can't a free electron absorb a photon?",
@@ -98,8 +186,7 @@
    "vid": "23VpK4FWr6k",
    "date": "2026-12-14T22:00:11+00:00",
    "fetched": true,
-   "id": "f1797324315723_0",
-   "fresh": true
+   "id": "f1797324315723_0"
   },
   {
    "type": "video",
@@ -111,8 +198,7 @@
    "vid": "jDa0PE8k-5o",
    "date": "2026-11-30T21:30:49+00:00",
    "fetched": true,
-   "id": "f1797324315723_1",
-   "fresh": true
+   "id": "f1797324315723_1"
   },
   {
    "type": "video",
@@ -124,8 +210,7 @@
    "vid": "5zKxTSua1Ag",
    "date": "2026-12-14T11:30:11+00:00",
    "fetched": true,
-   "id": "f1797324315723_2",
-   "fresh": true
+   "id": "f1797324315723_2"
   },
   {
    "type": "read",
@@ -136,8 +221,7 @@
    "url": "https://simonwillison.net/2026/Dec/14/refactoring-tables/",
    "date": "2026-12-14T23:52:55+00:00",
    "fetched": true,
-   "id": "f1797324315723_3",
-   "fresh": true
+   "id": "f1797324315723_3"
   },
   {
    "type": "read",
@@ -148,8 +232,7 @@
    "url": "https://simonwillison.net/2026/Dec/14/sarah-drasner/",
    "date": "2026-12-14T23:01:10+00:00",
    "fetched": true,
-   "id": "f1797324315723_4",
-   "fresh": true
+   "id": "f1797324315723_4"
   },
   {
    "type": "read",
@@ -160,8 +243,7 @@
    "url": "https://simonwillison.net/2026/Dec/14/sqlite-utils/",
    "date": "2026-12-14T22:41:58+00:00",
    "fetched": true,
-   "id": "f1797324315723_5",
-   "fresh": true
+   "id": "f1797324315723_5"
   },
   {
    "type": "read",
@@ -172,8 +254,7 @@
    "url": "https://huggingface.co/blog/ibm-research/programmatic-inference",
    "date": "Mon, 14 Dec 2026 21:49:44 GMT",
    "fetched": true,
-   "id": "f1797324315723_6",
-   "fresh": true
+   "id": "f1797324315723_6"
   },
   {
    "type": "read",
@@ -184,8 +265,7 @@
    "url": "https://www.quantamagazine.org/a-protein-folding-expert-would-like-a-word-with-mathematicians-20261214/",
    "date": "Mon, 14 Dec 2026 14:50:19 +0000",
    "fetched": true,
-   "id": "f1797324315723_7",
-   "fresh": true
+   "id": "f1797324315723_7"
   },
   {
    "type": "video",
@@ -1852,87 +1932,6 @@
    "date": "2026-12-02T09:36:15+00:00",
    "fetched": true,
    "id": "f1796235525733_0"
-  },
-  {
-   "type": "read",
-   "topic": "ai",
-   "title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
-   "body": "New post from Hugging Face",
-   "source": "Hugging Face",
-   "url": "https://huggingface.co/blog/allenai/molmoweb2",
-   "date": "Wed, 02 Dec 2026 15:59:23 GMT",
-   "fetched": true,
-   "id": "f1796235525733_1"
-  },
-  {
-   "type": "read",
-   "topic": "ai",
-   "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
-   "body": "New post from Hugging Face",
-   "source": "Hugging Face",
-   "url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
-   "date": "Wed, 02 Dec 2026 15:06:47 GMT",
-   "fetched": true,
-   "id": "f1796235525733_2"
-  },
-  {
-   "type": "read",
-   "topic": "science",
-   "title": "With a Counterexample, Mathematicians Show That It’s an Unfair World",
-   "body": "A widely studied benchmark of fairness and envy cannot always be achieved, mathematicians now know.",
-   "source": "Quanta Magazine",
-   "url": "https://www.quantamagazine.org/with-a-counterexample-mathematicians-show-that-its-an-unfair-world-20261202/",
-   "date": "Wed, 02 Dec 2026 14:55:39 +0000",
-   "fetched": true,
-   "id": "f1796235525733_3"
-  },
-  {
-   "type": "video",
-   "topic": "ai",
-   "title": "Full video now on YouTube!",
-   "body": "New from Welch Labs",
-   "source": "Welch Labs",
-   "url": "https://www.youtube.com/watch?v=NPO_BfKtaKs",
-   "vid": "NPO_BfKtaKs",
-   "date": "2026-12-01T17:48:25+00:00",
-   "fetched": true,
-   "id": "f1796202490111_0"
-  },
-  {
-   "type": "video",
-   "topic": "ai",
-   "title": "Is Bank Encryption Broken? - Computerphile",
-   "body": "The latest revelation from the AI labs suggested there's a way to break lattice encryption, but as Mike explains, it's very much an academic problem!",
-   "source": "Computerphile",
-   "url": "https://www.youtube.com/watch?v=1rQEGKjcVEM",
-   "vid": "1rQEGKjcVEM",
-   "date": "2026-12-01T16:37:34+00:00",
-   "fetched": true,
-   "id": "f1796202490111_1"
-  },
-  {
-   "type": "video",
-   "topic": "science",
-   "title": "Why do astronauts on the International Space Station float?",
-   "body": "It's not because there's no gravity....",
-   "source": "Veritasium",
-   "url": "https://www.youtube.com/watch?v=EAuscabJPAk",
-   "vid": "EAuscabJPAk",
-   "date": "2026-12-01T14:00:19+00:00",
-   "fetched": true,
-   "id": "f1796202490111_2"
-  },
-  {
-   "type": "video",
-   "topic": "science",
-   "title": "Something Is Very Wrong Inside Neptune",
-   "body": "Keep them all, or share them with the stars in your life.",
-   "source": "Kurzgesagt",
-   "url": "https://www.youtube.com/watch?v=or7HNFrK3Lg",
-   "vid": "or7HNFrK3Lg",
-   "date": "2026-12-01T15:11:25+00:00",
-   "fetched": true,
-   "id": "f1796202490111_3"
   },
   {
    "type": "video",
