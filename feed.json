@@ -1,6 +1,6 @@
 {
  "name": "GibberFeed",
- "updated": "2026-12-14",
+ "updated": "2026-12-15",
  "sources": {
   "youtube": [
    {
@@ -90,6 +90,105 @@
  "cards": [
   {
    "type": "video",
+   "topic": "physics",
+   "title": "Why Can't a Free Electron Absorb a Photon in Empty Space?",
+   "body": "Why can't a free electron absorb a photon?",
+   "source": "Sleep On Physics",
+   "url": "https://www.youtube.com/watch?v=23VpK4FWr6k",
+   "vid": "23VpK4FWr6k",
+   "date": "2026-12-14T22:00:11+00:00",
+   "fetched": true,
+   "id": "f1797324315723_0",
+   "fresh": true
+  },
+  {
+   "type": "video",
+   "topic": "ai",
+   "title": "The three fruits puzzle",
+   "body": "Artwork by Claire Vermillion, animations by Aaron Gostein",
+   "source": "3Blue1Brown",
+   "url": "https://www.youtube.com/watch?v=jDa0PE8k-5o",
+   "vid": "jDa0PE8k-5o",
+   "date": "2026-11-30T21:30:49+00:00",
+   "fetched": true,
+   "id": "f1797324315723_1",
+   "fresh": true
+  },
+  {
+   "type": "video",
+   "topic": "ai",
+   "title": "Memory Safe Languages are NOT a Silver Bullet - Computerphile",
+   "body": "Computerphile is supported by Jane Street.",
+   "source": "Computerphile",
+   "url": "https://www.youtube.com/watch?v=5zKxTSua1Ag",
+   "vid": "5zKxTSua1Ag",
+   "date": "2026-12-14T11:30:11+00:00",
+   "fetched": true,
+   "id": "f1797324315723_2",
+   "fresh": true
+  },
+  {
+   "type": "read",
+   "topic": "ai",
+   "title": "Refactoring tables in Datasette with \"extract columns\" (Datasette Advent Day 14)",
+   "body": "Refactoring tables in Datasette with \"extract columns\" (Datasette Advent Day 14) Today's demo is a feature that I just landed but have not yet released in an alpha - \"extract columns\" ( PR here ), which adds a UI to…",
+   "source": "Simon Willison",
+   "url": "https://simonwillison.net/2026/Dec/14/refactoring-tables/",
+   "date": "2026-12-14T23:52:55+00:00",
+   "fetched": true,
+   "id": "f1797324315723_3",
+   "fresh": true
+  },
+  {
+   "type": "read",
+   "topic": "ai",
+   "title": "Quoting Sarah Drasner",
+   "body": "AI has changed things : it absorbs a lot of the toolchain and FFI/binding friction that kept teams away from targeting WASM, while creating a massive new need for fast, portable sandboxes.",
+   "source": "Simon Willison",
+   "url": "https://simonwillison.net/2026/Dec/14/sarah-drasner/",
+   "date": "2026-12-14T23:01:10+00:00",
+   "fetched": true,
+   "id": "f1797324315723_4",
+   "fresh": true
+  },
+  {
+   "type": "read",
+   "topic": "ai",
+   "title": "sqlite-utils 4.4",
+   "body": "Release: sqlite-utils 4.4 table.transform() and table.extract() now accept a before_swap= callback.",
+   "source": "Simon Willison",
+   "url": "https://simonwillison.net/2026/Dec/14/sqlite-utils/",
+   "date": "2026-12-14T22:41:58+00:00",
+   "fetched": true,
+   "id": "f1797324315723_5",
+   "fresh": true
+  },
+  {
+   "type": "read",
+   "topic": "ai",
+   "title": "Programmatic Inference: Compiling Requests into Self-Verifying Programs",
+   "body": "New post from Hugging Face",
+   "source": "Hugging Face",
+   "url": "https://huggingface.co/blog/ibm-research/programmatic-inference",
+   "date": "Mon, 14 Dec 2026 21:49:44 GMT",
+   "fetched": true,
+   "id": "f1797324315723_6",
+   "fresh": true
+  },
+  {
+   "type": "read",
+   "topic": "science",
+   "title": "A Protein-Folding Expert Would Like a Word With Mathematicians",
+   "body": "Mohammed AlQuraishi lived through the AI apocalypse in structural biology.",
+   "source": "Quanta Magazine",
+   "url": "https://www.quantamagazine.org/a-protein-folding-expert-would-like-a-word-with-mathematicians-20261214/",
+   "date": "Mon, 14 Dec 2026 14:50:19 +0000",
+   "fetched": true,
+   "id": "f1797324315723_7",
+   "fresh": true
+  },
+  {
+   "type": "video",
    "topic": "ai",
    "title": "Language models predict the next token, but what should world models predict?",
    "body": "New from Welch Labs",
@@ -98,8 +197,7 @@
    "vid": "Gc5hsS4idP8",
    "date": "2026-11-30T22:33:41+00:00",
    "fetched": true,
-   "id": "f1797245503915_0",
-   "fresh": true
+   "id": "f1797245503915_0"
   },
   {
    "type": "video",
@@ -111,8 +209,7 @@
    "vid": "pcAHBLaR3jY",
    "date": "2026-12-14T08:23:10+00:00",
    "fetched": true,
-   "id": "f1797245503915_1",
-   "fresh": true
+   "id": "f1797245503915_1"
   },
   {
    "type": "video",
@@ -124,8 +221,7 @@
    "vid": "O5X5d0LY-ko",
    "date": "2026-11-30T20:15:13+00:00",
    "fetched": true,
-   "id": "f1797245503915_2",
-   "fresh": true
+   "id": "f1797245503915_2"
   },
   {
    "type": "video",
@@ -1837,95 +1933,6 @@
    "date": "2026-12-01T15:11:25+00:00",
    "fetched": true,
    "id": "f1796202490111_3"
-  },
-  {
-   "type": "video",
-   "topic": "physics",
-   "title": "String Harmonics are WEIRD",
-   "body": "In a previous video we saw that guitar strings move in a triangular motion, not a wavy motion - so with this in mind, how does playing a harmonic work?",
-   "source": "minutephysics",
-   "url": "https://www.youtube.com/watch?v=UBs88us0kyY",
-   "vid": "UBs88us0kyY",
-   "date": "2026-12-01T17:00:04+00:00",
-   "fetched": true,
-   "id": "f1796202490111_4"
-  },
-  {
-   "type": "read",
-   "topic": "ai",
-   "title": "Large CSV imports in Datasette (Datasette Advent Day 1)",
-   "body": "Large CSV imports in Datasette (Datasette Advent Day 1) My open source project Datasette has accumulated a lot of new features this year that I haven't done a great job in explaining.",
-   "source": "Simon Willison",
-   "url": "https://simonwillison.net/2026/Dec/1/large-csv-imports-in-datasette-datasette-advent-day-1/",
-   "date": "2026-12-01T23:59:01+00:00",
-   "fetched": true,
-   "id": "f1796202490111_5"
-  },
-  {
-   "type": "read",
-   "topic": "ai",
-   "title": "datasette 1.0a46",
-   "body": "Release: datasette 1.0a46 The big new feature in this alpha is large CSV imports, which I demonstrate in the first video in a new advent calendar series that I'm planning on running up to Christmas.",
-   "source": "Simon Willison",
-   "url": "https://simonwillison.net/2026/Dec/1/datasette-2/",
-   "date": "2026-12-01T23:08:10+00:00",
-   "fetched": true,
-   "id": "f1796202490111_6"
-  },
-  {
-   "type": "read",
-   "topic": "ai",
-   "title": "ty 1.0",
-   "body": "ty 1.0 Astral's fast type checker for Python has hit 1.0, and they now \"recommend it for production use\".",
-   "source": "Simon Willison",
-   "url": "https://simonwillison.net/2026/Dec/1/ty/",
-   "date": "2026-12-01T21:53:09+00:00",
-   "fetched": true,
-   "id": "f1796202490111_7"
-  },
-  {
-   "type": "read",
-   "topic": "ai",
-   "title": "AT Protocol: The Spaces Public Beta is Now Live",
-   "body": "AT Protocol: The Spaces Public Beta is Now Live Huge new feature for AT Protocol, the open protocol standard and network used by Bluesky.",
-   "source": "Simon Willison",
-   "url": "https://simonwillison.net/2026/Dec/1/at-protocol-spaces/",
-   "date": "2026-12-01T20:48:54+00:00",
-   "fetched": true,
-   "id": "f1796202490111_8"
-  },
-  {
-   "type": "read",
-   "topic": "ai",
-   "title": "Quoting Josh Dunsterville",
-   "body": "Grok Build (previously Cursor, not to be confused with the previous Grok Build, now the Grok Build terminal) by SpaceXSI (previously SpaceXAI, previously xAI, aka XAI Corp, owner of X (previously Twitter) by X Corp) by…",
-   "source": "Simon Willison",
-   "url": "https://simonwillison.net/2026/Dec/1/josh-dunsterville/",
-   "date": "2026-12-01T16:10:18+00:00",
-   "fetched": true,
-   "id": "f1796202490111_9"
-  },
-  {
-   "type": "read",
-   "topic": "ai",
-   "title": "datasette 1.0a45",
-   "body": "Release: datasette 1.0a45 This alpha introduces a major new feature: many-to-many relationship display and editing across both tables and row pages.",
-   "source": "Simon Willison",
-   "url": "https://simonwillison.net/2026/Dec/1/datasette/",
-   "date": "2026-12-01T00:04:32+00:00",
-   "fetched": true,
-   "id": "f1796202490111_10"
-  },
-  {
-   "type": "read",
-   "topic": "ai",
-   "title": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
-   "body": "New post from Hugging Face",
-   "source": "Hugging Face",
-   "url": "https://huggingface.co/blog/allenai/dr-tulu2",
-   "date": "Tue, 01 Dec 2026 15:56:55 GMT",
-   "fetched": true,
-   "id": "f1796202490111_11"
   },
   {
    "type": "video",
