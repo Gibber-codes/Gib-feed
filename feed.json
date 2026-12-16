@@ -1,6 +1,6 @@
 {
  "name": "GibberFeed",
- "updated": "2026-12-15",
+ "updated": "2026-12-16",
  "sources": {
   "youtube": [
    {
@@ -90,6 +90,155 @@
  "cards": [
   {
    "type": "video",
+   "topic": "physics",
+   "title": "Why Does the Universe Look So Similar in Places That Could Never Communicate?",
+   "body": "Why does the universe look almost exactly the same in places that could never have been in contact?",
+   "source": "Sleep On Physics",
+   "url": "https://www.youtube.com/watch?v=uUjMrcSPvJ4",
+   "vid": "uUjMrcSPvJ4",
+   "date": "2026-12-15T22:00:13+00:00",
+   "fetched": true,
+   "id": "f1797397497045_0",
+   "fresh": true
+  },
+  {
+   "type": "video",
+   "topic": "ai",
+   "title": "Full video now on YouTube!",
+   "body": "New from Welch Labs",
+   "source": "Welch Labs",
+   "url": "https://www.youtube.com/watch?v=NPO_BfKtaKs",
+   "vid": "NPO_BfKtaKs",
+   "date": "2026-12-01T17:48:25+00:00",
+   "fetched": true,
+   "id": "f1797397497045_1",
+   "fresh": true
+  },
+  {
+   "type": "video",
+   "topic": "space",
+   "title": "We Should Have Found Aliens By Now. Where Are They?",
+   "body": "It's a great question without a simple answer, so we examine the Fermi paradox through the lens of cosmic history and the evolution of life on Earth.",
+   "source": "PBS Space Time",
+   "url": "https://www.youtube.com/watch?v=knQgrKNcYYQ",
+   "vid": "knQgrKNcYYQ",
+   "date": "2026-12-15T20:45:10+00:00",
+   "fetched": true,
+   "id": "f1797397497045_2",
+   "fresh": true
+  },
+  {
+   "type": "video",
+   "topic": "science",
+   "title": "Why do astronauts on the International Space Station float?",
+   "body": "It's not because there's no gravity....",
+   "source": "Veritasium",
+   "url": "https://www.youtube.com/watch?v=EAuscabJPAk",
+   "vid": "EAuscabJPAk",
+   "date": "2026-12-01T14:00:19+00:00",
+   "fetched": true,
+   "id": "f1797397497045_3",
+   "fresh": true
+  },
+  {
+   "type": "video",
+   "topic": "science",
+   "title": "Something Is Very Wrong Inside Neptune",
+   "body": "Keep them all, or share them with the stars in your life.",
+   "source": "Kurzgesagt",
+   "url": "https://www.youtube.com/watch?v=or7HNFrK3Lg",
+   "vid": "or7HNFrK3Lg",
+   "date": "2026-12-01T15:11:25+00:00",
+   "fetched": true,
+   "id": "f1797397497045_4",
+   "fresh": true
+  },
+  {
+   "type": "read",
+   "topic": "ai",
+   "title": "Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15)",
+   "body": "Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15) Fly.io released Sprites 2.0 today - the upgraded version of their Sprites sandboxing product, which I first wrote about back…",
+   "source": "Simon Willison",
+   "url": "https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/",
+   "date": "2026-12-15T23:54:07+00:00",
+   "fetched": true,
+   "id": "f1797397497045_5",
+   "fresh": true
+  },
+  {
+   "type": "read",
+   "topic": "ai",
+   "title": "datasette-agent-sandbox-sprites 0.1a0",
+   "body": "Release: datasette-agent-sandbox-sprites 0.1a0 A new plugin for Datasette Agent that lets your agent sessions execute code in a sandbox powered by Fly's new Sprites 2.0 .",
+   "source": "Simon Willison",
+   "url": "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox-sprites/",
+   "date": "2026-12-15T22:58:14+00:00",
+   "fetched": true,
+   "id": "f1797397497045_6",
+   "fresh": true
+  },
+  {
+   "type": "read",
+   "topic": "ai",
+   "title": "datasette-agent-sandbox 0.1a0",
+   "body": "Release: datasette-agent-sandbox 0.1a0 An underlying abstraction that currently powers just datasette-agent-sandbox-sprites .",
+   "source": "Simon Willison",
+   "url": "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox/",
+   "date": "2026-12-15T22:50:58+00:00",
+   "fetched": true,
+   "id": "f1797397497045_7",
+   "fresh": true
+  },
+  {
+   "type": "read",
+   "topic": "ai",
+   "title": "datasette-secrets 0.3a1",
+   "body": "Release: datasette-secrets 0.3a1 This plugin allows you to manage secrets (API keys and suchlike) directly in the Datasette instance, storing them as encrypted values in your internal.db database.",
+   "source": "Simon Willison",
+   "url": "https://simonwillison.net/2026/Dec/15/datasette-secrets/",
+   "date": "2026-12-15T22:27:05+00:00",
+   "fetched": true,
+   "id": "f1797397497045_8",
+   "fresh": true
+  },
+  {
+   "type": "read",
+   "topic": "ai",
+   "title": "Ask HN: How do I stop getting dumber",
+   "body": "My comment on Ask HN: How do I stop getting dumber — Hacker News.",
+   "source": "Simon Willison",
+   "url": "https://simonwillison.net/2026/Dec/15/hn-50906511/",
+   "date": "2026-12-15T15:58:40+00:00",
+   "fetched": true,
+   "id": "f1797397497045_9",
+   "fresh": true
+  },
+  {
+   "type": "read",
+   "topic": "ai",
+   "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
+   "body": "New post from Hugging Face",
+   "source": "Hugging Face",
+   "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+   "date": "Tue, 15 Dec 2026 18:00:53 GMT",
+   "fetched": true,
+   "id": "f1797397497045_10",
+   "fresh": true
+  },
+  {
+   "type": "read",
+   "topic": "ai",
+   "title": "Introducing Diffusers.js: local image, video and music generation in your browser",
+   "body": "New post from Hugging Face",
+   "source": "Hugging Face",
+   "url": "https://huggingface.co/blog/diffusersjs",
+   "date": "Tue, 15 Dec 2026 00:00:00 GMT",
+   "fetched": true,
+   "id": "f1797397497045_11",
+   "fresh": true
+  },
+  {
+   "type": "video",
    "topic": "ai",
    "title": "OpenAI’s GPT 6.3 Astra Is Getting Harder To Control",
    "body": "GPT 6.3 Astra System Card:",
@@ -98,8 +247,7 @@
    "vid": "OvlxQGTuwow",
    "date": "2026-12-15T12:39:27+00:00",
    "fetched": true,
-   "id": "f1797353619184_0",
-   "fresh": true
+   "id": "f1797353619184_0"
   },
   {
    "type": "video",
@@ -111,8 +259,7 @@
    "vid": "QazQbr7aFWo",
    "date": "2026-12-15T14:00:07+00:00",
    "fetched": true,
-   "id": "f1797353619184_1",
-   "fresh": true
+   "id": "f1797353619184_1"
   },
   {
    "type": "video",
@@ -124,8 +271,7 @@
    "vid": "h_eoe--f5Jk",
    "date": "2026-12-15T15:00:07+00:00",
    "fetched": true,
-   "id": "f1797353619184_2",
-   "fresh": true
+   "id": "f1797353619184_2"
   },
   {
    "type": "video",
@@ -137,8 +283,7 @@
    "vid": "UBs88us0kyY",
    "date": "2026-12-01T17:00:04+00:00",
    "fetched": true,
-   "id": "f1797353619184_3",
-   "fresh": true
+   "id": "f1797353619184_3"
   },
   {
    "type": "read",
@@ -149,8 +294,7 @@
    "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
    "date": "Tue, 15 Dec 2026 15:47:52 GMT",
    "fetched": true,
-   "id": "f1797353619184_4",
-   "fresh": true
+   "id": "f1797353619184_4"
   },
   {
    "type": "read",
@@ -161,8 +305,7 @@
    "url": "https://huggingface.co/blog/ibm-research/rad-tfm",
    "date": "Tue, 15 Dec 2026 15:13:08 GMT",
    "fetched": true,
-   "id": "f1797353619184_5",
-   "fresh": true
+   "id": "f1797353619184_5"
   },
   {
    "type": "read",
@@ -173,8 +316,7 @@
    "url": "https://huggingface.co/blog/phonon-small",
    "date": "Tue, 15 Dec 2026 00:00:00 GMT",
    "fetched": true,
-   "id": "f1797353619184_6",
-   "fresh": true
+   "id": "f1797353619184_6"
   },
   {
    "type": "video",
@@ -1794,144 +1936,6 @@
    "date": "2026-12-03T14:38:22+00:00",
    "fetched": true,
    "id": "f1796335842830_0"
-  },
-  {
-   "type": "video",
-   "topic": "space",
-   "title": "Are There Undiscovered Elements?",
-   "body": "Are there undiscovered elements hiding beyond the edges of the periodic table?",
-   "source": "PBS Space Time",
-   "url": "https://www.youtube.com/watch?v=ZKFKSbmJk_I",
-   "vid": "ZKFKSbmJk_I",
-   "date": "2026-12-03T20:15:26+00:00",
-   "fetched": true,
-   "id": "f1796335842830_1"
-  },
-  {
-   "type": "video",
-   "topic": "science",
-   "title": "This AI Company Is Ripping Us Off",
-   "body": "Is AI Slop going to destroy kurzgesagt?",
-   "source": "Kurzgesagt",
-   "url": "https://www.youtube.com/watch?v=_Jm620Z6wyo",
-   "vid": "_Jm620Z6wyo",
-   "date": "2026-12-03T15:00:01+00:00",
-   "fetched": true,
-   "id": "f1796335842830_2"
-  },
-  {
-   "type": "read",
-   "topic": "ai",
-   "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
-   "body": "New post from Hugging Face",
-   "source": "Hugging Face",
-   "url": "https://huggingface.co/blog/allenai/molmo3",
-   "date": "Thu, 03 Dec 2026 15:55:32 GMT",
-   "fetched": true,
-   "id": "f1796335842830_3"
-  },
-  {
-   "type": "video",
-   "topic": "physics",
-   "title": "What Makes a Neutron Star Suddenly Spin Faster?",
-   "body": "On December 12, 2016, a radio telescope in Tasmania caught something astronomers had waited nearly fifty years to see: the Vela pulsar, one of the most precise natural clocks in the galaxy, suddenly spinning faster.",
-   "source": "Sleep On Physics",
-   "url": "https://www.youtube.com/watch?v=R1WSX7K3WVw",
-   "vid": "R1WSX7K3WVw",
-   "date": "2026-12-02T22:00:24+00:00",
-   "fetched": true,
-   "id": "f1796304873812_0"
-  },
-  {
-   "type": "video",
-   "topic": "ai",
-   "title": "Claude's Cryptography AI: Things Got Out of Control",
-   "body": "New from Two Minute Papers",
-   "source": "Two Minute Papers",
-   "url": "https://www.youtube.com/watch?v=rQktQuQajV0",
-   "vid": "rQktQuQajV0",
-   "date": "2026-12-03T09:52:34+00:00",
-   "fetched": true,
-   "id": "f1796304873812_1"
-  },
-  {
-   "type": "video",
-   "topic": "ai",
-   "title": "Can We Trust an AI Proof of the Riemann Hypothesis? - Computerphile",
-   "body": "With AI math proofs and discoveries never out of the news, we discuss what it actually means for an AI to spit out thousands of lines of Lean code.",
-   "source": "Computerphile",
-   "url": "https://www.youtube.com/watch?v=2xupbb_ULxg",
-   "vid": "2xupbb_ULxg",
-   "date": "2026-12-03T13:09:31+00:00",
-   "fetched": true,
-   "id": "f1796304873812_2"
-  },
-  {
-   "type": "read",
-   "topic": "ai",
-   "title": "Quoting Matthew Prince",
-   "body": "Yes, we were briefed on something.",
-   "source": "Simon Willison",
-   "url": "https://simonwillison.net/2026/Dec/3/matthew-prince/",
-   "date": "2026-12-03T05:06:41+00:00",
-   "fetched": true,
-   "id": "f1796304873812_3"
-  },
-  {
-   "type": "read",
-   "topic": "ai",
-   "title": "Datasette Charts: Datasette Advent Day 2",
-   "body": "Datasette Charts: Datasette Advent Day 2 Datasette Charts is a brand new plugin for Datasette, which suggests charts automatically based on the shape of your data.",
-   "source": "Simon Willison",
-   "url": "https://simonwillison.net/2026/Dec/2/datasette-charts/",
-   "date": "2026-12-02T23:59:03+00:00",
-   "fetched": true,
-   "id": "f1796304873812_4"
-  },
-  {
-   "type": "read",
-   "topic": "ai",
-   "title": "datasette 1.0a47",
-   "body": "Release: datasette 1.0a47 Several neat new features in today's Datasette alpha: Incoming many-to-one rows are now represented on the table page in the same way as many-to-many rows in Datasette 1.046 .",
-   "source": "Simon Willison",
-   "url": "https://simonwillison.net/2026/Dec/2/datasette/",
-   "date": "2026-12-02T20:09:05+00:00",
-   "fetched": true,
-   "id": "f1796304873812_5"
-  },
-  {
-   "type": "read",
-   "topic": "ai",
-   "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
-   "body": "New post from Hugging Face",
-   "source": "Hugging Face",
-   "url": "https://huggingface.co/blog/qvac/visionpsy2-blog",
-   "date": "Thu, 03 Dec 2026 05:01:31 GMT",
-   "fetched": true,
-   "id": "f1796304873812_6"
-  },
-  {
-   "type": "read",
-   "topic": "ai",
-   "title": "Voice Code Bench joins the Open ASR Leaderboard",
-   "body": "New post from Hugging Face",
-   "source": "Hugging Face",
-   "url": "https://huggingface.co/blog/voice-code-bench",
-   "date": "Wed, 02 Dec 2026 00:00:00 GMT",
-   "fetched": true,
-   "id": "f1796304873812_7"
-  },
-  {
-   "type": "video",
-   "topic": "ai",
-   "title": "DeepMind Just Showed Us What AI Was Made For",
-   "body": "New from Two Minute Papers",
-   "source": "Two Minute Papers",
-   "url": "https://www.youtube.com/watch?v=qDpU-JsDfz4",
-   "vid": "qDpU-JsDfz4",
-   "date": "2026-12-02T09:36:15+00:00",
-   "fetched": true,
-   "id": "f1796235525733_0"
   },
   {
    "type": "video",
