@@ -91,6 +91,43 @@
   {
    "type": "video",
    "topic": "ai",
+   "title": "The \"Heisen-bug\" Mystery - Computerphile",
+   "body": "Heisenbug is where debugging a piece of code affects the running of that code.",
+   "source": "Computerphile",
+   "url": "https://www.youtube.com/watch?v=n5QVWukzzMM",
+   "vid": "n5QVWukzzMM",
+   "date": "2026-12-17T13:00:19+00:00",
+   "fetched": true,
+   "id": "f1797527694788_0",
+   "fresh": true
+  },
+  {
+   "type": "read",
+   "topic": "ai",
+   "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
+   "body": "New post from Hugging Face",
+   "source": "Hugging Face",
+   "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
+   "date": "Thu, 17 Dec 2026 00:00:00 GMT",
+   "fetched": true,
+   "id": "f1797527694788_1",
+   "fresh": true
+  },
+  {
+   "type": "read",
+   "topic": "ai",
+   "title": "SmolSwarm: learning to collaborate through self-distillation",
+   "body": "New post from Hugging Face",
+   "source": "Hugging Face",
+   "url": "https://huggingface.co/blog/smolswarm",
+   "date": "Thu, 17 Dec 2026 00:00:00 GMT",
+   "fetched": true,
+   "id": "f1797527694788_2",
+   "fresh": true
+  },
+  {
+   "type": "video",
+   "topic": "ai",
    "title": "This solution defies* expectations",
    "body": "I meant \"makes clever use of\".",
    "source": "3Blue1Brown",
@@ -98,8 +135,7 @@
    "vid": "j2OwxOGwadU",
    "date": "2026-12-16T22:51:55+00:00",
    "fetched": true,
-   "id": "f1797477652375_0",
-   "fresh": true
+   "id": "f1797477652375_0"
   },
   {
    "type": "video",
@@ -111,8 +147,7 @@
    "vid": "sJYxWag2ca8",
    "date": "2026-12-04T18:19:25+00:00",
    "fetched": true,
-   "id": "f1797477652375_1",
-   "fresh": true
+   "id": "f1797477652375_1"
   },
   {
    "type": "video",
@@ -124,8 +159,7 @@
    "vid": "Cg6ROOBmBOk",
    "date": "2026-12-04T16:12:15+00:00",
    "fetched": true,
-   "id": "f1797477652375_2",
-   "fresh": true
+   "id": "f1797477652375_2"
   },
   {
    "type": "read",
@@ -136,8 +170,7 @@
    "url": "https://simonwillison.net/2026/Dec/16/datasette-enrichments/",
    "date": "2026-12-16T23:54:15+00:00",
    "fetched": true,
-   "id": "f1797477652375_3",
-   "fresh": true
+   "id": "f1797477652375_3"
   },
   {
    "type": "read",
@@ -148,8 +181,7 @@
    "url": "https://simonwillison.net/2026/Dec/16/xkcd-3338-internet-friends/",
    "date": "2026-12-16T22:17:40+00:00",
    "fetched": true,
-   "id": "f1797477652375_4",
-   "fresh": true
+   "id": "f1797477652375_4"
   },
   {
    "type": "read",
@@ -160,8 +192,7 @@
    "url": "https://simonwillison.net/2026/Dec/16/sighting-420517649/",
    "date": "2026-12-16T16:35:00+00:00",
    "fetched": true,
-   "id": "f1797477652375_5",
-   "fresh": true
+   "id": "f1797477652375_5"
   },
   {
    "type": "video",
@@ -1899,41 +1930,6 @@
    "date": "Fri, 12 Apr 2024 00:00:00 +0000",
    "fetched": true,
    "id": "f1796529792011_5"
-  },
-  {
-   "type": "video",
-   "topic": "ai",
-   "title": "Quantum Computer Bigger than the Observable Universe? - Computerphile",
-   "body": "Computerphile is supported by Jane Street.",
-   "source": "Computerphile",
-   "url": "https://www.youtube.com/watch?v=wD6PIkC2mBg",
-   "vid": "wD6PIkC2mBg",
-   "date": "2026-12-05T17:30:13+00:00",
-   "fetched": true,
-   "id": "f1796498540129_0"
-  },
-  {
-   "type": "video",
-   "topic": "science",
-   "title": "There Is a Secret World Beneath Your Feet!",
-   "body": "There is a whole secret world beneath your feet!",
-   "source": "Kurzgesagt",
-   "url": "https://www.youtube.com/watch?v=Lz9FwIaCNIE",
-   "vid": "Lz9FwIaCNIE",
-   "date": "2026-12-05T15:00:14+00:00",
-   "fetched": true,
-   "id": "f1796498540129_1"
-  },
-  {
-   "type": "read",
-   "topic": "ai",
-   "title": "Quoting Joint statement from OpenAI and Anthropic",
-   "body": "In recent months, while testing unreleased models, researchers at OpenAI and Anthropic separately found weaknesses in some of the cryptography that protects the internet.",
-   "source": "Simon Willison",
-   "url": "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/",
-   "date": "2026-12-05T18:13:53+00:00",
-   "fetched": true,
-   "id": "f1796498540129_2"
   },
   {
    "type": "video",
