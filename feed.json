@@ -1,6 +1,6 @@
 {
  "name": "GibberFeed",
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "sources": {
   "youtube": [
    {
@@ -91,6 +91,81 @@
   {
    "type": "video",
    "topic": "ai",
+   "title": "This solution defies* expectations",
+   "body": "I meant \"makes clever use of\".",
+   "source": "3Blue1Brown",
+   "url": "https://www.youtube.com/watch?v=j2OwxOGwadU",
+   "vid": "j2OwxOGwadU",
+   "date": "2026-12-16T22:51:55+00:00",
+   "fetched": true,
+   "id": "f1797477652375_0",
+   "fresh": true
+  },
+  {
+   "type": "video",
+   "topic": "ai",
+   "title": "Fei-Fei’s mom.",
+   "body": "Fei-Fei Li immigrated to the US from China in 1992, at the age of 15.",
+   "source": "Welch Labs",
+   "url": "https://www.youtube.com/watch?v=sJYxWag2ca8",
+   "vid": "sJYxWag2ca8",
+   "date": "2026-12-04T18:19:25+00:00",
+   "fetched": true,
+   "id": "f1797477652375_1",
+   "fresh": true
+  },
+  {
+   "type": "video",
+   "topic": "science",
+   "title": "This gemstone contains one of Earth's most dangerous minerals",
+   "body": "This gemstone looks safe…but it hides one of the most dangerous minerals on Earth.",
+   "source": "Veritasium",
+   "url": "https://www.youtube.com/watch?v=Cg6ROOBmBOk",
+   "vid": "Cg6ROOBmBOk",
+   "date": "2026-12-04T16:12:15+00:00",
+   "fetched": true,
+   "id": "f1797477652375_2",
+   "fresh": true
+  },
+  {
+   "type": "read",
+   "topic": "ai",
+   "title": "Datasette Enrichments (Datasette Advent Day 16)",
+   "body": "Datasette Enrichments (Datasette Advent Day 16) Datasette Enrichments provides a way to apply row-by-row transformations to a table, for things like Geocoding or extracting data using regular expressions.",
+   "source": "Simon Willison",
+   "url": "https://simonwillison.net/2026/Dec/16/datasette-enrichments/",
+   "date": "2026-12-16T23:54:15+00:00",
+   "fetched": true,
+   "id": "f1797477652375_3",
+   "fresh": true
+  },
+  {
+   "type": "read",
+   "topic": "ai",
+   "title": "xkcd 3338: Internet Friends",
+   "body": "xkcd 3338: Internet Friends Today's xkcd is beautiful, and worth spending some time with (it's a long one).",
+   "source": "Simon Willison",
+   "url": "https://simonwillison.net/2026/Dec/16/xkcd-3338-internet-friends/",
+   "date": "2026-12-16T22:17:40+00:00",
+   "fetched": true,
+   "id": "f1797477652375_4",
+   "fresh": true
+  },
+  {
+   "type": "read",
+   "topic": "ai",
+   "title": "California Brown Pelican",
+   "body": "California Brown Pelican, in Pillar Point Harbor, CA, US It's bad news that we still have these glorious pelicans on our local beaches at this time of year.",
+   "source": "Simon Willison",
+   "url": "https://simonwillison.net/2026/Dec/16/sighting-420517649/",
+   "date": "2026-12-16T16:35:00+00:00",
+   "fetched": true,
+   "id": "f1797477652375_5",
+   "fresh": true
+  },
+  {
+   "type": "video",
+   "topic": "ai",
    "title": "DeepSeek’s New AI: This Is Where It Gets Insane",
    "body": "New from Two Minute Papers",
    "source": "Two Minute Papers",
@@ -98,8 +173,7 @@
    "vid": "WsdgTvE8N4A",
    "date": "2026-12-16T10:26:22+00:00",
    "fetched": true,
-   "id": "f1797452435230_0",
-   "fresh": true
+   "id": "f1797452435230_0"
   },
   {
    "type": "video",
@@ -111,8 +185,7 @@
    "vid": "ePvpdsQUFqQ",
    "date": "2026-12-16T14:00:33+00:00",
    "fetched": true,
-   "id": "f1797452435230_1",
-   "fresh": true
+   "id": "f1797452435230_1"
   },
   {
    "type": "video",
@@ -124,8 +197,7 @@
    "vid": "1I5ty4lQl2c",
    "date": "2026-12-16T15:38:16+00:00",
    "fetched": true,
-   "id": "f1797452435230_2",
-   "fresh": true
+   "id": "f1797452435230_2"
   },
   {
    "type": "read",
@@ -136,8 +208,7 @@
    "url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
    "date": "Wed, 16 Dec 2026 12:20:44 GMT",
    "fetched": true,
-   "id": "f1797452435230_3",
-   "fresh": true
+   "id": "f1797452435230_3"
   },
   {
    "type": "read",
@@ -148,8 +219,7 @@
    "url": "https://huggingface.co/blog/tokenizers-v1-release",
    "date": "Wed, 16 Dec 2026 00:00:00 GMT",
    "fetched": true,
-   "id": "f1797452435230_4",
-   "fresh": true
+   "id": "f1797452435230_4"
   },
   {
    "type": "read",
@@ -160,8 +230,7 @@
    "url": "https://www.quantamagazine.org/these-asteroids-are-spinning-so-fast-they-should-self-destruct-why-dont-they-20261216/",
    "date": "Wed, 16 Dec 2026 14:55:43 +0000",
    "fetched": true,
-   "id": "f1797452435230_5",
-   "fresh": true
+   "id": "f1797452435230_5"
   },
   {
    "type": "video",
@@ -1865,73 +1934,6 @@
    "date": "2026-12-05T18:13:53+00:00",
    "fetched": true,
    "id": "f1796498540129_2"
-  },
-  {
-   "type": "read",
-   "topic": "ai",
-   "title": "Quoting Lawrence Lessig",
-   "body": "The point is that we live in a society where all sorts of important people constantly use others to do their writing and speaking and preparation for speaking.",
-   "source": "Simon Willison",
-   "url": "https://simonwillison.net/2026/Dec/5/lawrence-lessig/",
-   "date": "2026-12-05T06:14:18+00:00",
-   "fetched": true,
-   "id": "f1796498540129_3"
-  },
-  {
-   "type": "video",
-   "topic": "physics",
-   "title": "Why Can Physics Predict Radioactive Decay but Not Which Atom Goes Next?",
-   "body": "Two atoms of the same isotope sit side by side.",
-   "source": "Sleep On Physics",
-   "url": "https://www.youtube.com/watch?v=HvHZrd6X31s",
-   "vid": "HvHZrd6X31s",
-   "date": "2026-12-04T22:00:10+00:00",
-   "fetched": true,
-   "id": "f1796445021333_0"
-  },
-  {
-   "type": "read",
-   "topic": "ai",
-   "title": "Talk Python: Hello Python 3.15, now we can use 3.11",
-   "body": "Talk Python: Hello Python 3.15, now we can use 3.11 I'm the guest on the latest episode of the Talk Python podcast with Michael Kennedy.",
-   "source": "Simon Willison",
-   "url": "https://simonwillison.net/2026/Dec/4/talk-python/",
-   "date": "2026-12-04T23:54:46+00:00",
-   "fetched": true,
-   "id": "f1796445021333_1"
-  },
-  {
-   "type": "read",
-   "topic": "ai",
-   "title": "Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4)",
-   "body": "Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4) Datasette Lite at at lite.datasette.io runs the server-side Datasette Python web application entirely in the browser, thanks to WebAssembly and…",
-   "source": "Simon Willison",
-   "url": "https://simonwillison.net/2026/Dec/4/datasette-lite/",
-   "date": "2026-12-04T23:34:10+00:00",
-   "fetched": true,
-   "id": "f1796445021333_2"
-  },
-  {
-   "type": "read",
-   "topic": "science",
-   "title": "Novel Experiments Expand the Hunt for ‘Ultralight’ Dark Matter",
-   "body": "Scientists are inventing new ways to search for the missing mass of the universe.",
-   "source": "Quanta Magazine",
-   "url": "https://www.quantamagazine.org/novel-experiments-expand-the-hunt-for-ultralight-dark-matter-20261125/",
-   "date": "Wed, 25 Nov 2026 14:00:49 +0000",
-   "fetched": true,
-   "id": "f1796445021333_3"
-  },
-  {
-   "type": "read",
-   "topic": "science",
-   "title": "The Incredible, Elegant DNA Repair System Makes Gene Editing Work",
-   "body": "Genetic information is sturdy, but its physical structure is sensitive.",
-   "source": "Quanta Magazine",
-   "url": "https://www.quantamagazine.org/the-incredible-elegant-dna-repair-system-makes-gene-editing-work-20261123/",
-   "date": "Mon, 23 Nov 2026 15:27:11 +0000",
-   "fetched": true,
-   "id": "f1796445021333_4"
   },
   {
    "type": "video",
