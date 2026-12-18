@@ -90,6 +90,189 @@
  "cards": [
   {
    "type": "video",
+   "topic": "ai",
+   "title": "ROOT ACCESS IN SECONDS? 😱 - Computerphile",
+   "body": "Discovered by: Kyle Zeng, Eddy Tsalolikhin, and Juan Agustin Niccolini",
+   "source": "Computerphile",
+   "url": "https://www.youtube.com/watch?v=EHzi9AIwm7I",
+   "vid": "EHzi9AIwm7I",
+   "date": "2026-12-18T15:30:28+00:00",
+   "fetched": true,
+   "id": "f1797612603655_0",
+   "fresh": true
+  },
+  {
+   "type": "video",
+   "topic": "ai",
+   "title": "Root Access in One Second: Linux Dirty Wrap - Computerphile",
+   "body": "Can a simple Python script give an attacker full control over a Linux server?",
+   "source": "Computerphile",
+   "url": "https://www.youtube.com/watch?v=GjPUCgL7YdA",
+   "vid": "GjPUCgL7YdA",
+   "date": "2026-12-18T15:15:01+00:00",
+   "fetched": true,
+   "id": "f1797612603655_1",
+   "fresh": true
+  },
+  {
+   "type": "video",
+   "topic": "ai",
+   "title": "The \"Perfect Engineer\" Paradox - Computerphile",
+   "body": "Even with the best engineering, distributed systems can encounter problems.",
+   "source": "Computerphile",
+   "url": "https://www.youtube.com/watch?v=ktygDFEXmF0",
+   "vid": "ktygDFEXmF0",
+   "date": "2026-12-18T13:00:29+00:00",
+   "fetched": true,
+   "id": "f1797612603655_2",
+   "fresh": true
+  },
+  {
+   "type": "read",
+   "topic": "ai",
+   "title": "Generating Objects via Output",
+   "body": "Structured outputs with AI SDK.",
+   "source": "AI Hero",
+   "url": "https://www.aihero.dev/workshops/ai-sdk-v6-crash-course/generating-objects-via-output~dkm2k",
+   "date": "Tue, 09 Sep 2025 14:47:27 GMT",
+   "fetched": true,
+   "id": "f1797612603655_3",
+   "fresh": true
+  },
+  {
+   "type": "read",
+   "topic": "ai",
+   "title": "Quoting Hang Xu",
+   "body": "Unlike previous methods of building products from simple MVPs to big and complex products, Al design tools go broad and complex first, thus requiring the designer to actively scale it back down.",
+   "source": "Simon Willison",
+   "url": "https://simonwillison.net/2026/Dec/18/hang-xu/",
+   "date": "2026-12-18T08:03:51+00:00",
+   "fetched": true,
+   "id": "f1797612603655_4",
+   "fresh": true
+  },
+  {
+   "type": "read",
+   "topic": "ai",
+   "title": "llm-openai-via-codex 0.1a1",
+   "body": "Release: llm-openai-via-codex 0.1a1 I fixed this plugin for compatibility with the latest LLM releases.",
+   "source": "Simon Willison",
+   "url": "https://simonwillison.net/2026/Dec/18/llm-openai-via-codex/",
+   "date": "2026-12-18T07:10:13+00:00",
+   "fetched": true,
+   "id": "f1797612603655_5",
+   "fresh": true
+  },
+  {
+   "type": "read",
+   "topic": "ai",
+   "title": "Harness Engineering for Self-Improvement",
+   "body": "The concept of recursive self-improvement (RSI) dates back to I.",
+   "source": "Lil'Log",
+   "url": "https://lilianweng.github.io/posts/2026-07-04-harness/",
+   "date": "Sat, 04 Jul 2026 00:00:00 +0000",
+   "fetched": true,
+   "id": "f1797612603655_6",
+   "fresh": true
+  },
+  {
+   "type": "read",
+   "topic": "ai",
+   "title": "Scaling Laws, Carefully",
+   "body": "Scaling laws are one of the most critical empirical findings in deep learning.",
+   "source": "Lil'Log",
+   "url": "https://lilianweng.github.io/posts/2026-06-24-scaling-laws/",
+   "date": "Wed, 24 Jun 2026 00:00:00 +0000",
+   "fetched": true,
+   "id": "f1797612603655_7",
+   "fresh": true
+  },
+  {
+   "type": "read",
+   "topic": "ai",
+   "title": "Why We Think",
+   "body": "Special thanks to John Schulman for a lot of super valuable feedback and direct edits on this post.",
+   "source": "Lil'Log",
+   "url": "https://lilianweng.github.io/posts/2025-05-01-thinking/",
+   "date": "Thu, 01 May 2025 00:00:00 +0000",
+   "fetched": true,
+   "id": "f1797612603655_8",
+   "fresh": true
+  },
+  {
+   "type": "read",
+   "topic": "ai",
+   "title": "Reward Hacking in Reinforcement Learning",
+   "body": "Reward hacking occurs when a reinforcement learning (RL) agent exploits flaws or ambiguities in the reward function to achieve high rewards, without genuinely learning or completing the intended task.",
+   "source": "Lil'Log",
+   "url": "https://lilianweng.github.io/posts/2024-11-28-reward-hacking/",
+   "date": "Thu, 28 Nov 2024 00:00:00 +0000",
+   "fetched": true,
+   "id": "f1797612603655_9",
+   "fresh": true
+  },
+  {
+   "type": "read",
+   "topic": "ai",
+   "title": "Extrinsic Hallucinations in LLMs",
+   "body": "Hallucination in large language models usually refers to the model generating unfaithful, fabricated, inconsistent, or nonsensical content.",
+   "source": "Lil'Log",
+   "url": "https://lilianweng.github.io/posts/2024-07-07-hallucination/",
+   "date": "Sun, 07 Jul 2024 00:00:00 +0000",
+   "fetched": true,
+   "id": "f1797612603655_10",
+   "fresh": true
+  },
+  {
+   "type": "read",
+   "topic": "ai",
+   "title": "Diffusion Models for Video Generation",
+   "body": "Diffusion models have demonstrated strong results on image synthesis in past years.",
+   "source": "Lil'Log",
+   "url": "https://lilianweng.github.io/posts/2024-04-12-diffusion-video/",
+   "date": "Fri, 12 Apr 2024 00:00:00 +0000",
+   "fetched": true,
+   "id": "f1797612603655_11",
+   "fresh": true
+  },
+  {
+   "type": "read",
+   "topic": "ai",
+   "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+   "body": "New post from Hugging Face",
+   "source": "Hugging Face",
+   "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+   "date": "Fri, 18 Dec 2026 05:00:13 GMT",
+   "fetched": true,
+   "id": "f1797612603655_12",
+   "fresh": true
+  },
+  {
+   "type": "read",
+   "topic": "ai",
+   "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+   "body": "New post from Hugging Face",
+   "source": "Hugging Face",
+   "url": "https://huggingface.co/blog/qwen4-harness-adapters",
+   "date": "Fri, 18 Dec 2026 00:00:00 GMT",
+   "fetched": true,
+   "id": "f1797612603655_13",
+   "fresh": true
+  },
+  {
+   "type": "read",
+   "topic": "science",
+   "title": "Why Does Nature Rhyme?",
+   "body": "Equations from disparate parts of physics can closely resemble one another.",
+   "source": "Quanta Magazine",
+   "url": "https://www.quantamagazine.org/why-does-nature-rhyme-20261218/",
+   "date": "Fri, 18 Dec 2026 14:37:27 +0000",
+   "fetched": true,
+   "id": "f1797612603655_14",
+   "fresh": true
+  },
+  {
+   "type": "video",
    "topic": "physics",
    "title": "Why Do Quarks Have Fractional Charges While Electrons Have Whole Ones?",
    "body": "Inside every proton in your body sit three quarks, and not one of them carries a whole unit of electric charge.",
@@ -98,8 +281,7 @@
    "vid": "MaZdEL2CDM0",
    "date": "2026-12-17T22:00:23+00:00",
    "fetched": true,
-   "id": "f1797561057546_0",
-   "fresh": true
+   "id": "f1797561057546_0"
   },
   {
    "type": "video",
@@ -111,8 +293,7 @@
    "vid": "mY9lemOtqmU",
    "date": "2026-12-17T17:24:23+00:00",
    "fetched": true,
-   "id": "f1797561057546_1",
-   "fresh": true
+   "id": "f1797561057546_1"
   },
   {
    "type": "video",
@@ -124,8 +305,7 @@
    "vid": "1tyywaRhWck",
    "date": "2026-12-17T17:12:59+00:00",
    "fetched": true,
-   "id": "f1797561057546_2",
-   "fresh": true
+   "id": "f1797561057546_2"
   },
   {
    "type": "video",
@@ -137,8 +317,7 @@
    "vid": "Lz9FwIaCNIE",
    "date": "2026-12-05T15:00:14+00:00",
    "fetched": true,
-   "id": "f1797561057546_3",
-   "fresh": true
+   "id": "f1797561057546_3"
   },
   {
    "type": "read",
@@ -149,8 +328,7 @@
    "url": "https://simonwillison.net/2026/Dec/18/gilad-edelman/",
    "date": "2026-12-18T00:27:27+00:00",
    "fetched": true,
-   "id": "f1797561057546_4",
-   "fresh": true
+   "id": "f1797561057546_4"
   },
   {
    "type": "read",
@@ -161,8 +339,7 @@
    "url": "https://simonwillison.net/2026/Dec/17/fits-in-grand-canyon/",
    "date": "2026-12-17T22:32:19+00:00",
    "fetched": true,
-   "id": "f1797561057546_5",
-   "fresh": true
+   "id": "f1797561057546_5"
   },
   {
    "type": "read",
@@ -173,8 +350,7 @@
    "url": "https://simonwillison.net/2026/Dec/17/datasette-paper/",
    "date": "2026-12-17T21:14:21+00:00",
    "fetched": true,
-   "id": "f1797561057546_6",
-   "fresh": true
+   "id": "f1797561057546_6"
   },
   {
    "type": "read",
@@ -185,8 +361,7 @@
    "url": "https://simonwillison.net/2026/Dec/17/datasette-enrichments-re2/",
    "date": "2026-12-17T01:02:01+00:00",
    "fetched": true,
-   "id": "f1797561057546_7",
-   "fresh": true
+   "id": "f1797561057546_7"
   },
   {
    "type": "read",
@@ -197,8 +372,7 @@
    "url": "https://simonwillison.net/2026/Dec/17/re2-pyodide/",
    "date": "2026-12-17T00:42:42+00:00",
    "fetched": true,
-   "id": "f1797561057546_8",
-   "fresh": true
+   "id": "f1797561057546_8"
   },
   {
    "type": "read",
@@ -209,8 +383,7 @@
    "url": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
    "date": "Thu, 17 Dec 2026 22:51:03 GMT",
    "fetched": true,
-   "id": "f1797561057546_9",
-   "fresh": true
+   "id": "f1797561057546_9"
   },
   {
    "type": "read",
@@ -221,8 +394,7 @@
    "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
    "date": "Thu, 17 Dec 2026 19:24:18 GMT",
    "fetched": true,
-   "id": "f1797561057546_10",
-   "fresh": true
+   "id": "f1797561057546_10"
   },
   {
    "type": "read",
@@ -233,8 +405,7 @@
    "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
    "date": "Thu, 17 Dec 2026 17:52:43 GMT",
    "fetched": true,
-   "id": "f1797561057546_11",
-   "fresh": true
+   "id": "f1797561057546_11"
   },
   {
    "type": "video",
@@ -1771,176 +1942,6 @@
    "date": "Sat, 16 May 2026 00:00:00 GMT",
    "fetched": true,
    "id": "f1796717984155_5"
-  },
-  {
-   "type": "read",
-   "topic": "ai",
-   "title": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)",
-   "body": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7) I've expanded the scope of my advent calendar series to include other projects in the wider Datasette ecosystem,…",
-   "source": "Simon Willison",
-   "url": "https://simonwillison.net/2026/Dec/7/llm/",
-   "date": "2026-12-07T23:57:32+00:00",
-   "fetched": true,
-   "id": "f1796717984155_6"
-  },
-  {
-   "type": "read",
-   "topic": "ai",
-   "title": "datasette-llm 0.3a0",
-   "body": "Release: datasette-llm 0.3a0 Users with the new manage-llm-models permission can choose the default model for each purpose, and which models are allowed or blocked, at /-/llm .",
-   "source": "Simon Willison",
-   "url": "https://simonwillison.net/2026/Dec/7/datasette-llm-2/",
-   "date": "2026-12-07T07:03:41+00:00",
-   "fetched": true,
-   "id": "f1796717984155_7"
-  },
-  {
-   "type": "read",
-   "topic": "ai",
-   "title": "Post-quantum SSH on the Hub",
-   "body": "New post from Hugging Face",
-   "source": "Hugging Face",
-   "url": "https://huggingface.co/blog/ssh-post-quantum",
-   "date": "Tue, 08 Dec 2026 00:00:00 GMT",
-   "fetched": true,
-   "id": "f1796717984155_8"
-  },
-  {
-   "type": "video",
-   "topic": "physics",
-   "title": "Why Do Atomic Nuclei Have Magic Numbers?",
-   "body": "These are the magic numbers of nuclear physics, and they reveal a hidden order deep inside every atom.",
-   "source": "Sleep On Physics",
-   "url": "https://www.youtube.com/watch?v=G4COzZMAlxI",
-   "vid": "G4COzZMAlxI",
-   "date": "2026-12-07T22:00:27+00:00",
-   "fetched": true,
-   "id": "f1796690120275_0"
-  },
-  {
-   "type": "video",
-   "topic": "ai",
-   "title": "Why don’t models get stuck?",
-   "body": "New from Welch Labs",
-   "source": "Welch Labs",
-   "url": "https://www.youtube.com/watch?v=K0-9BvOUj1I",
-   "vid": "K0-9BvOUj1I",
-   "date": "2026-12-07T22:02:34+00:00",
-   "fetched": true,
-   "id": "f1796690120275_1"
-  },
-  {
-   "type": "video",
-   "topic": "science",
-   "title": "Stealth is so much weirder than I thought...",
-   "body": "Can you hide 20 tonnes of flying metal from radar?",
-   "source": "Veritasium",
-   "url": "https://www.youtube.com/watch?v=A_5xGnBny0k",
-   "vid": "A_5xGnBny0k",
-   "date": "2026-12-07T16:43:48+00:00",
-   "fetched": true,
-   "id": "f1796690120275_2"
-  },
-  {
-   "type": "video",
-   "topic": "science",
-   "title": "Could You Have Two Hearts?",
-   "body": "Could you have two hearts?",
-   "source": "Kurzgesagt",
-   "url": "https://www.youtube.com/watch?v=_ak28Nr7JAU",
-   "vid": "_ak28Nr7JAU",
-   "date": "2026-12-07T15:00:03+00:00",
-   "fetched": true,
-   "id": "f1796690120275_3"
-  },
-  {
-   "type": "read",
-   "topic": "ai",
-   "title": "Skills Newsletter",
-   "body": "A practical skill system for engineers who want to use AI without giving up their standards.",
-   "source": "AI Hero",
-   "url": "https://www.aihero.dev/skills/subscribe",
-   "date": "Sat, 16 May 2026 00:00:00 GMT",
-   "fetched": true,
-   "id": "f1796690120275_4"
-  },
-  {
-   "type": "read",
-   "topic": "ai",
-   "title": "AI Coding Crash Course",
-   "body": "Ship faster than ever before by taking control of your code, with software engineering fundamentals.",
-   "source": "AI Hero",
-   "url": "https://www.aihero.dev/workshops/ai-coding-crash-course",
-   "date": "Mon, 17 Aug 2026 21:46:41 GMT",
-   "fetched": true,
-   "id": "f1796690120275_5"
-  },
-  {
-   "type": "read",
-   "topic": "ai",
-   "title": "AI SDK v6 Crash Course",
-   "body": "Here's how *you* become an AI developer — fast",
-   "source": "AI Hero",
-   "url": "https://www.aihero.dev/workshops/ai-sdk-v6-crash-course",
-   "date": "Fri, 06 Nov 2026 04:07:32 GMT",
-   "fetched": true,
-   "id": "f1796690120275_6"
-  },
-  {
-   "type": "read",
-   "topic": "ai",
-   "title": "A web app for running live transcription through Cohere Transcribe 2",
-   "body": "Cohere released their new Transcribe 2 family of speech-to-text models this morning - two models, one full-sized and one \"nano\" variant, both under the Apache 2.0 license.",
-   "source": "Simon Willison",
-   "url": "https://simonwillison.net/2026/Dec/7/transcribe-2/",
-   "date": "2026-12-07T21:46:56+00:00",
-   "fetched": true,
-   "id": "f1796690120275_7"
-  },
-  {
-   "type": "read",
-   "topic": "ai",
-   "title": "LLM UI Smells & How to Avoid Them",
-   "body": "LLM UI Smells & How to Avoid Them Everyone is familiar with the tells of LLM-generated text - \"worth naming\", \"No X, no Y\", \"that's why X mattered\", etc .",
-   "source": "Simon Willison",
-   "url": "https://simonwillison.net/2026/Dec/7/llm-ui-smells/",
-   "date": "2026-12-07T05:33:18+00:00",
-   "fetched": true,
-   "id": "f1796690120275_8"
-  },
-  {
-   "type": "read",
-   "topic": "ai",
-   "title": "Harness Adapters for All, Now!",
-   "body": "New post from Hugging Face",
-   "source": "Hugging Face",
-   "url": "https://huggingface.co/blog/harness-adapters-for-all",
-   "date": "Mon, 07 Dec 2026 00:00:00 GMT",
-   "fetched": true,
-   "id": "f1796690120275_9"
-  },
-  {
-   "type": "read",
-   "topic": "science",
-   "title": "What Can We Learn From the Absurdity of Boltzmann Brains?",
-   "body": "Statistical mechanics suggests that we could be disembodied brains at the end of the universe.",
-   "source": "Quanta Magazine",
-   "url": "https://www.quantamagazine.org/what-can-we-learn-from-the-absurdity-of-boltzmann-brains-20261207/",
-   "date": "Mon, 07 Dec 2026 15:30:54 +0000",
-   "fetched": true,
-   "id": "f1796690120275_10"
-  },
-  {
-   "type": "video",
-   "topic": "physics",
-   "title": "How Can One Photon Become Two Entangled Photons?",
-   "body": "A single photon enters a crystal and comes out as two.",
-   "source": "Sleep On Physics",
-   "url": "https://www.youtube.com/watch?v=QK-At9XJ15A",
-   "vid": "QK-At9XJ15A",
-   "date": "2026-12-06T22:00:07+00:00",
-   "fetched": true,
-   "id": "f1796617285600_0"
   },
   {
    "type": "video",
