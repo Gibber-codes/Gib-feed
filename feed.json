@@ -1,6 +1,6 @@
 {
  "name": "GibberFeed",
- "updated": "2026-12-17",
+ "updated": "2026-12-18",
  "sources": {
   "youtube": [
    {
@@ -90,6 +90,154 @@
  "cards": [
   {
    "type": "video",
+   "topic": "physics",
+   "title": "Why Do Quarks Have Fractional Charges While Electrons Have Whole Ones?",
+   "body": "Inside every proton in your body sit three quarks, and not one of them carries a whole unit of electric charge.",
+   "source": "Sleep On Physics",
+   "url": "https://www.youtube.com/watch?v=MaZdEL2CDM0",
+   "vid": "MaZdEL2CDM0",
+   "date": "2026-12-17T22:00:23+00:00",
+   "fetched": true,
+   "id": "f1797561057546_0",
+   "fresh": true
+  },
+  {
+   "type": "video",
+   "topic": "ai",
+   "title": "The latest from our biology team",
+   "body": "Since we recorded our last episode, our biology team’s work with Claude has picked up pace.",
+   "source": "Anthropic",
+   "url": "https://www.youtube.com/watch?v=mY9lemOtqmU",
+   "vid": "mY9lemOtqmU",
+   "date": "2026-12-17T17:24:23+00:00",
+   "fetched": true,
+   "id": "f1797561057546_1",
+   "fresh": true
+  },
+  {
+   "type": "video",
+   "topic": "ai",
+   "title": "Introducing Claude Conjectures",
+   "body": "Our molecular biology team has worked with Claude to produce tens of thousands of candidate discoveries.",
+   "source": "Anthropic",
+   "url": "https://www.youtube.com/watch?v=1tyywaRhWck",
+   "vid": "1tyywaRhWck",
+   "date": "2026-12-17T17:12:59+00:00",
+   "fetched": true,
+   "id": "f1797561057546_2",
+   "fresh": true
+  },
+  {
+   "type": "video",
+   "topic": "science",
+   "title": "There Is a Secret World Beneath Your Feet!",
+   "body": "There is a whole secret world beneath your feet!",
+   "source": "Kurzgesagt",
+   "url": "https://www.youtube.com/watch?v=Lz9FwIaCNIE",
+   "vid": "Lz9FwIaCNIE",
+   "date": "2026-12-05T15:00:14+00:00",
+   "fetched": true,
+   "id": "f1797561057546_3",
+   "fresh": true
+  },
+  {
+   "type": "read",
+   "topic": "ai",
+   "title": "Quoting Gilad Edelman",
+   "body": "The victims, too, are readers, who trust the gatekeepers at journals and publishing houses to exhibit genuine literary taste.",
+   "source": "Simon Willison",
+   "url": "https://simonwillison.net/2026/Dec/18/gilad-edelman/",
+   "date": "2026-12-18T00:27:27+00:00",
+   "fetched": true,
+   "id": "f1797561057546_4",
+   "fresh": true
+  },
+  {
+   "type": "read",
+   "topic": "ai",
+   "title": "UK mountains in the Grand Canyon",
+   "body": "Tool: UK mountains in the Grand Canyon When I visited the Grand Canyon in Arizona a few years ago and looked down into the South Rim one of my first thoughts was to ponder if the Brecon Beacons in Wales - the largest…",
+   "source": "Simon Willison",
+   "url": "https://simonwillison.net/2026/Dec/17/fits-in-grand-canyon/",
+   "date": "2026-12-17T22:32:19+00:00",
+   "fetched": true,
+   "id": "f1797561057546_5",
+   "fresh": true
+  },
+  {
+   "type": "read",
+   "topic": "ai",
+   "title": "Datasette Paper, collaborative markdown documents inside of Datasette (Datasette Advent Day 17)",
+   "body": "Datasette Paper, collaborative markdown documents inside of Datasette (Datasette Advent Day 17) Today's Datasette Advent video is the first by a guest presenter: frequent collaborator Alex Garcia demonstrates his…",
+   "source": "Simon Willison",
+   "url": "https://simonwillison.net/2026/Dec/17/datasette-paper/",
+   "date": "2026-12-17T21:14:21+00:00",
+   "fetched": true,
+   "id": "f1797561057546_6",
+   "fresh": true
+  },
+  {
+   "type": "read",
+   "topic": "ai",
+   "title": "datasette-enrichments-re2 0.2a0",
+   "body": "Release: datasette-enrichments-re2 0.2a0 Enrichment plugin for running regular expression transformations against data stored in SQLite, using Google's re2 library.",
+   "source": "Simon Willison",
+   "url": "https://simonwillison.net/2026/Dec/17/datasette-enrichments-re2/",
+   "date": "2026-12-17T01:02:01+00:00",
+   "fetched": true,
+   "id": "f1797561057546_7",
+   "fresh": true
+  },
+  {
+   "type": "read",
+   "topic": "ai",
+   "title": "re2-pyodide v1.1.20261208",
+   "body": "Release: re2-pyodide v1.1.20261208 Google's re2 library provides a fast and safe regular expression implementation, designed to handle regular expressions from untrusted sources (user-provided expressions, for example)…",
+   "source": "Simon Willison",
+   "url": "https://simonwillison.net/2026/Dec/17/re2-pyodide/",
+   "date": "2026-12-17T00:42:42+00:00",
+   "fetched": true,
+   "id": "f1797561057546_8",
+   "fresh": true
+  },
+  {
+   "type": "read",
+   "topic": "ai",
+   "title": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
+   "body": "New post from Hugging Face",
+   "source": "Hugging Face",
+   "url": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
+   "date": "Thu, 17 Dec 2026 22:51:03 GMT",
+   "fetched": true,
+   "id": "f1797561057546_9",
+   "fresh": true
+  },
+  {
+   "type": "read",
+   "topic": "ai",
+   "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+   "body": "New post from Hugging Face",
+   "source": "Hugging Face",
+   "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
+   "date": "Thu, 17 Dec 2026 19:24:18 GMT",
+   "fetched": true,
+   "id": "f1797561057546_10",
+   "fresh": true
+  },
+  {
+   "type": "read",
+   "topic": "ai",
+   "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+   "body": "New post from Hugging Face",
+   "source": "Hugging Face",
+   "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+   "date": "Thu, 17 Dec 2026 17:52:43 GMT",
+   "fetched": true,
+   "id": "f1797561057546_11",
+   "fresh": true
+  },
+  {
+   "type": "video",
    "topic": "ai",
    "title": "The \"Heisen-bug\" Mystery - Computerphile",
    "body": "Heisenbug is where debugging a piece of code affects the running of that code.",
@@ -98,8 +246,7 @@
    "vid": "n5QVWukzzMM",
    "date": "2026-12-17T13:00:19+00:00",
    "fetched": true,
-   "id": "f1797527694788_0",
-   "fresh": true
+   "id": "f1797527694788_0"
   },
   {
    "type": "read",
@@ -110,8 +257,7 @@
    "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
    "date": "Thu, 17 Dec 2026 00:00:00 GMT",
    "fetched": true,
-   "id": "f1797527694788_1",
-   "fresh": true
+   "id": "f1797527694788_1"
   },
   {
    "type": "read",
@@ -122,8 +268,7 @@
    "url": "https://huggingface.co/blog/smolswarm",
    "date": "Thu, 17 Dec 2026 00:00:00 GMT",
    "fetched": true,
-   "id": "f1797527694788_2",
-   "fresh": true
+   "id": "f1797527694788_2"
   },
   {
    "type": "video",
@@ -1796,140 +1941,6 @@
    "date": "2026-12-06T22:00:07+00:00",
    "fetched": true,
    "id": "f1796617285600_0"
-  },
-  {
-   "type": "read",
-   "topic": "ai",
-   "title": "Generating Objects via Output",
-   "body": "Structured outputs with AI SDK.",
-   "source": "AI Hero",
-   "url": "https://www.aihero.dev/workshops/ai-sdk-v6-crash-course/generating-objects-via-output~dkm2k",
-   "date": "Tue, 09 Sep 2025 14:47:27 GMT",
-   "fetched": true,
-   "id": "f1796617285600_1"
-  },
-  {
-   "type": "read",
-   "topic": "ai",
-   "title": "Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6)",
-   "body": "Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6) Datasette Apps are HTML+JavaScript applications that live inside Datasette, running in a sandbox that allows them…",
-   "source": "Simon Willison",
-   "url": "https://simonwillison.net/2026/Dec/6/datasette-apps/",
-   "date": "2026-12-06T21:40:29+00:00",
-   "fetched": true,
-   "id": "f1796617285600_2"
-  },
-  {
-   "type": "video",
-   "topic": "ai",
-   "title": "The End of \"Set & Forget\" Security - Computerphile",
-   "body": "Computerphile is supported by Jane Street.",
-   "source": "Computerphile",
-   "url": "https://www.youtube.com/watch?v=7ho6vc1HCuE",
-   "vid": "7ho6vc1HCuE",
-   "date": "2026-12-06T13:00:30+00:00",
-   "fetched": true,
-   "id": "f1796584945947_0"
-  },
-  {
-   "type": "read",
-   "topic": "ai",
-   "title": "Harness Engineering for Self-Improvement",
-   "body": "The concept of recursive self-improvement (RSI) dates back to I.",
-   "source": "Lil'Log",
-   "url": "https://lilianweng.github.io/posts/2026-07-04-harness/",
-   "date": "Sat, 04 Jul 2026 00:00:00 +0000",
-   "fetched": true,
-   "id": "f1796584945947_1"
-  },
-  {
-   "type": "read",
-   "topic": "ai",
-   "title": "Scaling Laws, Carefully",
-   "body": "Scaling laws are one of the most critical empirical findings in deep learning.",
-   "source": "Lil'Log",
-   "url": "https://lilianweng.github.io/posts/2026-06-24-scaling-laws/",
-   "date": "Wed, 24 Jun 2026 00:00:00 +0000",
-   "fetched": true,
-   "id": "f1796584945947_2"
-  },
-  {
-   "type": "read",
-   "topic": "ai",
-   "title": "Why We Think",
-   "body": "Special thanks to John Schulman for a lot of super valuable feedback and direct edits on this post.",
-   "source": "Lil'Log",
-   "url": "https://lilianweng.github.io/posts/2025-05-01-thinking/",
-   "date": "Thu, 01 May 2025 00:00:00 +0000",
-   "fetched": true,
-   "id": "f1796584945947_3"
-  },
-  {
-   "type": "video",
-   "topic": "physics",
-   "title": "How Can a Lightning Bolt Produce X-Rays?",
-   "body": "Lightning is supposed to be light, heat and thunder.",
-   "source": "Sleep On Physics",
-   "url": "https://www.youtube.com/watch?v=BfFvh2aTOKI",
-   "vid": "BfFvh2aTOKI",
-   "date": "2026-12-05T22:00:22+00:00",
-   "fetched": true,
-   "id": "f1796529792011_0"
-  },
-  {
-   "type": "read",
-   "topic": "ai",
-   "title": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4)",
-   "body": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4) A video introduction to Datasette Agent , the AI assistant for Datasette that can help analyze and explore data held in a SQLite…",
-   "source": "Simon Willison",
-   "url": "https://simonwillison.net/2026/Dec/5/datasette-agent/",
-   "date": "2026-12-05T23:57:34+00:00",
-   "fetched": true,
-   "id": "f1796529792011_1"
-  },
-  {
-   "type": "read",
-   "topic": "ai",
-   "title": "datasette-llm 0.2a0",
-   "body": "Release: datasette-llm 0.2a0 Installing Datasette Agent always pulls in the datasette-llm dependency, which itself pulls in LLM .",
-   "source": "Simon Willison",
-   "url": "https://simonwillison.net/2026/Dec/5/datasette-llm/",
-   "date": "2026-12-05T23:12:52+00:00",
-   "fetched": true,
-   "id": "f1796529792011_2"
-  },
-  {
-   "type": "read",
-   "topic": "ai",
-   "title": "Reward Hacking in Reinforcement Learning",
-   "body": "Reward hacking occurs when a reinforcement learning (RL) agent exploits flaws or ambiguities in the reward function to achieve high rewards, without genuinely learning or completing the intended task.",
-   "source": "Lil'Log",
-   "url": "https://lilianweng.github.io/posts/2024-11-28-reward-hacking/",
-   "date": "Thu, 28 Nov 2024 00:00:00 +0000",
-   "fetched": true,
-   "id": "f1796529792011_3"
-  },
-  {
-   "type": "read",
-   "topic": "ai",
-   "title": "Extrinsic Hallucinations in LLMs",
-   "body": "Hallucination in large language models usually refers to the model generating unfaithful, fabricated, inconsistent, or nonsensical content.",
-   "source": "Lil'Log",
-   "url": "https://lilianweng.github.io/posts/2024-07-07-hallucination/",
-   "date": "Sun, 07 Jul 2024 00:00:00 +0000",
-   "fetched": true,
-   "id": "f1796529792011_4"
-  },
-  {
-   "type": "read",
-   "topic": "ai",
-   "title": "Diffusion Models for Video Generation",
-   "body": "Diffusion models have demonstrated strong results on image synthesis in past years.",
-   "source": "Lil'Log",
-   "url": "https://lilianweng.github.io/posts/2024-04-12-diffusion-video/",
-   "date": "Fri, 12 Apr 2024 00:00:00 +0000",
-   "fetched": true,
-   "id": "f1796529792011_5"
   },
   {
    "type": "video",
