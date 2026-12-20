@@ -89,6 +89,18 @@
  },
  "cards": [
   {
+   "type": "read",
+   "topic": "science",
+   "title": "AI Comes for Quantum Field Theory, Partially Solving Yang-Mills Millennium Problem",
+   "body": "A pair of dramatic breakthroughs have revived a dormant area of mathematical physics.",
+   "source": "Quanta Magazine",
+   "url": "https://www.quantamagazine.org/ai-comes-for-quantum-field-theory-partially-solving-yang-mills-millennium-problem-20261209/",
+   "date": "Wed, 09 Dec 2026 17:05:25 +0000",
+   "fetched": true,
+   "id": "f1797783179224_0",
+   "fresh": true
+  },
+  {
    "type": "video",
    "topic": "ai",
    "title": "This Free AI Just Made AI Subscriptions Look Ridiculous",
@@ -98,8 +110,7 @@
    "vid": "9cAkSBXcPUk",
    "date": "2026-12-08T14:23:44+00:00",
    "fetched": true,
-   "id": "f1797732006392_0",
-   "fresh": true
+   "id": "f1797732006392_0"
   },
   {
    "type": "read",
@@ -110,8 +121,7 @@
    "url": "https://simonwillison.net/2026/Dec/19/datasette-io/",
    "date": "2026-12-19T23:56:01+00:00",
    "fetched": true,
-   "id": "f1797732006392_1",
-   "fresh": true
+   "id": "f1797732006392_1"
   },
   {
    "type": "read",
@@ -122,8 +132,7 @@
    "url": "https://simonwillison.net/2026/Dec/19/maciej-ceglowski/",
    "date": "2026-12-19T21:53:24+00:00",
    "fetched": true,
-   "id": "f1797732006392_2",
-   "fresh": true
+   "id": "f1797732006392_2"
   },
   {
    "type": "video",
@@ -1918,17 +1927,6 @@
    "date": "Wed, 09 Dec 2026 19:14:53 GMT",
    "fetched": true,
    "id": "f1796866466982_14"
-  },
-  {
-   "type": "read",
-   "topic": "ai",
-   "title": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
-   "body": "New post from Hugging Face",
-   "source": "Hugging Face",
-   "url": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
-   "date": "Wed, 09 Dec 2026 17:04:49 GMT",
-   "fetched": true,
-   "id": "f1796866466982_15"
   },
   {
    "type": "video",
