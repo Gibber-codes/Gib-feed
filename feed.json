@@ -90,6 +90,68 @@
  "cards": [
   {
    "type": "video",
+   "topic": "ai",
+   "title": "Privilege Escalation - Computerphile",
+   "body": "Computerphile is supported by Jane Street.",
+   "source": "Computerphile",
+   "url": "https://www.youtube.com/watch?v=-ljVR0gZx0k",
+   "vid": "-ljVR0gZx0k",
+   "date": "2026-12-21T13:00:05+00:00",
+   "fetched": true,
+   "id": "f1797884330254_0",
+   "fresh": true
+  },
+  {
+   "type": "video",
+   "topic": "ai",
+   "title": "The Hardest Programming Job - Computerphile",
+   "body": "Systrems programming is difficult",
+   "source": "Computerphile",
+   "url": "https://www.youtube.com/watch?v=nB3VjDPEDlo",
+   "vid": "nB3VjDPEDlo",
+   "date": "2026-12-21T13:00:05+00:00",
+   "fetched": true,
+   "id": "f1797884330254_1",
+   "fresh": true
+  },
+  {
+   "type": "read",
+   "topic": "ai",
+   "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+   "body": "New post from Hugging Face",
+   "source": "Hugging Face",
+   "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+   "date": "Mon, 21 Dec 2026 18:12:39 GMT",
+   "fetched": true,
+   "id": "f1797884330254_2",
+   "fresh": true
+  },
+  {
+   "type": "read",
+   "topic": "ai",
+   "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+   "body": "New post from Hugging Face",
+   "source": "Hugging Face",
+   "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+   "date": "Mon, 21 Dec 2026 17:08:49 GMT",
+   "fetched": true,
+   "id": "f1797884330254_3",
+   "fresh": true
+  },
+  {
+   "type": "read",
+   "topic": "science",
+   "title": "Disproof of a Flagship Hypothesis Leaves Computer Scientists Reeling",
+   "body": "The result, which deals with a question closely related to the famous “P versus NP” problem, has upended core assumptions about how hard computational problems really are.",
+   "source": "Quanta Magazine",
+   "url": "https://www.quantamagazine.org/disproof-of-a-flagship-hypothesis-leaves-computer-scientists-reeling-20261221/",
+   "date": "Mon, 21 Dec 2026 16:25:56 +0000",
+   "fetched": true,
+   "id": "f1797884330254_4",
+   "fresh": true
+  },
+  {
+   "type": "video",
    "topic": "physics",
    "title": "If a Shadow Can Move Faster Than Light, What Exactly Is the Speed Limit?",
    "body": "Can a shadow really move faster than light?",
@@ -98,8 +160,7 @@
    "vid": "FI_UloCn1fs",
    "date": "2026-12-20T22:00:36+00:00",
    "fetched": true,
-   "id": "f1797819685770_0",
-   "fresh": true
+   "id": "f1797819685770_0"
   },
   {
    "type": "read",
@@ -110,8 +171,7 @@
    "url": "https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/",
    "date": "2026-12-20T22:50:17+00:00",
    "fetched": true,
-   "id": "f1797819685770_1",
-   "fresh": true
+   "id": "f1797819685770_1"
   },
   {
    "type": "read",
@@ -1871,64 +1931,6 @@
    "date": "2026-11-24T21:30:16+00:00",
    "fetched": true,
    "id": "f1796866466982_7"
-  },
-  {
-   "type": "video",
-   "topic": "space",
-   "title": "The Universe Should NOT Exist!",
-   "body": "The universe shouldn't exist.",
-   "source": "PBS Space Time",
-   "url": "https://www.youtube.com/watch?v=1zvKzVyP8XA",
-   "vid": "1zvKzVyP8XA",
-   "date": "2026-11-19T20:15:33+00:00",
-   "fetched": true,
-   "id": "f1796866466982_8"
-  },
-  {
-   "type": "video",
-   "topic": "space",
-   "title": "AI Is Breaking Math. Will It Solve Physics Next?",
-   "body": "(Promotions do not apply to Limited Editions and Shards)",
-   "source": "PBS Space Time",
-   "url": "https://www.youtube.com/watch?v=wCRzZ0ccP_0",
-   "vid": "wCRzZ0ccP_0",
-   "date": "2026-11-17T20:15:18+00:00",
-   "fetched": true,
-   "id": "f1796866466982_9"
-  },
-  {
-   "type": "video",
-   "topic": "science",
-   "title": "What produces most of the oxygen on Earth?",
-   "body": "One organism on Earth produces 20% percent of the total oxygen.",
-   "source": "Veritasium",
-   "url": "https://www.youtube.com/watch?v=2i-S2N7cENw",
-   "vid": "2i-S2N7cENw",
-   "date": "2026-12-09T14:38:37+00:00",
-   "fetched": true,
-   "id": "f1796866466982_10"
-  },
-  {
-   "type": "read",
-   "topic": "ai",
-   "title": "Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9)",
-   "body": "Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9) datasette-llama-server is a brand new plugin for Datasette that uses a llama-server subprocess (from llama.cpp ) to serve…",
-   "source": "Simon Willison",
-   "url": "https://simonwillison.net/2026/Dec/9/running-local-llms/",
-   "date": "2026-12-09T23:56:27+00:00",
-   "fetched": true,
-   "id": "f1796866466982_11"
-  },
-  {
-   "type": "read",
-   "topic": "ai",
-   "title": "datasette-llama-server-mac 1.1.1a0",
-   "body": "Release: datasette-llama-server-mac 1.1.1a0 A cheeky little plugin that bundles the latest complied macOS binary of llama-server from llama.cpp - I built this so I could include this uvx one-liner in my demo video and…",
-   "source": "Simon Willison",
-   "url": "https://simonwillison.net/2026/Dec/9/datasette-llama-server-mac/",
-   "date": "2026-12-09T22:58:54+00:00",
-   "fetched": true,
-   "id": "f1796866466982_12"
   },
   {
    "type": "video",
