@@ -1,6 +1,6 @@
 {
  "name": "GibberFeed",
- "updated": "2026-12-20",
+ "updated": "2026-12-21",
  "sources": {
   "youtube": [
    {
@@ -89,6 +89,31 @@
  },
  "cards": [
   {
+   "type": "video",
+   "topic": "physics",
+   "title": "If a Shadow Can Move Faster Than Light, What Exactly Is the Speed Limit?",
+   "body": "Can a shadow really move faster than light?",
+   "source": "Sleep On Physics",
+   "url": "https://www.youtube.com/watch?v=FI_UloCn1fs",
+   "vid": "FI_UloCn1fs",
+   "date": "2026-12-20T22:00:36+00:00",
+   "fetched": true,
+   "id": "f1797819685770_0",
+   "fresh": true
+  },
+  {
+   "type": "read",
+   "topic": "ai",
+   "title": "The Web Component (Datasette Advent Day 20)",
+   "body": "The Web Component (Datasette Advent Day 20) Datasette Lite runs Datasette entirely in your web browser using Pyodide and WebAssembly - see this previous video for more on how that works.",
+   "source": "Simon Willison",
+   "url": "https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/",
+   "date": "2026-12-20T22:50:17+00:00",
+   "fetched": true,
+   "id": "f1797819685770_1",
+   "fresh": true
+  },
+  {
    "type": "read",
    "topic": "science",
    "title": "AI Comes for Quantum Field Theory, Partially Solving Yang-Mills Millennium Problem",
@@ -97,8 +122,7 @@
    "url": "https://www.quantamagazine.org/ai-comes-for-quantum-field-theory-partially-solving-yang-mills-millennium-problem-20261209/",
    "date": "Wed, 09 Dec 2026 17:05:25 +0000",
    "fetched": true,
-   "id": "f1797783179224_0",
-   "fresh": true
+   "id": "f1797783179224_0"
   },
   {
    "type": "video",
@@ -1905,28 +1929,6 @@
    "date": "2026-12-09T22:58:54+00:00",
    "fetched": true,
    "id": "f1796866466982_12"
-  },
-  {
-   "type": "read",
-   "topic": "ai",
-   "title": "datasette-llama-server 0.1a0",
-   "body": "Release: datasette-llama-server 0.1a0 The llama-server binary from the llama.cpp project is a gem - it can serve any GGUF model from Hugging Face with an OpenAI-compatible API (both chat completion and responses…",
-   "source": "Simon Willison",
-   "url": "https://simonwillison.net/2026/Dec/9/datasette-llama-server/",
-   "date": "2026-12-09T22:49:53+00:00",
-   "fetched": true,
-   "id": "f1796866466982_13"
-  },
-  {
-   "type": "read",
-   "topic": "ai",
-   "title": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
-   "body": "New post from Hugging Face",
-   "source": "Hugging Face",
-   "url": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
-   "date": "Wed, 09 Dec 2026 19:14:53 GMT",
-   "fetched": true,
-   "id": "f1796866466982_14"
   },
   {
    "type": "video",
