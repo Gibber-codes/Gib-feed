@@ -90,6 +90,71 @@
  "cards": [
   {
    "type": "video",
+   "topic": "physics",
+   "title": "Why Does the Entire Universe Seem Built Around Number 137",
+   "body": "Why does the number 137 keep turning up at the heart of physics?",
+   "source": "Sleep On Physics",
+   "url": "https://www.youtube.com/watch?v=YCwmW0YfZik",
+   "vid": "YCwmW0YfZik",
+   "date": "2026-12-21T22:00:11+00:00",
+   "fetched": true,
+   "id": "f1797962453625_0",
+   "fresh": true
+  },
+  {
+   "type": "video",
+   "topic": "ai",
+   "title": "OpenAI's Million Dollar Proof Has One Thing Missing",
+   "body": "New from Two Minute Papers",
+   "source": "Two Minute Papers",
+   "url": "https://www.youtube.com/watch?v=DUvM458rSL4",
+   "vid": "DUvM458rSL4",
+   "date": "2026-12-22T17:09:08+00:00",
+   "fetched": true,
+   "id": "f1797962453625_1",
+   "fresh": true
+  },
+  {
+   "type": "video",
+   "topic": "ai",
+   "title": "Compare and Swap Operation - Computerphile",
+   "body": "Parking two cars in the same parking space?",
+   "source": "Computerphile",
+   "url": "https://www.youtube.com/watch?v=EDdq_dva6Mo",
+   "vid": "EDdq_dva6Mo",
+   "date": "2026-12-22T14:00:38+00:00",
+   "fetched": true,
+   "id": "f1797962453625_2",
+   "fresh": true
+  },
+  {
+   "type": "video",
+   "topic": "ai",
+   "title": "The Microsoft \"Whoopsie\" - Computerphile",
+   "body": "Distributed systems are hard to engineer.",
+   "source": "Computerphile",
+   "url": "https://www.youtube.com/watch?v=KnqFNr87ceo",
+   "vid": "KnqFNr87ceo",
+   "date": "2026-12-22T13:00:23+00:00",
+   "fetched": true,
+   "id": "f1797962453625_3",
+   "fresh": true
+  },
+  {
+   "type": "video",
+   "topic": "space",
+   "title": "The Universe Is Expanding Faster and Faster. But Something Doesn't Add Up.",
+   "body": "Use the code: pbsspace for 22% off this black friday!",
+   "source": "PBS Space Time",
+   "url": "https://www.youtube.com/watch?v=sQUILVdbo4Y",
+   "vid": "sQUILVdbo4Y",
+   "date": "2026-11-24T21:30:16+00:00",
+   "fetched": true,
+   "id": "f1797962453625_4",
+   "fresh": true
+  },
+  {
+   "type": "video",
    "topic": "science",
    "title": "What produces most of the oxygen on Earth?",
    "body": "One organism on Earth produces 20% percent of the total oxygen.",
@@ -98,8 +163,7 @@
    "vid": "2i-S2N7cENw",
    "date": "2026-12-09T14:38:37+00:00",
    "fetched": true,
-   "id": "f1797911927986_0",
-   "fresh": true
+   "id": "f1797911927986_0"
   },
   {
    "type": "read",
@@ -110,8 +174,7 @@
    "url": "https://simonwillison.net/2026/Dec/21/artificial-analysis/",
    "date": "2026-12-21T23:59:32+00:00",
    "fetched": true,
-   "id": "f1797911927986_1",
-   "fresh": true
+   "id": "f1797911927986_1"
   },
   {
    "type": "read",
@@ -122,8 +185,7 @@
    "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
    "date": "2026-12-21T23:47:39+00:00",
    "fetched": true,
-   "id": "f1797911927986_2",
-   "fresh": true
+   "id": "f1797911927986_2"
   },
   {
    "type": "read",
@@ -134,8 +196,7 @@
    "url": "https://simonwillison.net/2026/Dec/21/datasette-files/",
    "date": "2026-12-21T20:27:51+00:00",
    "fetched": true,
-   "id": "f1797911927986_3",
-   "fresh": true
+   "id": "f1797911927986_3"
   },
   {
    "type": "video",
@@ -1868,65 +1929,6 @@
    "date": "2026-12-10T01:39:20+00:00",
    "fetched": true,
    "id": "f1796901679436_5"
-  },
-  {
-   "type": "read",
-   "topic": "ai",
-   "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
-   "body": "New post from Hugging Face",
-   "source": "Hugging Face",
-   "url": "https://huggingface.co/blog/qvac/transcribepsy2",
-   "date": "Thu, 10 Dec 2026 09:18:08 GMT",
-   "fetched": true,
-   "id": "f1796901679436_6"
-  },
-  {
-   "type": "video",
-   "topic": "physics",
-   "title": "How Can Light Print Circuits Smaller Than Its Own Wavelength?",
-   "body": "How can light print circuits smaller than its own wavelength?",
-   "source": "Sleep On Physics",
-   "url": "https://www.youtube.com/watch?v=DnBocB10cUs",
-   "vid": "DnBocB10cUs",
-   "date": "2026-12-09T01:37:14+00:00",
-   "fetched": true,
-   "id": "f1796866466982_0"
-  },
-  {
-   "type": "video",
-   "topic": "ai",
-   "title": "The music of 3blue1brown",
-   "body": "Celebrating a 10 year collaboration",
-   "source": "3Blue1Brown",
-   "url": "https://www.youtube.com/watch?v=tJM1wvycAXg",
-   "vid": "tJM1wvycAXg",
-   "date": "2026-12-08T22:26:15+00:00",
-   "fetched": true,
-   "id": "f1796866466982_1"
-  },
-  {
-   "type": "video",
-   "topic": "ai",
-   "title": "This algorithm tried to kill me.",
-   "body": "New from Welch Labs",
-   "source": "Welch Labs",
-   "url": "https://www.youtube.com/watch?v=9ndg8uiTul0",
-   "vid": "9ndg8uiTul0",
-   "date": "2026-12-09T23:17:02+00:00",
-   "fetched": true,
-   "id": "f1796866466982_2"
-  },
-  {
-   "type": "video",
-   "topic": "ai",
-   "title": "The making of Anthropic",
-   "body": "Anthropic’s co-founders on why they started the company, what they’ve learned, and the work still ahead.",
-   "source": "Anthropic",
-   "url": "https://www.youtube.com/watch?v=sof3vW4mHTs",
-   "vid": "sof3vW4mHTs",
-   "date": "2026-11-19T21:03:23+00:00",
-   "fetched": true,
-   "id": "f1796866466982_3"
   },
   {
    "type": "video",
