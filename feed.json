@@ -90,6 +90,69 @@
  "cards": [
   {
    "type": "video",
+   "topic": "ai",
+   "title": "Let's reproduce GPT-2 (124M)",
+   "body": "We reproduce the GPT-2 (124M) from scratch.",
+   "source": "Andrej Karpathy",
+   "url": "https://www.youtube.com/watch?v=l8pRSuU81PU",
+   "vid": "l8pRSuU81PU",
+   "date": "2024-06-09T23:31:35+00:00",
+   "fetched": true,
+   "id": "f1798048618678_0",
+   "fresh": true
+  },
+  {
+   "type": "video",
+   "topic": "ai",
+   "title": "Let's build the GPT Tokenizer",
+   "body": "The Tokenizer is a necessary and pervasive component of Large Language Models (LLMs), where it translates between strings and tokens (text chunks).",
+   "source": "Andrej Karpathy",
+   "url": "https://www.youtube.com/watch?v=zduSFxRajkE",
+   "vid": "zduSFxRajkE",
+   "date": "2024-02-20T17:11:35+00:00",
+   "fetched": true,
+   "id": "f1798048618678_1",
+   "fresh": true
+  },
+  {
+   "type": "video",
+   "topic": "ai",
+   "title": "NVIDIA's AI Just Made Game Physics Insanely Fast",
+   "body": "New from Two Minute Papers",
+   "source": "Two Minute Papers",
+   "url": "https://www.youtube.com/watch?v=BsfkD3cw1fU",
+   "vid": "BsfkD3cw1fU",
+   "date": "2026-12-10T09:22:15+00:00",
+   "fetched": true,
+   "id": "f1798048618678_2",
+   "fresh": true
+  },
+  {
+   "type": "read",
+   "topic": "ai",
+   "title": "Quoting Boris Cherny",
+   "body": "When Claude Code launched in February 2025, Claude wrote a low single-digit percentage of the code merged at Anthropic.",
+   "source": "Simon Willison",
+   "url": "https://simonwillison.net/2026/Dec/23/boris-cherny/",
+   "date": "2026-12-23T10:29:47+00:00",
+   "fetched": true,
+   "id": "f1798048618678_3",
+   "fresh": true
+  },
+  {
+   "type": "read",
+   "topic": "science",
+   "title": "The Year Mathematics Changed Forever",
+   "body": "This year’s video recapping the biggest breakthroughs in mathematics had to race to keep up with a torrent of groundbreaking AI-powered proofs.",
+   "source": "Quanta Magazine",
+   "url": "https://www.quantamagazine.org/the-year-mathematics-changed-forever-20261223/",
+   "date": "Wed, 23 Dec 2026 15:18:59 +0000",
+   "fetched": true,
+   "id": "f1798048618678_4",
+   "fresh": true
+  },
+  {
+   "type": "video",
    "topic": "physics",
    "title": "How Did Scientists Catch the Rarest Nuclear Decay Ever Observed?",
    "body": "What if something happened so rarely that a single atom would almost certainly outlast the universe before it changed?",
@@ -98,8 +161,7 @@
    "vid": "Gq8peLMxqfc",
    "date": "2026-12-22T22:00:16+00:00",
    "fetched": true,
-   "id": "f1797996296896_0",
-   "fresh": true
+   "id": "f1797996296896_0"
   },
   {
    "type": "video",
@@ -111,8 +173,7 @@
    "vid": "tJM1wvycAXg",
    "date": "2026-12-08T22:26:15+00:00",
    "fetched": true,
-   "id": "f1797996296896_1",
-   "fresh": true
+   "id": "f1797996296896_1"
   },
   {
    "type": "video",
@@ -124,8 +185,7 @@
    "vid": "9ndg8uiTul0",
    "date": "2026-12-09T23:17:02+00:00",
    "fetched": true,
-   "id": "f1797996296896_2",
-   "fresh": true
+   "id": "f1797996296896_2"
   },
   {
    "type": "video",
@@ -137,8 +197,7 @@
    "vid": "lTlqnlOp7Zk",
    "date": "2026-12-22T20:45:08+00:00",
    "fetched": true,
-   "id": "f1797996296896_3",
-   "fresh": true
+   "id": "f1797996296896_3"
   },
   {
    "type": "read",
@@ -149,8 +208,7 @@
    "url": "https://simonwillison.net/2026/Dec/22/opentelemetry-traces/",
    "date": "2026-12-22T23:58:27+00:00",
    "fetched": true,
-   "id": "f1797996296896_4",
-   "fresh": true
+   "id": "f1797996296896_4"
   },
   {
    "type": "read",
@@ -161,8 +219,7 @@
    "url": "https://simonwillison.net/2026/Dec/22/datasette-export-database/",
    "date": "2026-12-22T23:57:20+00:00",
    "fetched": true,
-   "id": "f1797996296896_5",
-   "fresh": true
+   "id": "f1797996296896_5"
   },
   {
    "type": "read",
@@ -173,8 +230,7 @@
    "url": "https://simonwillison.net/2026/Dec/22/llm-anthropic/",
    "date": "2026-12-22T23:53:09+00:00",
    "fetched": true,
-   "id": "f1797996296896_6",
-   "fresh": true
+   "id": "f1797996296896_6"
   },
   {
    "type": "read",
@@ -185,8 +241,7 @@
    "url": "https://simonwillison.net/2026/Dec/22/asgi-gzip/",
    "date": "2026-12-22T23:49:26+00:00",
    "fetched": true,
-   "id": "f1797996296896_7",
-   "fresh": true
+   "id": "f1797996296896_7"
   },
   {
    "type": "video",
@@ -1877,61 +1932,6 @@
    "date": "2026-12-10T21:15:34+00:00",
    "fetched": true,
    "id": "f1796963390714_5"
-  },
-  {
-   "type": "read",
-   "topic": "ai",
-   "title": "sqlite-utils migrations, for repeatably applying schema changes to a SQLite database (Advent Day 10)",
-   "body": "sqlite-utils migrations, for repeatably applying schema changes to a SQLite database (Advent Day 10) I added database migrations to sqlite-utils in version 4 in July, then today I extended them to add CLI commands for…",
-   "source": "Simon Willison",
-   "url": "https://simonwillison.net/2026/Dec/10/sqlite-utils-migrations/",
-   "date": "2026-12-10T23:29:13+00:00",
-   "fetched": true,
-   "id": "f1796963390714_6"
-  },
-  {
-   "type": "read",
-   "topic": "ai",
-   "title": "sqlite-utils 4.3",
-   "body": "Release: sqlite-utils 4.3 As is increasingly the case this month, recording an advent calendar video about migrations in sqlite-utils inspired me to add a new feature: you can now create and update migration files using…",
-   "source": "Simon Willison",
-   "url": "https://simonwillison.net/2026/Dec/10/sqlite-utils/",
-   "date": "2026-12-10T23:17:18+00:00",
-   "fetched": true,
-   "id": "f1796963390714_7"
-  },
-  {
-   "type": "read",
-   "topic": "ai",
-   "title": "The Open Data Behind Nemotron Models",
-   "body": "New post from Hugging Face",
-   "source": "Hugging Face",
-   "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
-   "date": "Thu, 10 Dec 2026 19:15:09 GMT",
-   "fetched": true,
-   "id": "f1796963390714_8"
-  },
-  {
-   "type": "read",
-   "topic": "ai",
-   "title": "Training the next Olmo with Google Cloud TPUs",
-   "body": "New post from Hugging Face",
-   "source": "Hugging Face",
-   "url": "https://huggingface.co/blog/allenai/google-cloud-neurips",
-   "date": "Thu, 10 Dec 2026 15:05:52 GMT",
-   "fetched": true,
-   "id": "f1796963390714_9"
-  },
-  {
-   "type": "read",
-   "topic": "ai",
-   "title": "Phonon TTS now speaks 15 languages",
-   "body": "New post from Hugging Face",
-   "source": "Hugging Face",
-   "url": "https://huggingface.co/blog/phonon-15-languages",
-   "date": "Thu, 10 Dec 2026 00:00:00 GMT",
-   "fetched": true,
-   "id": "f1796963390714_10"
   },
   {
    "type": "video",
