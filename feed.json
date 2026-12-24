@@ -89,6 +89,58 @@
  },
  "cards": [
   {
+   "type": "video",
+   "topic": "physics",
+   "title": "How Did One Snowflake Change Physics Forever?",
+   "body": "Why does every snowflake have six sides?",
+   "source": "Sleep On Physics",
+   "url": "https://www.youtube.com/watch?v=yRLsXjtgBi8",
+   "vid": "yRLsXjtgBi8",
+   "date": "2026-12-23T22:00:16+00:00",
+   "fetched": true,
+   "id": "f1798134529628_0",
+   "fresh": true
+  },
+  {
+   "type": "video",
+   "topic": "ai",
+   "title": "The Year Mathematics Fell",
+   "body": "0:00 - Levent Alpöge sees a way forward",
+   "source": "Welch Labs",
+   "url": "https://www.youtube.com/watch?v=CPYJvyDx9QE",
+   "vid": "CPYJvyDx9QE",
+   "date": "2026-12-23T17:59:13+00:00",
+   "fetched": true,
+   "id": "f1798134529628_1",
+   "fresh": true
+  },
+  {
+   "type": "video",
+   "topic": "ai",
+   "title": "OpenAI's AI Took On A Million Dollar Math Problem",
+   "body": "New from Two Minute Papers",
+   "source": "Two Minute Papers",
+   "url": "https://www.youtube.com/watch?v=sv32lXG0BRQ",
+   "vid": "sv32lXG0BRQ",
+   "date": "2026-12-24T16:44:59+00:00",
+   "fetched": true,
+   "id": "f1798134529628_2",
+   "fresh": true
+  },
+  {
+   "type": "video",
+   "topic": "space",
+   "title": "This Atom Is About To Change Our Understanding of Physics",
+   "body": "Physicists have built the world’s first nuclear clocks, unlocking a new way to measure time with the potential for unprecedented accuracy and sensitivity.",
+   "source": "PBS Space Time",
+   "url": "https://www.youtube.com/watch?v=mkxTZFecvJU",
+   "vid": "mkxTZFecvJU",
+   "date": "2026-12-10T21:15:34+00:00",
+   "fetched": true,
+   "id": "f1798134529628_3",
+   "fresh": true
+  },
+  {
    "type": "read",
    "topic": "ai",
    "title": "Datasette Edit (Datasette Advent Day 23)",
@@ -97,8 +149,7 @@
    "url": "https://simonwillison.net/2026/Dec/23/datasette-edit/",
    "date": "2026-12-23T23:55:15+00:00",
    "fetched": true,
-   "id": "f1798082955597_0",
-   "fresh": true
+   "id": "f1798082955597_0"
   },
   {
    "type": "video",
@@ -1879,54 +1930,6 @@
    "date": "2026-12-10T19:22:53+00:00",
    "fetched": true,
    "id": "f1796963390714_0"
-  },
-  {
-   "type": "video",
-   "topic": "ai",
-   "title": "We've been asking: “What if AI solved the Riemann Hypothesis?”",
-   "body": "11:59 - Jared Duker Lichtman",
-   "source": "3Blue1Brown",
-   "url": "https://www.youtube.com/watch?v=zqzk43bSdDI",
-   "vid": "zqzk43bSdDI",
-   "date": "2026-11-22T02:02:12+00:00",
-   "fetched": true,
-   "id": "f1796963390714_1"
-  },
-  {
-   "type": "video",
-   "topic": "ai",
-   "title": "This algorithm changed how I think about compression | Compression is Intelligence, part 3",
-   "body": "Arithmetic codes and what they reflect about compression & intelligence",
-   "source": "3Blue1Brown",
-   "url": "https://www.youtube.com/watch?v=qbsb9DpdZ6s",
-   "vid": "qbsb9DpdZ6s",
-   "date": "2026-11-17T16:43:16+00:00",
-   "fetched": true,
-   "id": "f1796963390714_2"
-  },
-  {
-   "type": "video",
-   "topic": "ai",
-   "title": "Encoding the encyclopedia on a rod",
-   "body": "New from 3Blue1Brown",
-   "source": "3Blue1Brown",
-   "url": "https://www.youtube.com/watch?v=0IZcjWtWmDA",
-   "vid": "0IZcjWtWmDA",
-   "date": "2026-11-17T16:43:03+00:00",
-   "fetched": true,
-   "id": "f1796963390714_3"
-  },
-  {
-   "type": "video",
-   "topic": "ai",
-   "title": "Microsoft's ASP.net vulnerability: NemesIIS - Computerphile",
-   "body": "Is your server actually secure?",
-   "source": "Computerphile",
-   "url": "https://www.youtube.com/watch?v=Id6T3Bv5BKc",
-   "vid": "Id6T3Bv5BKc",
-   "date": "2026-12-10T19:59:25+00:00",
-   "fetched": true,
-   "id": "f1796963390714_4"
   },
   {
    "type": "video",
