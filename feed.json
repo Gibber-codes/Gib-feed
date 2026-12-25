@@ -1,6 +1,6 @@
 {
  "name": "GibberFeed",
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "sources": {
   "youtube": [
    {
@@ -90,6 +90,31 @@
  "cards": [
   {
    "type": "video",
+   "topic": "ai",
+   "title": "DeepSeek’s New AI: This Is Where It Gets Insane",
+   "body": "New from Two Minute Papers",
+   "source": "Two Minute Papers",
+   "url": "https://www.youtube.com/watch?v=0m_ksWy_J9c",
+   "vid": "0m_ksWy_J9c",
+   "date": "2026-12-24T19:59:42+00:00",
+   "fetched": true,
+   "id": "f1798168437851_0",
+   "fresh": true
+  },
+  {
+   "type": "read",
+   "topic": "ai",
+   "title": "Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24)",
+   "body": "Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24) dbshare.town is Alex Garcia's project that supports publishing SQLite databases using the AT Protocol that backs Bluesky.",
+   "source": "Simon Willison",
+   "url": "https://simonwillison.net/2026/Dec/24/dbshare-town/",
+   "date": "2026-12-24T22:58:15+00:00",
+   "fetched": true,
+   "id": "f1798168437851_1",
+   "fresh": true
+  },
+  {
+   "type": "video",
    "topic": "physics",
    "title": "How Did One Snowflake Change Physics Forever?",
    "body": "Why does every snowflake have six sides?",
@@ -98,8 +123,7 @@
    "vid": "yRLsXjtgBi8",
    "date": "2026-12-23T22:00:16+00:00",
    "fetched": true,
-   "id": "f1798134529628_0",
-   "fresh": true
+   "id": "f1798134529628_0"
   },
   {
    "type": "video",
@@ -111,8 +135,7 @@
    "vid": "CPYJvyDx9QE",
    "date": "2026-12-23T17:59:13+00:00",
    "fetched": true,
-   "id": "f1798134529628_1",
-   "fresh": true
+   "id": "f1798134529628_1"
   },
   {
    "type": "video",
@@ -124,8 +147,7 @@
    "vid": "sv32lXG0BRQ",
    "date": "2026-12-24T16:44:59+00:00",
    "fetched": true,
-   "id": "f1798134529628_2",
-   "fresh": true
+   "id": "f1798134529628_2"
   },
   {
    "type": "video",
@@ -137,8 +159,7 @@
    "vid": "mkxTZFecvJU",
    "date": "2026-12-10T21:15:34+00:00",
    "fetched": true,
-   "id": "f1798134529628_3",
-   "fresh": true
+   "id": "f1798134529628_3"
   },
   {
    "type": "read",
@@ -1907,29 +1928,6 @@
    "date": "2026-12-11T08:30:19+00:00",
    "fetched": true,
    "id": "f1796990948473_1"
-  },
-  {
-   "type": "read",
-   "topic": "ai",
-   "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
-   "body": "New post from Hugging Face",
-   "source": "Hugging Face",
-   "url": "https://huggingface.co/blog/hf-s3ream",
-   "date": "Fri, 11 Dec 2026 00:00:00 GMT",
-   "fetched": true,
-   "id": "f1796990948473_2"
-  },
-  {
-   "type": "video",
-   "topic": "ai",
-   "title": "Unfathomable intricacy arising from simple expressions",
-   "body": "A few musings prompted by staring at my coffee mug while working on a new video.",
-   "source": "3Blue1Brown",
-   "url": "https://www.youtube.com/watch?v=PjoqI7yKpec",
-   "vid": "PjoqI7yKpec",
-   "date": "2026-12-10T19:22:53+00:00",
-   "fetched": true,
-   "id": "f1796963390714_0"
   },
   {
    "type": "video",
