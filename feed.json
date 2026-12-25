@@ -90,6 +90,69 @@
  "cards": [
   {
    "type": "video",
+   "topic": "physics",
+   "title": "Why Can an Atom Ignore Light That Has Exactly the Right Energy?",
+   "body": "Why would an atom ignore light that carries exactly the right energy?",
+   "source": "Sleep On Physics",
+   "url": "https://www.youtube.com/watch?v=fw424Vij1GM",
+   "vid": "fw424Vij1GM",
+   "date": "2026-12-24T22:00:25+00:00",
+   "fetched": true,
+   "id": "f1798221010946_0",
+   "fresh": true
+  },
+  {
+   "type": "video",
+   "topic": "ai",
+   "title": "Unfathomable intricacy arising from simple expressions",
+   "body": "A few musings prompted by staring at my coffee mug while working on a new video.",
+   "source": "3Blue1Brown",
+   "url": "https://www.youtube.com/watch?v=PjoqI7yKpec",
+   "vid": "PjoqI7yKpec",
+   "date": "2026-12-10T19:22:53+00:00",
+   "fetched": true,
+   "id": "f1798221010946_1",
+   "fresh": true
+  },
+  {
+   "type": "video",
+   "topic": "ai",
+   "title": "We've been asking: “What if AI solved the Riemann Hypothesis?”",
+   "body": "11:59 - Jared Duker Lichtman",
+   "source": "3Blue1Brown",
+   "url": "https://www.youtube.com/watch?v=zqzk43bSdDI",
+   "vid": "zqzk43bSdDI",
+   "date": "2026-11-22T02:02:12+00:00",
+   "fetched": true,
+   "id": "f1798221010946_2",
+   "fresh": true
+  },
+  {
+   "type": "read",
+   "topic": "ai",
+   "title": "Pelican brass band Christmas carols",
+   "body": "For Christmas Day, I had Claude (Opus 5.6) create this animated scene of a pelican brass band performing classic Christmas carols to an audience of lollipopping harbor seals.",
+   "source": "Simon Willison",
+   "url": "https://simonwillison.net/2026/Dec/25/pelican-brass-band/",
+   "date": "2026-12-25T15:45:33+00:00",
+   "fetched": true,
+   "id": "f1798221010946_3",
+   "fresh": true
+  },
+  {
+   "type": "read",
+   "topic": "ai",
+   "title": "How I build and release Datasette plugins (Datasette Advent Day 25)",
+   "body": "How I build and release Datasette plugins (Datasette Advent Day 25) My full process for building and shipping a new Datasette plugin, using the datasette-plugin cookiecutter template , GitHub Actions, and a little bit of…",
+   "source": "Simon Willison",
+   "url": "https://simonwillison.net/2026/Dec/25/building-datasette-plugins/",
+   "date": "2026-12-25T11:31:54+00:00",
+   "fetched": true,
+   "id": "f1798221010946_4",
+   "fresh": true
+  },
+  {
+   "type": "video",
    "topic": "ai",
    "title": "DeepSeek’s New AI: This Is Where It Gets Insane",
    "body": "New from Two Minute Papers",
@@ -98,8 +161,7 @@
    "vid": "0m_ksWy_J9c",
    "date": "2026-12-24T19:59:42+00:00",
    "fetched": true,
-   "id": "f1798168437851_0",
-   "fresh": true
+   "id": "f1798168437851_0"
   },
   {
    "type": "read",
@@ -110,8 +172,7 @@
    "url": "https://simonwillison.net/2026/Dec/24/dbshare-town/",
    "date": "2026-12-24T22:58:15+00:00",
    "fetched": true,
-   "id": "f1798168437851_1",
-   "fresh": true
+   "id": "f1798168437851_1"
   },
   {
    "type": "video",
@@ -1872,62 +1933,6 @@
    "date": "2026-12-11T22:30:41+00:00",
    "fetched": true,
    "id": "f1797049179644_9"
-  },
-  {
-   "type": "read",
-   "topic": "ai",
-   "title": "datasette-graphql 3.2a0",
-   "body": "Release: datasette-graphql 3.2a0 Optional integration with Datasette Agent .",
-   "source": "Simon Willison",
-   "url": "https://simonwillison.net/2026/Dec/11/datasette-graphql/",
-   "date": "2026-12-11T21:16:05+00:00",
-   "fetched": true,
-   "id": "f1797049179644_10"
-  },
-  {
-   "type": "read",
-   "topic": "ai",
-   "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
-   "body": "New post from Hugging Face",
-   "source": "Hugging Face",
-   "url": "https://huggingface.co/blog/training-swarms-part-2",
-   "date": "Fri, 11 Dec 2026 00:00:00 GMT",
-   "fetched": true,
-   "id": "f1797049179644_11"
-  },
-  {
-   "type": "read",
-   "topic": "science",
-   "title": "The AI Avalanche Continues to Sweep Over Math",
-   "body": "Since the start of December, AI models have resolved major open questions in analysis, topology, algebraic geometry, and number theory.",
-   "source": "Quanta Magazine",
-   "url": "https://www.quantamagazine.org/the-ai-avalanche-continues-to-sweep-over-math-20261211/",
-   "date": "Fri, 11 Dec 2026 16:15:03 +0000",
-   "fetched": true,
-   "id": "f1797049179644_12"
-  },
-  {
-   "type": "video",
-   "topic": "science",
-   "title": "Something in Your Kitchen Could Save Millions of Lives!",
-   "body": "Your home is full of various food items, but some of them are genuine heroes, saving thousands of lives.",
-   "source": "Kurzgesagt",
-   "url": "https://www.youtube.com/watch?v=3X0UcSRQOY4",
-   "vid": "3X0UcSRQOY4",
-   "date": "2026-11-26T15:00:16+00:00",
-   "fetched": true,
-   "id": "f1796990948473_0"
-  },
-  {
-   "type": "read",
-   "topic": "ai",
-   "title": "Unpatched critical vulnerabilities in orjson",
-   "body": "Unpatched critical vulnerabilities in orjson Trail of Bits found critical vulnerabilities in the orjson Python/C JSON parsing library, and were unable to get the maintainer to release a patched version.",
-   "source": "Simon Willison",
-   "url": "https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson/",
-   "date": "2026-12-11T08:30:19+00:00",
-   "fetched": true,
-   "id": "f1796990948473_1"
   },
   {
    "type": "video",
