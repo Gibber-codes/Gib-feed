@@ -90,6 +90,56 @@
  "cards": [
   {
    "type": "video",
+   "topic": "ai",
+   "title": "DeepMind's AI Is Doing What I Always Hoped AI Would Do",
+   "body": "New from Two Minute Papers",
+   "source": "Two Minute Papers",
+   "url": "https://www.youtube.com/watch?v=i7cGwjQCk64",
+   "vid": "i7cGwjQCk64",
+   "date": "2026-12-26T09:19:22+00:00",
+   "fetched": true,
+   "id": "f1798303988670_0",
+   "fresh": true
+  },
+  {
+   "type": "video",
+   "topic": "ai",
+   "title": "OpenAI’s GPT 6.3 Astra Is Getting Harder To Control",
+   "body": "New from Two Minute Papers",
+   "source": "Two Minute Papers",
+   "url": "https://www.youtube.com/watch?v=gizPI5W0L4g",
+   "vid": "gizPI5W0L4g",
+   "date": "2026-12-26T07:06:07+00:00",
+   "fetched": true,
+   "id": "f1798303988670_1",
+   "fresh": true
+  },
+  {
+   "type": "read",
+   "topic": "ai",
+   "title": "Quoting Sholto Douglas, Anthropic",
+   "body": "5.6 is spiky - it is the smartest model available, but it is also too paranoid about rules, laws and guardrails.",
+   "source": "Simon Willison",
+   "url": "https://simonwillison.net/2026/Dec/26/sholto-douglas/",
+   "date": "2026-12-26T05:10:47+00:00",
+   "fetched": true,
+   "id": "f1798303988670_2",
+   "fresh": true
+  },
+  {
+   "type": "read",
+   "topic": "ai",
+   "title": "datasette-sparklines 0.1",
+   "body": "Release: datasette-sparklines 0.1 The plugin I built while recording this video .",
+   "source": "Simon Willison",
+   "url": "https://simonwillison.net/2026/Dec/25/datasette-sparklines/",
+   "date": "2026-12-25T08:57:27+00:00",
+   "fetched": true,
+   "id": "f1798303988670_3",
+   "fresh": true
+  },
+  {
+   "type": "video",
    "topic": "physics",
    "title": "If the Universe Is Expanding, Why Aren't Atoms Getting Bigger?",
    "body": "If the universe is expanding, why aren't atoms getting bigger?",
@@ -98,8 +148,7 @@
    "vid": "tAsJTvPWmDY",
    "date": "2026-12-25T22:00:27+00:00",
    "fetched": true,
-   "id": "f1798254531671_0",
-   "fresh": true
+   "id": "f1798254531671_0"
   },
   {
    "type": "video",
@@ -111,8 +160,7 @@
    "vid": "3X0UcSRQOY4",
    "date": "2026-11-26T15:00:16+00:00",
    "fetched": true,
-   "id": "f1798254531671_1",
-   "fresh": true
+   "id": "f1798254531671_1"
   },
   {
    "type": "video",
@@ -1884,54 +1932,6 @@
    "date": "2026-12-11T13:00:14+00:00",
    "fetched": true,
    "id": "f1797049179644_3"
-  },
-  {
-   "type": "video",
-   "topic": "ai",
-   "title": "What could AI help us discover?",
-   "body": "Could AI compress a century of scientific progress into a decade?",
-   "source": "Anthropic",
-   "url": "https://www.youtube.com/watch?v=eog15BLdmh4",
-   "vid": "eog15BLdmh4",
-   "date": "2026-12-11T14:44:44+00:00",
-   "fetched": true,
-   "id": "f1797049179644_4"
-  },
-  {
-   "type": "video",
-   "topic": "ai",
-   "title": "Welcome to Anthropic",
-   "body": "One of the first things every new employee hears is that “Anthropic is not a normal company” in an onboarding talk from our co-founder, Jack Clark.",
-   "source": "Anthropic",
-   "url": "https://www.youtube.com/watch?v=RgXOg5SzkWM",
-   "vid": "RgXOg5SzkWM",
-   "date": "2026-12-11T14:43:36+00:00",
-   "fetched": true,
-   "id": "f1797049179644_5"
-  },
-  {
-   "type": "video",
-   "topic": "ai",
-   "title": "Inside Anthropic: Our new podcast",
-   "body": "How can AI make our lives better?",
-   "source": "Anthropic",
-   "url": "https://www.youtube.com/watch?v=qLA1x2ytak8",
-   "vid": "qLA1x2ytak8",
-   "date": "2026-12-11T14:41:51+00:00",
-   "fetched": true,
-   "id": "f1797049179644_6"
-  },
-  {
-   "type": "video",
-   "topic": "science",
-   "title": "Can a roll of tape really make X-rays?",
-   "body": "#Veritasium #XRays #StickyTape #Physics",
-   "source": "Veritasium",
-   "url": "https://www.youtube.com/watch?v=t81DrYDi3As",
-   "vid": "t81DrYDi3As",
-   "date": "2026-11-26T15:20:14+00:00",
-   "fetched": true,
-   "id": "f1797049179644_7"
   },
   {
    "type": "video",
