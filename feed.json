@@ -1,6 +1,6 @@
 {
  "name": "GibberFeed",
- "updated": "2026-12-25",
+ "updated": "2026-12-26",
  "sources": {
   "youtube": [
    {
@@ -91,6 +91,32 @@
   {
    "type": "video",
    "topic": "physics",
+   "title": "If the Universe Is Expanding, Why Aren't Atoms Getting Bigger?",
+   "body": "If the universe is expanding, why aren't atoms getting bigger?",
+   "source": "Sleep On Physics",
+   "url": "https://www.youtube.com/watch?v=tAsJTvPWmDY",
+   "vid": "tAsJTvPWmDY",
+   "date": "2026-12-25T22:00:27+00:00",
+   "fetched": true,
+   "id": "f1798254531671_0",
+   "fresh": true
+  },
+  {
+   "type": "video",
+   "topic": "science",
+   "title": "Something in Your Kitchen Could Save Millions of Lives!",
+   "body": "Your home is full of various food items, but some of them are genuine heroes, saving thousands of lives.",
+   "source": "Kurzgesagt",
+   "url": "https://www.youtube.com/watch?v=3X0UcSRQOY4",
+   "vid": "3X0UcSRQOY4",
+   "date": "2026-11-26T15:00:16+00:00",
+   "fetched": true,
+   "id": "f1798254531671_1",
+   "fresh": true
+  },
+  {
+   "type": "video",
+   "topic": "physics",
    "title": "Why Can an Atom Ignore Light That Has Exactly the Right Energy?",
    "body": "Why would an atom ignore light that carries exactly the right energy?",
    "source": "Sleep On Physics",
@@ -98,8 +124,7 @@
    "vid": "fw424Vij1GM",
    "date": "2026-12-24T22:00:25+00:00",
    "fetched": true,
-   "id": "f1798221010946_0",
-   "fresh": true
+   "id": "f1798221010946_0"
   },
   {
    "type": "video",
@@ -111,8 +136,7 @@
    "vid": "PjoqI7yKpec",
    "date": "2026-12-10T19:22:53+00:00",
    "fetched": true,
-   "id": "f1798221010946_1",
-   "fresh": true
+   "id": "f1798221010946_1"
   },
   {
    "type": "video",
@@ -124,8 +148,7 @@
    "vid": "zqzk43bSdDI",
    "date": "2026-11-22T02:02:12+00:00",
    "fetched": true,
-   "id": "f1798221010946_2",
-   "fresh": true
+   "id": "f1798221010946_2"
   },
   {
    "type": "read",
@@ -136,8 +159,7 @@
    "url": "https://simonwillison.net/2026/Dec/25/pelican-brass-band/",
    "date": "2026-12-25T15:45:33+00:00",
    "fetched": true,
-   "id": "f1798221010946_3",
-   "fresh": true
+   "id": "f1798221010946_3"
   },
   {
    "type": "read",
@@ -148,8 +170,7 @@
    "url": "https://simonwillison.net/2026/Dec/25/building-datasette-plugins/",
    "date": "2026-12-25T11:31:54+00:00",
    "fetched": true,
-   "id": "f1798221010946_4",
-   "fresh": true
+   "id": "f1798221010946_4"
   },
   {
    "type": "video",
@@ -1911,28 +1932,6 @@
    "date": "2026-11-26T15:20:14+00:00",
    "fetched": true,
    "id": "f1797049179644_7"
-  },
-  {
-   "type": "read",
-   "topic": "ai",
-   "title": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)",
-   "body": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11) The datasette-graphql plugin adds a GraphQL endpoint to Datasette, so you can run GraphQL queries against your data in…",
-   "source": "Simon Willison",
-   "url": "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/",
-   "date": "2026-12-11T23:52:35+00:00",
-   "fetched": true,
-   "id": "f1797049179644_8"
-  },
-  {
-   "type": "read",
-   "topic": "ai",
-   "title": "GPT-6.3 Astra",
-   "body": "GPT-6.3 Astra Presumably OpenAI's last flagship model of 2026?",
-   "source": "Simon Willison",
-   "url": "https://simonwillison.net/2026/Dec/11/gpt-63-astra/",
-   "date": "2026-12-11T22:30:41+00:00",
-   "fetched": true,
-   "id": "f1797049179644_9"
   },
   {
    "type": "video",
