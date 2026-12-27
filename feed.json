@@ -1,6 +1,6 @@
 {
  "name": "GibberFeed",
- "updated": "2026-12-26",
+ "updated": "2026-12-27",
  "sources": {
   "youtube": [
    {
@@ -90,6 +90,71 @@
  "cards": [
   {
    "type": "video",
+   "topic": "physics",
+   "title": "Why Does Nuclear Fusion Stop Releasing Energy Near Iron?",
+   "body": "Why does nuclear fusion stop releasing energy near iron?",
+   "source": "Sleep On Physics",
+   "url": "https://www.youtube.com/watch?v=xFpdPOAdqRc",
+   "vid": "xFpdPOAdqRc",
+   "date": "2026-12-26T22:00:12+00:00",
+   "fetched": true,
+   "id": "f1798339229578_0",
+   "fresh": true
+  },
+  {
+   "type": "video",
+   "topic": "ai",
+   "title": "What could AI help us discover?",
+   "body": "Could AI compress a century of scientific progress into a decade?",
+   "source": "Anthropic",
+   "url": "https://www.youtube.com/watch?v=eog15BLdmh4",
+   "vid": "eog15BLdmh4",
+   "date": "2026-12-11T14:44:44+00:00",
+   "fetched": true,
+   "id": "f1798339229578_1",
+   "fresh": true
+  },
+  {
+   "type": "video",
+   "topic": "ai",
+   "title": "Welcome to Anthropic",
+   "body": "One of the first things every new employee hears is that “Anthropic is not a normal company” in an onboarding talk from our co-founder, Jack Clark.",
+   "source": "Anthropic",
+   "url": "https://www.youtube.com/watch?v=RgXOg5SzkWM",
+   "vid": "RgXOg5SzkWM",
+   "date": "2026-12-11T14:43:36+00:00",
+   "fetched": true,
+   "id": "f1798339229578_2",
+   "fresh": true
+  },
+  {
+   "type": "video",
+   "topic": "ai",
+   "title": "Inside Anthropic: Our new podcast",
+   "body": "How can AI make our lives better?",
+   "source": "Anthropic",
+   "url": "https://www.youtube.com/watch?v=qLA1x2ytak8",
+   "vid": "qLA1x2ytak8",
+   "date": "2026-12-11T14:41:51+00:00",
+   "fetched": true,
+   "id": "f1798339229578_3",
+   "fresh": true
+  },
+  {
+   "type": "video",
+   "topic": "science",
+   "title": "Can a roll of tape really make X-rays?",
+   "body": "#Veritasium #XRays #StickyTape #Physics",
+   "source": "Veritasium",
+   "url": "https://www.youtube.com/watch?v=t81DrYDi3As",
+   "vid": "t81DrYDi3As",
+   "date": "2026-11-26T15:20:14+00:00",
+   "fetched": true,
+   "id": "f1798339229578_4",
+   "fresh": true
+  },
+  {
+   "type": "video",
    "topic": "ai",
    "title": "DeepMind's AI Is Doing What I Always Hoped AI Would Do",
    "body": "New from Two Minute Papers",
@@ -98,8 +163,7 @@
    "vid": "i7cGwjQCk64",
    "date": "2026-12-26T09:19:22+00:00",
    "fetched": true,
-   "id": "f1798303988670_0",
-   "fresh": true
+   "id": "f1798303988670_0"
   },
   {
    "type": "video",
@@ -111,8 +175,7 @@
    "vid": "gizPI5W0L4g",
    "date": "2026-12-26T07:06:07+00:00",
    "fetched": true,
-   "id": "f1798303988670_1",
-   "fresh": true
+   "id": "f1798303988670_1"
   },
   {
    "type": "read",
@@ -123,8 +186,7 @@
    "url": "https://simonwillison.net/2026/Dec/26/sholto-douglas/",
    "date": "2026-12-26T05:10:47+00:00",
    "fetched": true,
-   "id": "f1798303988670_2",
-   "fresh": true
+   "id": "f1798303988670_2"
   },
   {
    "type": "read",
@@ -135,8 +197,7 @@
    "url": "https://simonwillison.net/2026/Dec/25/datasette-sparklines/",
    "date": "2026-12-25T08:57:27+00:00",
    "fetched": true,
-   "id": "f1798303988670_3",
-   "fresh": true
+   "id": "f1798303988670_3"
   },
   {
    "type": "video",
@@ -1872,66 +1933,6 @@
    "date": "2026-12-12T23:35:39+00:00",
    "fetched": true,
    "id": "f1797130843492_3"
-  },
-  {
-   "type": "video",
-   "topic": "ai",
-   "title": "Full video now on YouTube!",
-   "body": "New from Welch Labs",
-   "source": "Welch Labs",
-   "url": "https://www.youtube.com/watch?v=ZmzPCJquPbc",
-   "vid": "ZmzPCJquPbc",
-   "date": "2026-11-29T18:35:34+00:00",
-   "fetched": true,
-   "id": "f1797078135684_0"
-  },
-  {
-   "type": "video",
-   "topic": "physics",
-   "title": "How Can a Dead Star Freeze While It's Still Millions of Degrees Hot?",
-   "body": "How can a dead star freeze while it is still millions of degrees hot?",
-   "source": "Sleep On Physics",
-   "url": "https://www.youtube.com/watch?v=XVA909qhQXA",
-   "vid": "XVA909qhQXA",
-   "date": "2026-12-11T22:00:38+00:00",
-   "fetched": true,
-   "id": "f1797049179644_0"
-  },
-  {
-   "type": "video",
-   "topic": "ai",
-   "title": "16 ants on a circle",
-   "body": "New from 3Blue1Brown",
-   "source": "3Blue1Brown",
-   "url": "https://www.youtube.com/watch?v=FRxrnyYaNuc",
-   "vid": "FRxrnyYaNuc",
-   "date": "2026-12-11T14:39:45+00:00",
-   "fetched": true,
-   "id": "f1797049179644_1"
-  },
-  {
-   "type": "video",
-   "topic": "ai",
-   "title": "DeepMind’s New AI Just Changed The AI Race",
-   "body": "Separable Subsurface Scattering paper:",
-   "source": "Two Minute Papers",
-   "url": "https://www.youtube.com/watch?v=u6UYsl-KEoc",
-   "vid": "u6UYsl-KEoc",
-   "date": "2026-11-27T08:42:30+00:00",
-   "fetched": true,
-   "id": "f1797049179644_2"
-  },
-  {
-   "type": "video",
-   "topic": "ai",
-   "title": "How to sneak 'Illegal' characters into Windows - Computerphile",
-   "body": "See why memory safety isn't enough in the full video.",
-   "source": "Computerphile",
-   "url": "https://www.youtube.com/watch?v=-mv11Y4VGIU",
-   "vid": "-mv11Y4VGIU",
-   "date": "2026-12-11T13:00:14+00:00",
-   "fetched": true,
-   "id": "f1797049179644_3"
   },
   {
    "type": "video",
