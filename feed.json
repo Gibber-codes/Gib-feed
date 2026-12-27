@@ -90,6 +90,55 @@
  "cards": [
   {
    "type": "video",
+   "topic": "ai",
+   "title": "16 ants on a circle",
+   "body": "New from 3Blue1Brown",
+   "source": "3Blue1Brown",
+   "url": "https://www.youtube.com/watch?v=FRxrnyYaNuc",
+   "vid": "FRxrnyYaNuc",
+   "date": "2026-12-11T14:39:45+00:00",
+   "fetched": true,
+   "id": "f1798392335943_0",
+   "fresh": true
+  },
+  {
+   "type": "read",
+   "topic": "ai",
+   "title": "Publishing Git repos with a static site generator",
+   "body": "Publishing Git repos with a static site generator Lovely piece of work by Alex Chan, who migrated their public projects from GitHub to their own static hosting by taking advantage of Git's \" dumb protocol \", which…",
+   "source": "Simon Willison",
+   "url": "https://simonwillison.net/2026/Dec/27/git-repos-static/",
+   "date": "2026-12-27T12:25:25+00:00",
+   "fetched": true,
+   "id": "f1798392335943_1",
+   "fresh": true
+  },
+  {
+   "type": "read",
+   "topic": "ai",
+   "title": "Endings and Beginnings",
+   "body": "Endings and Beginnings Armin Ronacher's end-of-year review of the current state of agentic engineering and what needs to come next.",
+   "source": "Simon Willison",
+   "url": "https://simonwillison.net/2026/Dec/27/endings-and-beginnings/",
+   "date": "2026-12-27T11:54:04+00:00",
+   "fetched": true,
+   "id": "f1798392335943_2",
+   "fresh": true
+  },
+  {
+   "type": "read",
+   "topic": "ai",
+   "title": "You Can't Force People to Fix Things: An Interview with Colin Percival",
+   "body": "My comment on You Can't Force People to Fix Things: An Interview with Colin Percival — Hacker News.",
+   "source": "Simon Willison",
+   "url": "https://simonwillison.net/2026/Dec/27/hn-51072289/",
+   "date": "2026-12-27T10:05:56+00:00",
+   "fetched": true,
+   "id": "f1798392335943_3",
+   "fresh": true
+  },
+  {
+   "type": "video",
    "topic": "physics",
    "title": "Why Does Nuclear Fusion Stop Releasing Energy Near Iron?",
    "body": "Why does nuclear fusion stop releasing energy near iron?",
@@ -98,8 +147,7 @@
    "vid": "xFpdPOAdqRc",
    "date": "2026-12-26T22:00:12+00:00",
    "fetched": true,
-   "id": "f1798339229578_0",
-   "fresh": true
+   "id": "f1798339229578_0"
   },
   {
    "type": "video",
@@ -111,8 +159,7 @@
    "vid": "eog15BLdmh4",
    "date": "2026-12-11T14:44:44+00:00",
    "fetched": true,
-   "id": "f1798339229578_1",
-   "fresh": true
+   "id": "f1798339229578_1"
   },
   {
    "type": "video",
@@ -124,8 +171,7 @@
    "vid": "RgXOg5SzkWM",
    "date": "2026-12-11T14:43:36+00:00",
    "fetched": true,
-   "id": "f1798339229578_2",
-   "fresh": true
+   "id": "f1798339229578_2"
   },
   {
    "type": "video",
@@ -137,8 +183,7 @@
    "vid": "qLA1x2ytak8",
    "date": "2026-12-11T14:41:51+00:00",
    "fetched": true,
-   "id": "f1798339229578_3",
-   "fresh": true
+   "id": "f1798339229578_3"
   },
   {
    "type": "video",
@@ -150,8 +195,7 @@
    "vid": "t81DrYDi3As",
    "date": "2026-11-26T15:20:14+00:00",
    "fetched": true,
-   "id": "f1798339229578_4",
-   "fresh": true
+   "id": "f1798339229578_4"
   },
   {
    "type": "video",
@@ -1887,52 +1931,6 @@
    "date": "2026-12-13T22:16:51+00:00",
    "fetched": true,
    "id": "f1797215515575_3"
-  },
-  {
-   "type": "video",
-   "topic": "physics",
-   "title": "How Can Empty Space Feel Hot Just Because You Accelerate?",
-   "body": "Can empty space feel hot just because you accelerate?",
-   "source": "Sleep On Physics",
-   "url": "https://www.youtube.com/watch?v=ri09QmcUr6g",
-   "vid": "ri09QmcUr6g",
-   "date": "2026-12-12T22:00:20+00:00",
-   "fetched": true,
-   "id": "f1797130843492_0"
-  },
-  {
-   "type": "video",
-   "topic": "ai",
-   "title": "SQL Injection... but for the WHOLE Server? - Computerphile",
-   "body": "See how this RCE works in the full video.",
-   "source": "Computerphile",
-   "url": "https://www.youtube.com/watch?v=4PvhuZ7l758",
-   "vid": "4PvhuZ7l758",
-   "date": "2026-12-12T14:00:20+00:00",
-   "fetched": true,
-   "id": "f1797130843492_1"
-  },
-  {
-   "type": "read",
-   "topic": "ai",
-   "title": "Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)",
-   "body": "Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12) This video introduces the brand new datasette-auth-atproto plugin for Datasette, which adds the ability to \"Sign in with…",
-   "source": "Simon Willison",
-   "url": "https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/",
-   "date": "2026-12-12T23:54:53+00:00",
-   "fetched": true,
-   "id": "f1797130843492_2"
-  },
-  {
-   "type": "read",
-   "topic": "ai",
-   "title": "datasette-auth-atproto 0.1",
-   "body": "Release: datasette-auth-atproto 0.1 A new authentication plugin for Datasette, and the subject of today's advent video .",
-   "source": "Simon Willison",
-   "url": "https://simonwillison.net/2026/Dec/12/datasette-auth-atproto/",
-   "date": "2026-12-12T23:35:39+00:00",
-   "fetched": true,
-   "id": "f1797130843492_3"
   },
   {
    "type": "video",
