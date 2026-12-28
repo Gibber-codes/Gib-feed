@@ -1,6 +1,6 @@
 {
  "name": "GibberFeed",
- "updated": "2026-12-27",
+ "updated": "2026-12-28",
  "sources": {
   "youtube": [
    {
@@ -90,6 +90,19 @@
  "cards": [
   {
    "type": "video",
+   "topic": "physics",
+   "title": "Why Can a Tiny Bubble Collapse Hard Enough to Damage Steel?",
+   "body": "A tiny bubble of water vapor, smaller than a grain of sand, is the softest thing imaginable.",
+   "source": "Sleep On Physics",
+   "url": "https://www.youtube.com/watch?v=x2IgeYB_4oQ",
+   "vid": "x2IgeYB_4oQ",
+   "date": "2026-12-27T22:00:26+00:00",
+   "fetched": true,
+   "id": "f1798426648634_0",
+   "fresh": true
+  },
+  {
+   "type": "video",
    "topic": "ai",
    "title": "16 ants on a circle",
    "body": "New from 3Blue1Brown",
@@ -98,8 +111,7 @@
    "vid": "FRxrnyYaNuc",
    "date": "2026-12-11T14:39:45+00:00",
    "fetched": true,
-   "id": "f1798392335943_0",
-   "fresh": true
+   "id": "f1798392335943_0"
   },
   {
    "type": "read",
@@ -110,8 +122,7 @@
    "url": "https://simonwillison.net/2026/Dec/27/git-repos-static/",
    "date": "2026-12-27T12:25:25+00:00",
    "fetched": true,
-   "id": "f1798392335943_1",
-   "fresh": true
+   "id": "f1798392335943_1"
   },
   {
    "type": "read",
@@ -122,8 +133,7 @@
    "url": "https://simonwillison.net/2026/Dec/27/endings-and-beginnings/",
    "date": "2026-12-27T11:54:04+00:00",
    "fetched": true,
-   "id": "f1798392335943_2",
-   "fresh": true
+   "id": "f1798392335943_2"
   },
   {
    "type": "read",
@@ -134,8 +144,7 @@
    "url": "https://simonwillison.net/2026/Dec/27/hn-51072289/",
    "date": "2026-12-27T10:05:56+00:00",
    "fetched": true,
-   "id": "f1798392335943_3",
-   "fresh": true
+   "id": "f1798392335943_3"
   },
   {
    "type": "video",
@@ -1920,17 +1929,6 @@
    "date": "2026-12-13T23:45:15+00:00",
    "fetched": true,
    "id": "f1797215515575_2"
-  },
-  {
-   "type": "read",
-   "topic": "ai",
-   "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
-   "body": "It's only been generally available for about 48 hours, but it's quickly becoming apparent that one of the most impressive capabilities of OpenAI's new GPT-6.3 Astra is its talent for 2D and 3D animation and modeling.",
-   "source": "Simon Willison",
-   "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
-   "date": "2026-12-13T22:16:51+00:00",
-   "fetched": true,
-   "id": "f1797215515575_3"
   },
   {
    "type": "video",
