@@ -91,6 +91,32 @@
   {
    "type": "video",
    "topic": "physics",
+   "title": "If Electrons Have No Size, How Can Two of Them Ever Collide?",
+   "body": "If electrons have no size, how can two of them ever collide?",
+   "source": "Sleep On Physics",
+   "url": "https://www.youtube.com/watch?v=f1gctFCL2qQ",
+   "vid": "f1gctFCL2qQ",
+   "date": "2026-12-28T22:00:34+00:00",
+   "fetched": true,
+   "id": "f1798570520066_0",
+   "fresh": true
+  },
+  {
+   "type": "video",
+   "topic": "ai",
+   "title": "Music to Code by? (Soundcheck Question 2026) - Computerphile",
+   "body": "We asked all the Computerphile contributors the same sound-check question in 2026 - if you're coding, what do you listen to?",
+   "source": "Computerphile",
+   "url": "https://www.youtube.com/watch?v=3ENWTiXvEiI",
+   "vid": "3ENWTiXvEiI",
+   "date": "2026-12-29T14:00:18+00:00",
+   "fetched": true,
+   "id": "f1798570520066_1",
+   "fresh": true
+  },
+  {
+   "type": "video",
+   "topic": "physics",
    "title": "Why Can a Tiny Bubble Collapse Hard Enough to Damage Steel?",
    "body": "A tiny bubble of water vapor, smaller than a grain of sand, is the softest thing imaginable.",
    "source": "Sleep On Physics",
@@ -1905,29 +1931,6 @@
    "date": "2026-12-13T22:00:11+00:00",
    "fetched": true,
    "id": "f1797215515575_0"
-  },
-  {
-   "type": "video",
-   "topic": "ai",
-   "title": "Why 'Low Privilege' Access is still Dangerous - Computerphile",
-   "body": "Computerphile is supported by Jane Street.",
-   "source": "Computerphile",
-   "url": "https://www.youtube.com/watch?v=aFuxCaSKZKo",
-   "vid": "aFuxCaSKZKo",
-   "date": "2026-12-13T14:00:01+00:00",
-   "fetched": true,
-   "id": "f1797215515575_1"
-  },
-  {
-   "type": "read",
-   "topic": "ai",
-   "title": "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)",
-   "body": "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13) Earlier this year I added the shot-scraper video command to my shot-scraper CLI tool for taking screenshots and interacting with web…",
-   "source": "Simon Willison",
-   "url": "https://simonwillison.net/2026/Dec/13/shot-scraper-video/",
-   "date": "2026-12-13T23:45:15+00:00",
-   "fetched": true,
-   "id": "f1797215515575_2"
   },
   {
    "type": "video",
