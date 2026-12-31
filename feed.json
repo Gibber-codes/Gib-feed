@@ -1,6 +1,6 @@
 {
  "name": "GibberFeed",
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "sources": {
   "youtube": [
    {
@@ -90,6 +90,31 @@
  "cards": [
   {
    "type": "video",
+   "topic": "science",
+   "title": "The Deadliest Radiation Problem We're Not Solving",
+   "body": "Radon gas is a deadly source of radiation that builds up in homes.",
+   "source": "Veritasium",
+   "url": "https://www.youtube.com/watch?v=_lvztttSpS8",
+   "vid": "_lvztttSpS8",
+   "date": "2026-12-31T02:23:14+00:00",
+   "fetched": true,
+   "id": "f1798688698944_0",
+   "fresh": true
+  },
+  {
+   "type": "read",
+   "topic": "science",
+   "title": "A Protein-Folding Expert Would Like a Word With Mathematicians",
+   "body": "Mohammed AlQuraishi lived through the AI apocalypse in structural biology.",
+   "source": "Quanta Magazine",
+   "url": "https://www.quantamagazine.org/a-protein-folding-expert-would-like-a-word-with-mathematicians-20261214/",
+   "date": "Mon, 14 Dec 2026 14:50:19 +0000",
+   "fetched": true,
+   "id": "f1798688698944_1",
+   "fresh": true
+  },
+  {
+   "type": "video",
    "topic": "physics",
    "title": "How Can a Quantum System Be Hotter Than Infinite Temperature?",
    "body": "Can something be colder than absolute zero and hotter than infinity at the same time?",
@@ -98,8 +123,7 @@
    "vid": "f4wODkZ1lww",
    "date": "2026-12-29T22:00:11+00:00",
    "fetched": true,
-   "id": "f1798655500258_0",
-   "fresh": true
+   "id": "f1798655500258_0"
   },
   {
    "type": "video",
@@ -111,8 +135,7 @@
    "vid": "0ZZCPGdlffk",
    "date": "2026-12-29T20:15:05+00:00",
    "fetched": true,
-   "id": "f1798655500258_1",
-   "fresh": true
+   "id": "f1798655500258_1"
   },
   {
    "type": "read",
@@ -123,8 +146,7 @@
    "url": "https://simonwillison.net/2026/Dec/30/helen-toner/",
    "date": "2026-12-30T12:44:22+00:00",
    "fetched": true,
-   "id": "f1798655500258_2",
-   "fresh": true
+   "id": "f1798655500258_2"
   },
   {
    "type": "read",
@@ -1908,28 +1930,6 @@
    "date": "2026-12-14T23:52:55+00:00",
    "fetched": true,
    "id": "f1797324315723_3"
-  },
-  {
-   "type": "read",
-   "topic": "ai",
-   "title": "Quoting Sarah Drasner",
-   "body": "AI has changed things : it absorbs a lot of the toolchain and FFI/binding friction that kept teams away from targeting WASM, while creating a massive new need for fast, portable sandboxes.",
-   "source": "Simon Willison",
-   "url": "https://simonwillison.net/2026/Dec/14/sarah-drasner/",
-   "date": "2026-12-14T23:01:10+00:00",
-   "fetched": true,
-   "id": "f1797324315723_4"
-  },
-  {
-   "type": "read",
-   "topic": "ai",
-   "title": "sqlite-utils 4.4",
-   "body": "Release: sqlite-utils 4.4 table.transform() and table.extract() now accept a before_swap= callback.",
-   "source": "Simon Willison",
-   "url": "https://simonwillison.net/2026/Dec/14/sqlite-utils/",
-   "date": "2026-12-14T22:41:58+00:00",
-   "fetched": true,
-   "id": "f1797324315723_5"
   },
   {
    "type": "video",
