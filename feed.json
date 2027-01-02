@@ -1,6 +1,6 @@
 {
  "name": "GibberFeed",
- "updated": "2027-01-01",
+ "updated": "2027-01-02",
  "sources": {
   "youtube": [
    {
@@ -90,6 +90,31 @@
  "cards": [
   {
    "type": "video",
+   "topic": "science",
+   "title": "The Most Terrifying Virus on Earth",
+   "body": "Sources & further reading:",
+   "source": "Kurzgesagt",
+   "url": "https://www.youtube.com/watch?v=h_eoe--f5Jk",
+   "vid": "h_eoe--f5Jk",
+   "date": "2026-12-15T15:00:07+00:00",
+   "fetched": true,
+   "id": "f1798860771871_0",
+   "fresh": true
+  },
+  {
+   "type": "read",
+   "topic": "ai",
+   "title": "2026 in LLMs: The year of tools in a loop",
+   "body": "2026 was an extraordinary year for LLMs.",
+   "source": "Simon Willison",
+   "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+   "date": "2027-01-01T23:58:18+00:00",
+   "fetched": true,
+   "id": "f1798860771871_1",
+   "fresh": true
+  },
+  {
+   "type": "video",
    "topic": "physics",
    "title": "How Can Two Protons Create Particles That Were Never Inside Them?",
    "body": "How can two protons smash together and create a particle more than sixty times heavier than both of them combined?",
@@ -98,8 +123,7 @@
    "vid": "20UclIbkwHU",
    "date": "2026-12-31T22:00:22+00:00",
    "fetched": true,
-   "id": "f1798829647735_0",
-   "fresh": true
+   "id": "f1798829647735_0"
   },
   {
    "type": "video",
@@ -111,8 +135,7 @@
    "vid": "jDa0PE8k-5o",
    "date": "2026-11-30T21:30:49+00:00",
    "fetched": true,
-   "id": "f1798829647735_1",
-   "fresh": true
+   "id": "f1798829647735_1"
   },
   {
    "type": "read",
@@ -1906,30 +1929,6 @@
    "date": "Tue, 15 Dec 2026 00:00:00 GMT",
    "fetched": true,
    "id": "f1797397497045_11"
-  },
-  {
-   "type": "video",
-   "topic": "ai",
-   "title": "OpenAI’s GPT 6.3 Astra Is Getting Harder To Control",
-   "body": "GPT 6.3 Astra System Card:",
-   "source": "Two Minute Papers",
-   "url": "https://www.youtube.com/watch?v=OvlxQGTuwow",
-   "vid": "OvlxQGTuwow",
-   "date": "2026-12-15T12:39:27+00:00",
-   "fetched": true,
-   "id": "f1797353619184_0"
-  },
-  {
-   "type": "video",
-   "topic": "science",
-   "title": "Why does everything important run on Linux?",
-   "body": "Why is a publically available operating system controlling some of the most important machines on the planet?",
-   "source": "Veritasium",
-   "url": "https://www.youtube.com/watch?v=QazQbr7aFWo",
-   "vid": "QazQbr7aFWo",
-   "date": "2026-12-15T14:00:07+00:00",
-   "fetched": true,
-   "id": "f1797353619184_1"
   },
   {
    "type": "video",
